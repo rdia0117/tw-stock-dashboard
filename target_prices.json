@@ -1,0 +1,4876 @@
+{
+ "run_date": "2026-11-28",
+ "price_date": "2026-11-27",
+ "stocks": {
+  "3006": {
+   "target": 294.0,
+   "target_high": 294.0,
+   "target_low": 294.0,
+   "num_est": 1,
+   "rate_date": "2026-11-04",
+   "target_stale": false,
+   "upside": 59.34959349593496,
+   "pe": 2.7172312223858612,
+   "eps_ttm": 67.9,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-05",
+     "old": 280.0,
+     "new": 294.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-07-06",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 280.0
+    }
+   ]
+  },
+  "6531": {
+   "target": 1232.5,
+   "target_high": 1465.0,
+   "target_low": 1000.0,
+   "num_est": 2,
+   "rate_date": "2026-11-12",
+   "target_stale": false,
+   "upside": 137.47591522157995,
+   "pe": 25.62962962962963,
+   "eps_ttm": 20.25,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-14",
+     "old": 1465.0,
+     "new": 1232.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 1666.0,
+     "new": 1465.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-02",
+     "detected_on": "2026-11-11",
+     "old": 1633.0,
+     "new": 1666.0
+    }
+   ]
+  },
+  "2408": {
+   "target": 681.67,
+   "target_high": 850.0,
+   "target_low": 447.0,
+   "num_est": 14,
+   "rate_date": "2026-11-10",
+   "target_stale": false,
+   "upside": 121.32142857142858,
+   "pe": 5.917387127761768,
+   "eps_ttm": 52.05,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 685.24,
+     "new": 681.67
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-11",
+     "old": 697.8,
+     "new": 685.24
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-29",
+     "detected_on": "2026-10-31",
+     "old": 701.53,
+     "new": 697.8
+    }
+   ]
+  },
+  "5351": {
+   "target": null,
+   "target_high": null,
+   "target_low": null,
+   "num_est": null,
+   "rate_date": null,
+   "target_stale": false,
+   "upside": null,
+   "pe": 6.300897170462387,
+   "eps_ttm": 14.49,
+   "recent_change": null,
+   "changes": []
+  },
+  "2337": {
+   "target": 106.25,
+   "target_high": 155.0,
+   "target_low": 60.0,
+   "num_est": 4,
+   "rate_date": "2026-11-11",
+   "target_stale": false,
+   "upside": 62.46177370030579,
+   "pe": 6.424361493123773,
+   "eps_ttm": 10.18,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-13",
+     "old": 117.6,
+     "new": 106.25
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 143.6,
+     "new": 117.6
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-10",
+     "old": 148.0,
+     "new": 143.6
+    }
+   ]
+  },
+  "2344": {
+   "target": 198.33,
+   "target_high": 260.0,
+   "target_low": 120.0,
+   "num_est": 6,
+   "rate_date": "2026-11-21",
+   "target_stale": false,
+   "upside": 90.70192307692308,
+   "pe": 6.504065040650406,
+   "eps_ttm": 15.99,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-20",
+     "old": 202.14,
+     "new": 198.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-14",
+     "detected_on": "2026-11-17",
+     "old": 224.11,
+     "new": 202.14
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 242.78,
+     "new": 224.11
+    }
+   ]
+  },
+  "2451": {
+   "target": 300.0,
+   "target_high": 300.0,
+   "target_low": 300.0,
+   "num_est": 1,
+   "rate_date": "2026-09-11",
+   "target_stale": false,
+   "upside": 25.52301255230125,
+   "pe": 3.397299218194741,
+   "eps_ttm": 70.35,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-11",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 300.0
+    }
+   ]
+  },
+  "3260": {
+   "target": 480.23,
+   "target_high": 480.23,
+   "target_low": 480.23,
+   "num_est": 1,
+   "rate_date": "2026-09-13",
+   "target_stale": false,
+   "upside": 74.31215970961888,
+   "pe": 2.4118007528670224,
+   "eps_ttm": 114.23,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-09-13",
+     "detected_on": "2026-09-22",
+     "old": 486.0,
+     "new": 480.23
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-13",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 486.0
+    }
+   ]
+  },
+  "4967": {
+   "target": 223.0,
+   "target_high": 223.0,
+   "target_low": 223.0,
+   "num_est": 1,
+   "rate_date": "2026-01-02",
+   "target_stale": true,
+   "upside": -5.106382978723401,
+   "pe": 2.344139650872818,
+   "eps_ttm": 100.25,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-01-02",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 223.0
+    }
+   ]
+  },
+  "8271": {
+   "target": 255.0,
+   "target_high": 255.0,
+   "target_low": 255.0,
+   "num_est": 1,
+   "rate_date": "2026-07-27",
+   "target_stale": false,
+   "upside": 74.65753424657535,
+   "pe": 2.7007029226785053,
+   "eps_ttm": 54.06,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-07-27",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 255.0
+    }
+   ]
+  },
+  "5289": {
+   "target": 1933.0,
+   "target_high": 2485.0,
+   "target_low": 1500.0,
+   "num_est": 5,
+   "rate_date": "2026-11-10",
+   "target_stale": false,
+   "upside": 146.55612244897958,
+   "pe": 2.9169922238345056,
+   "eps_ttm": 268.77,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-25",
+     "detected_on": "2026-10-27",
+     "old": 1881.31,
+     "new": 1926.67
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-21",
+     "detected_on": "2026-10-22",
+     "old": 2011.31,
+     "new": 1881.31
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-13",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 2011.31
+    }
+   ]
+  },
+  "8299": {
+   "target": 2243.36,
+   "target_high": 3300.0,
+   "target_low": 1357.0,
+   "num_est": 11,
+   "rate_date": "2026-11-23",
+   "target_stale": false,
+   "upside": 41.98481012658228,
+   "pe": 4.547416894517196,
+   "eps_ttm": 347.45,
+   "recent_change": {
+    "dir": "up",
+    "days": 5
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-23",
+     "detected_on": "2026-11-25",
+     "old": 2232.0,
+     "new": 2243.36
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-13",
+     "old": 2599.55,
+     "new": 2232.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 2711.45,
+     "new": 2599.55
+    }
+   ]
+  },
+  "2313": {
+   "target": 279.2,
+   "target_high": 338.0,
+   "target_low": 210.0,
+   "num_est": 5,
+   "rate_date": "2026-11-19",
+   "target_stale": false,
+   "upside": 51.32791327913277,
+   "pe": 29.758064516129032,
+   "eps_ttm": 6.2,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-20",
+     "old": 277.5,
+     "new": 279.2
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-15",
+     "detected_on": "2026-11-17",
+     "old": 294.0,
+     "new": 277.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-12",
+     "old": 310.6,
+     "new": 294.0
+    }
+   ]
+  },
+  "2368": {
+   "target": 1553.0,
+   "target_high": 2000.0,
+   "target_low": 1250.0,
+   "num_est": 10,
+   "rate_date": "2026-11-10",
+   "target_stale": false,
+   "upside": 67.16899892357372,
+   "pe": 27.171687627961393,
+   "eps_ttm": 34.19,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-12",
+     "old": 1640.0,
+     "new": 1553.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-02",
+     "detected_on": "2026-11-04",
+     "old": 1680.0,
+     "new": 1640.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-16",
+     "detected_on": "2026-10-20",
+     "old": 1662.0,
+     "new": 1680.0
+    }
+   ]
+  },
+  "6672": {
+   "target": 460.0,
+   "target_high": 460.0,
+   "target_low": 460.0,
+   "num_est": 1,
+   "rate_date": "2026-09-28",
+   "target_stale": false,
+   "upside": 18.251928020565543,
+   "pe": 32.20198675496689,
+   "eps_ttm": 12.08,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-09-28",
+     "detected_on": "2026-09-30",
+     "old": 75.0,
+     "new": 460.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2025-07-01",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 75.0
+    }
+   ]
+  },
+  "3044": {
+   "target": 704.17,
+   "target_high": 760.0,
+   "target_low": 650.0,
+   "num_est": 6,
+   "rate_date": "2026-11-16",
+   "target_stale": false,
+   "upside": 45.6401240951396,
+   "pe": 16.301416048550237,
+   "eps_ttm": 29.66,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 699.17,
+     "new": 705.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-18",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 699.17
+    }
+   ]
+  },
+  "3715": {
+   "target": 156.33,
+   "target_high": 165.0,
+   "target_low": 144.0,
+   "num_est": 3,
+   "rate_date": "2026-11-15",
+   "target_stale": false,
+   "upside": 12.064516129032278,
+   "pe": null,
+   "eps_ttm": -1.14,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-14",
+     "old": 162.5,
+     "new": 156.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-11",
+     "old": 180.0,
+     "new": 162.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-30",
+     "detected_on": "2026-11-03",
+     "old": 176.67,
+     "new": 180.0
+    }
+   ]
+  },
+  "4958": {
+   "target": 730.5,
+   "target_high": 1070.0,
+   "target_low": 575.0,
+   "num_est": 6,
+   "rate_date": "2026-11-22",
+   "target_stale": false,
+   "upside": 110.82251082251085,
+   "pe": 32.5046904315197,
+   "eps_ttm": 10.66,
+   "recent_change": {
+    "dir": "up",
+    "days": 6
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-22",
+     "detected_on": "2026-11-24",
+     "old": 726.14,
+     "new": 730.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-20",
+     "old": 717.0,
+     "new": 726.14
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 723.88,
+     "new": 717.0
+    }
+   ]
+  },
+  "5439": {
+   "target": 370.0,
+   "target_high": 370.0,
+   "target_low": 370.0,
+   "num_est": 1,
+   "rate_date": "2026-05-24",
+   "target_stale": true,
+   "upside": 190.19607843137254,
+   "pe": 7.302405498281787,
+   "eps_ttm": 17.46,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-05-24",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 370.0
+    }
+   ]
+  },
+  "8155": {
+   "target": 252.5,
+   "target_high": 260.0,
+   "target_low": 245.0,
+   "num_est": 2,
+   "rate_date": "2026-06-05",
+   "target_stale": false,
+   "upside": 19.95249406175772,
+   "pe": 14.388243335611756,
+   "eps_ttm": 14.63,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-06-05",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 252.5
+    }
+   ]
+  },
+  "1802": {
+   "target": 100.0,
+   "target_high": 100.0,
+   "target_low": 100.0,
+   "num_est": 1,
+   "rate_date": "2026-11-12",
+   "target_stale": false,
+   "upside": 77.3049645390071,
+   "pe": 33.1764705882353,
+   "eps_ttm": 1.7,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-18",
+     "old": 81.0,
+     "new": 100.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-07",
+     "detected_on": "2026-10-09",
+     "old": 63.0,
+     "new": 81.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-04",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 63.0
+    }
+   ]
+  },
+  "5340": {
+   "target": null,
+   "target_high": null,
+   "target_low": null,
+   "num_est": null,
+   "rate_date": null,
+   "target_stale": false,
+   "upside": null,
+   "pe": 30.31963470319635,
+   "eps_ttm": 2.19,
+   "recent_change": null,
+   "changes": []
+  },
+  "5475": {
+   "target": null,
+   "target_high": null,
+   "target_low": null,
+   "num_est": null,
+   "rate_date": null,
+   "target_stale": false,
+   "upside": null,
+   "pe": 40.79320113314448,
+   "eps_ttm": 3.53,
+   "recent_change": null,
+   "changes": []
+  },
+  "1815": {
+   "target": 196.19,
+   "target_high": 196.19,
+   "target_low": 196.19,
+   "num_est": 1,
+   "rate_date": "2026-07-05",
+   "target_stale": false,
+   "upside": 89.55555555555554,
+   "pe": 23.793103448275865,
+   "eps_ttm": 4.35,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-07-05",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 196.19
+    }
+   ]
+  },
+  "2383": {
+   "target": 8340.5,
+   "target_high": 11700.0,
+   "target_low": 5000.0,
+   "num_est": 20,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 131.35922330097088,
+   "pe": 38.61396743787489,
+   "eps_ttm": 93.36,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-25",
+     "old": 8516.32,
+     "new": 8340.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-17",
+     "detected_on": "2026-11-19",
+     "old": 8589.75,
+     "new": 8516.32
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-29",
+     "detected_on": "2026-10-31",
+     "old": 8400.5,
+     "new": 8589.75
+    }
+   ]
+  },
+  "6213": {
+   "target": 936.2,
+   "target_high": 1465.0,
+   "target_low": 557.0,
+   "num_est": 10,
+   "rate_date": "2026-11-24",
+   "target_stale": false,
+   "upside": 125.04807692307693,
+   "pe": 29.756795422031473,
+   "eps_ttm": 13.98,
+   "recent_change": {
+    "dir": "down",
+    "days": 4
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-24",
+     "detected_on": "2026-11-27",
+     "old": 956.2,
+     "new": 936.2
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-24",
+     "old": 990.22,
+     "new": 956.2
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-15",
+     "detected_on": "2026-11-17",
+     "old": 904.6,
+     "new": 990.22
+    }
+   ]
+  },
+  "6274": {
+   "target": 2256.33,
+   "target_high": 3515.0,
+   "target_low": 1150.0,
+   "num_est": 15,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 197.27667984189722,
+   "pe": 26.15437629221227,
+   "eps_ttm": 29.02,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-25",
+     "old": 2335.36,
+     "new": 2256.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-17",
+     "detected_on": "2026-11-19",
+     "old": 2367.67,
+     "new": 2335.36
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-29",
+     "detected_on": "2026-11-03",
+     "old": 2379.64,
+     "new": 2367.67
+    }
+   ]
+  },
+  "8358": {
+   "target": 702.2,
+   "target_high": 990.0,
+   "target_low": 375.0,
+   "num_est": 5,
+   "rate_date": "2026-11-09",
+   "target_stale": false,
+   "upside": 169.04214559386978,
+   "pe": 32.10332103321033,
+   "eps_ttm": 8.13,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-11",
+     "old": 728.2,
+     "new": 702.2
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-30",
+     "detected_on": "2026-10-03",
+     "old": 755.25,
+     "new": 728.2
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-16",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 755.25
+    }
+   ]
+  },
+  "1303": {
+   "target": 404.43,
+   "target_high": 506.0,
+   "target_low": 300.0,
+   "num_est": 7,
+   "rate_date": "2026-11-23",
+   "target_stale": false,
+   "upside": 67.81327800829875,
+   "pe": 22.5444340505145,
+   "eps_ttm": 10.69,
+   "recent_change": {
+    "dir": "down",
+    "days": 5
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-23",
+     "detected_on": "2026-11-25",
+     "old": 417.29,
+     "new": 404.43
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-21",
+     "detected_on": "2026-10-22",
+     "old": 390.25,
+     "new": 417.29
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-19",
+     "detected_on": "2026-10-21",
+     "old": 365.25,
+     "new": 390.25
+    }
+   ]
+  },
+  "3037": {
+   "target": 1469.0,
+   "target_high": 1820.0,
+   "target_low": 1025.0,
+   "num_est": 15,
+   "rate_date": "2026-11-19",
+   "target_stale": false,
+   "upside": 127.39938080495357,
+   "pe": 31.651151396374328,
+   "eps_ttm": 20.41,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-26",
+     "old": 1437.33,
+     "new": 1469.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-18",
+     "detected_on": "2026-11-19",
+     "old": 1488.21,
+     "new": 1437.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-12",
+     "old": 1475.67,
+     "new": 1488.21
+    }
+   ]
+  },
+  "3189": {
+   "target": 1265.0,
+   "target_high": 1580.0,
+   "target_low": 900.0,
+   "num_est": 12,
+   "rate_date": "2026-11-17",
+   "target_stale": false,
+   "upside": 139.58333333333334,
+   "pe": 54.15384615384615,
+   "eps_ttm": 9.75,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-17",
+     "detected_on": "2026-11-18",
+     "old": 1285.83,
+     "new": 1265.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-15",
+     "detected_on": "2026-11-17",
+     "old": 1316.36,
+     "new": 1285.83
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-11",
+     "old": 1354.0,
+     "new": 1316.36
+    }
+   ]
+  },
+  "8046": {
+   "target": 1819.0,
+   "target_high": 2700.0,
+   "target_low": 1250.0,
+   "num_est": 15,
+   "rate_date": "2026-11-17",
+   "target_stale": false,
+   "upside": 155.11921458625525,
+   "pe": 57.08566853482786,
+   "eps_ttm": 12.49,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-17",
+     "detected_on": "2026-11-18",
+     "old": 1845.0,
+     "new": 1819.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-05",
+     "detected_on": "2026-11-12",
+     "old": 1858.33,
+     "new": 1845.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-25",
+     "detected_on": "2026-10-27",
+     "old": 1835.94,
+     "new": 1858.33
+    }
+   ]
+  },
+  "8021": {
+   "target": 735.0,
+   "target_high": 735.0,
+   "target_low": 735.0,
+   "num_est": 1,
+   "rate_date": "2026-10-19",
+   "target_stale": false,
+   "upside": 185.4368932038835,
+   "pe": 35.61549100968188,
+   "eps_ttm": 7.23,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-19",
+     "detected_on": "2026-10-22",
+     "old": 576.21,
+     "new": 735.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-25",
+     "detected_on": "2026-10-08",
+     "old": 580.0,
+     "new": 576.21
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-25",
+     "detected_on": "2026-09-29",
+     "old": 647.0,
+     "new": 580.0
+    }
+   ]
+  },
+  "8074": {
+   "target": null,
+   "target_high": null,
+   "target_low": null,
+   "num_est": null,
+   "rate_date": null,
+   "target_stale": false,
+   "upside": null,
+   "pe": 19.226519337016573,
+   "eps_ttm": 1.81,
+   "recent_change": null,
+   "changes": []
+  },
+  "3167": {
+   "target": 1020.0,
+   "target_high": 1020.0,
+   "target_low": 1020.0,
+   "num_est": 1,
+   "rate_date": "2026-11-11",
+   "target_stale": false,
+   "upside": 72.88135593220339,
+   "pe": 26.928343222272936,
+   "eps_ttm": 21.91,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-17",
+     "old": 1045.0,
+     "new": 1020.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-28",
+     "detected_on": "2026-09-30",
+     "old": 302.0,
+     "new": 1045.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2025-12-09",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 302.0
+    }
+   ]
+  },
+  "2367": {
+   "target": 91.64,
+   "target_high": 91.64,
+   "target_low": 91.64,
+   "num_est": 1,
+   "rate_date": "2026-05-12",
+   "target_stale": true,
+   "upside": 168.73900293255133,
+   "pe": null,
+   "eps_ttm": -0.77,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-05-12",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 91.64
+    }
+   ]
+  },
+  "3081": {
+   "target": 3429.5,
+   "target_high": 4800.0,
+   "target_low": 1210.0,
+   "num_est": 10,
+   "rate_date": "2026-11-23",
+   "target_stale": false,
+   "upside": 145.84229390681003,
+   "pe": 85.84615384615384,
+   "eps_ttm": 16.25,
+   "recent_change": {
+    "dir": "down",
+    "days": 5
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-23",
+     "detected_on": "2026-11-26",
+     "old": 3699.5,
+     "new": 3429.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-25",
+     "old": 3649.5,
+     "new": 3699.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-30",
+     "detected_on": "2026-11-05",
+     "old": 3699.5,
+     "new": 3649.5
+    }
+   ]
+  },
+  "3163": {
+   "target": 1702.13,
+   "target_high": 1702.13,
+   "target_low": 1702.13,
+   "num_est": 1,
+   "rate_date": "2026-06-18",
+   "target_stale": false,
+   "upside": 378.79887482419133,
+   "pe": 42.934782608695656,
+   "eps_ttm": 8.28,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-06-18",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 1702.13
+    }
+   ]
+  },
+  "3363": {
+   "target": 751.33,
+   "target_high": 866.0,
+   "target_low": 688.0,
+   "num_est": 3,
+   "rate_date": "2026-11-05",
+   "target_stale": false,
+   "upside": 188.41842610364682,
+   "pe": null,
+   "eps_ttm": -1.47,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-05",
+     "detected_on": "2026-11-07",
+     "old": 762.67,
+     "new": 751.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-09",
+     "detected_on": "2026-10-10",
+     "old": 747.0,
+     "new": 762.67
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-29",
+     "detected_on": "2026-10-01",
+     "old": 770.5,
+     "new": 747.0
+    }
+   ]
+  },
+  "6442": {
+   "target": 2500.0,
+   "target_high": 2500.0,
+   "target_low": 2500.0,
+   "num_est": 1,
+   "rate_date": "2026-08-02",
+   "target_stale": false,
+   "upside": 164.27061310782244,
+   "pe": 21.349582487023245,
+   "eps_ttm": 44.31,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-02",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 2500.0
+    }
+   ]
+  },
+  "3450": {
+   "target": 662.5,
+   "target_high": 675.0,
+   "target_low": 650.0,
+   "num_est": 2,
+   "rate_date": "2026-10-21",
+   "target_stale": false,
+   "upside": 136.60714285714283,
+   "pe": 37.94037940379404,
+   "eps_ttm": 7.38,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-21",
+     "detected_on": "2026-10-23",
+     "old": 675.0,
+     "new": 662.5
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-20",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 675.0
+    }
+   ]
+  },
+  "4979": {
+   "target": 568.5,
+   "target_high": 807.0,
+   "target_low": 330.0,
+   "num_est": 2,
+   "rate_date": "2026-11-23",
+   "target_stale": false,
+   "upside": 110.94619666048237,
+   "pe": 39.11465892597968,
+   "eps_ttm": 6.89,
+   "recent_change": {
+    "dir": "down",
+    "days": 5
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-23",
+     "detected_on": "2026-11-26",
+     "old": 603.5,
+     "new": 568.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-14",
+     "old": 743.5,
+     "new": 603.5
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-31",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 743.5
+    }
+   ]
+  },
+  "4991": {
+   "target": 540.5,
+   "target_high": 710.0,
+   "target_low": 385.0,
+   "num_est": 6,
+   "rate_date": "2026-11-05",
+   "target_stale": false,
+   "upside": 121.06339468302659,
+   "pe": 54.09292035398231,
+   "eps_ttm": 4.52,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-05",
+     "detected_on": "2026-11-12",
+     "old": 557.67,
+     "new": 540.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-03",
+     "detected_on": "2026-11-10",
+     "old": 626.17,
+     "new": 557.67
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-03",
+     "detected_on": "2026-11-05",
+     "old": 644.5,
+     "new": 626.17
+    }
+   ]
+  },
+  "4908": {
+   "target": null,
+   "target_high": null,
+   "target_low": null,
+   "num_est": null,
+   "rate_date": null,
+   "target_stale": false,
+   "upside": null,
+   "pe": 46.08540925266904,
+   "eps_ttm": 2.81,
+   "recent_change": null,
+   "changes": []
+  },
+  "4977": {
+   "target": 128.08,
+   "target_high": 128.08,
+   "target_low": 128.08,
+   "num_est": 1,
+   "rate_date": "2025-12-02",
+   "target_stale": true,
+   "upside": -2.229007633587776,
+   "pe": 24.857685009487668,
+   "eps_ttm": 5.27,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2025-12-02",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 128.08
+    }
+   ]
+  },
+  "3234": {
+   "target": 48.07,
+   "target_high": 48.07,
+   "target_low": 48.07,
+   "num_est": 1,
+   "rate_date": "2025-03-27",
+   "target_stale": true,
+   "upside": -51.93,
+   "pe": null,
+   "eps_ttm": -0.62,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2025-03-27",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 48.07
+    }
+   ]
+  },
+  "6451": {
+   "target": null,
+   "target_high": null,
+   "target_low": null,
+   "num_est": null,
+   "rate_date": null,
+   "target_stale": false,
+   "upside": null,
+   "pe": 1075.0,
+   "eps_ttm": 0.18,
+   "recent_change": null,
+   "changes": []
+  },
+  "6426": {
+   "target": 321.0,
+   "target_high": 321.0,
+   "target_low": 321.0,
+   "num_est": 1,
+   "rate_date": "2026-09-30",
+   "target_stale": false,
+   "upside": 34.59119496855345,
+   "pe": 44.83082706766917,
+   "eps_ttm": 5.32,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-30",
+     "detected_on": "2026-10-02",
+     "old": null,
+     "new": 321.0
+    }
+   ]
+  },
+  "3017": {
+   "target": 4262.47,
+   "target_high": 5200.0,
+   "target_low": 3200.0,
+   "num_est": 17,
+   "rate_date": "2026-11-25",
+   "target_stale": false,
+   "upside": 51.959714795008914,
+   "pe": 30.89887640449438,
+   "eps_ttm": 90.78,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-24",
+     "old": 4229.32,
+     "new": 4261.78
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-15",
+     "detected_on": "2026-11-17",
+     "old": 4200.94,
+     "new": 4229.32
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-11",
+     "old": 4248.59,
+     "new": 4200.94
+    }
+   ]
+  },
+  "3324": {
+   "target": 1532.08,
+   "target_high": 2180.0,
+   "target_low": 815.0,
+   "num_est": 13,
+   "rate_date": "2026-11-27",
+   "target_stale": false,
+   "upside": 91.27091136079899,
+   "pe": 17.903442109968708,
+   "eps_ttm": 44.74,
+   "recent_change": {
+    "dir": "down",
+    "days": 1
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-27",
+     "detected_on": "2026-11-28",
+     "old": 1575.54,
+     "new": 1532.08
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-18",
+     "detected_on": "2026-11-21",
+     "old": 1681.5,
+     "new": 1575.54
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-18",
+     "detected_on": "2026-11-20",
+     "old": 1841.3,
+     "new": 1681.5
+    }
+   ]
+  },
+  "2421": {
+   "target": 230.0,
+   "target_high": 265.0,
+   "target_low": 195.0,
+   "num_est": 2,
+   "rate_date": "2026-11-09",
+   "target_stale": false,
+   "upside": 90.08264462809919,
+   "pe": 11.851126346718901,
+   "eps_ttm": 10.21,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-13",
+     "old": 227.5,
+     "new": 230.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-03",
+     "detected_on": "2026-11-04",
+     "old": 213.0,
+     "new": 227.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-21",
+     "detected_on": "2026-10-22",
+     "old": 202.0,
+     "new": 213.0
+    }
+   ]
+  },
+  "3653": {
+   "target": 8185.0,
+   "target_high": 10000.0,
+   "target_low": 5000.0,
+   "num_est": 10,
+   "rate_date": "2026-11-26",
+   "target_stale": false,
+   "upside": 67.55373592630502,
+   "pe": 89.04484141450966,
+   "eps_ttm": 54.86,
+   "recent_change": {
+    "dir": "down",
+    "days": 2
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-26",
+     "detected_on": "2026-11-28",
+     "old": 8429.0,
+     "new": 8185.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-18",
+     "old": 8918.75,
+     "new": 8429.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-13",
+     "old": 8728.57,
+     "new": 8918.75
+    }
+   ]
+  },
+  "8996": {
+   "target": 2198.33,
+   "target_high": 2750.0,
+   "target_low": 1575.0,
+   "num_est": 3,
+   "rate_date": "2026-11-21",
+   "target_stale": false,
+   "upside": 138.68946796959824,
+   "pe": 51.59663865546218,
+   "eps_ttm": 17.85,
+   "recent_change": {
+    "dir": "up",
+    "days": 7
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-21",
+     "detected_on": "2026-11-24",
+     "old": 2048.75,
+     "new": 2198.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-20",
+     "old": 1895.0,
+     "new": 2048.75
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-11",
+     "old": 1970.0,
+     "new": 1895.0
+    }
+   ]
+  },
+  "6805": {
+   "target": 2951.5,
+   "target_high": 4000.0,
+   "target_low": 2380.0,
+   "num_est": 10,
+   "rate_date": "2026-11-22",
+   "target_stale": false,
+   "upside": 82.19135802469135,
+   "pe": 29.540481400437635,
+   "eps_ttm": 54.84,
+   "recent_change": {
+    "dir": "down",
+    "days": 6
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-22",
+     "detected_on": "2026-11-24",
+     "old": 2995.5,
+     "new": 2951.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-14",
+     "detected_on": "2026-11-17",
+     "old": 2950.45,
+     "new": 2995.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-05",
+     "detected_on": "2026-11-10",
+     "old": 2892.27,
+     "new": 2950.45
+    }
+   ]
+  },
+  "2301": {
+   "target": 311.92,
+   "target_high": 400.0,
+   "target_low": 242.0,
+   "num_est": 13,
+   "rate_date": "2026-11-14",
+   "target_stale": false,
+   "upside": 59.549872122762146,
+   "pe": 20.01023541453429,
+   "eps_ttm": 9.77,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-14",
+     "detected_on": "2026-11-17",
+     "old": 310.36,
+     "new": 311.92
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-14",
+     "old": 313.46,
+     "new": 310.36
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-13",
+     "old": 310.0,
+     "new": 313.46
+    }
+   ]
+  },
+  "2308": {
+   "target": 2254.71,
+   "target_high": 4120.0,
+   "target_low": 1500.0,
+   "num_est": 21,
+   "rate_date": "2026-11-16",
+   "target_stale": false,
+   "upside": 100.41866666666665,
+   "pe": 33.78378378378379,
+   "eps_ttm": 33.3,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-16",
+     "detected_on": "2026-11-18",
+     "old": 2271.86,
+     "new": 2254.71
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-14",
+     "old": 2321.09,
+     "new": 2271.86
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-30",
+     "detected_on": "2026-11-03",
+     "old": 2356.32,
+     "new": 2321.09
+    }
+   ]
+  },
+  "3211": {
+   "target": 360.0,
+   "target_high": 360.0,
+   "target_low": 360.0,
+   "num_est": 1,
+   "rate_date": "2026-11-06",
+   "target_stale": false,
+   "upside": 94.59459459459461,
+   "pe": 22.424242424242426,
+   "eps_ttm": 8.25,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-07",
+     "old": 500.0,
+     "new": 360.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-21",
+     "detected_on": "2026-10-27",
+     "old": 508.0,
+     "new": 500.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-06",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 508.0
+    }
+   ]
+  },
+  "4931": {
+   "target": null,
+   "target_high": null,
+   "target_low": null,
+   "num_est": null,
+   "rate_date": null,
+   "target_stale": false,
+   "upside": null,
+   "pe": 17.564102564102566,
+   "eps_ttm": 7.8,
+   "recent_change": null,
+   "changes": []
+  },
+  "6781": {
+   "target": 1390.0,
+   "target_high": 1550.0,
+   "target_low": 1230.0,
+   "num_est": 2,
+   "rate_date": "2026-11-08",
+   "target_stale": false,
+   "upside": 113.19018404907975,
+   "pe": 14.348591549295776,
+   "eps_ttm": 45.44,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-08",
+     "detected_on": "2026-11-12",
+     "old": 1552.5,
+     "new": 1390.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-08",
+     "detected_on": "2026-11-11",
+     "old": 1463.33,
+     "new": 1552.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-08",
+     "detected_on": "2026-11-10",
+     "old": 1420.0,
+     "new": 1463.33
+    }
+   ]
+  },
+  "3023": {
+   "target": 374.0,
+   "target_high": 410.0,
+   "target_low": 330.0,
+   "num_est": 7,
+   "rate_date": "2026-11-24",
+   "target_stale": false,
+   "upside": 39.81308411214955,
+   "pe": 18.95818568391212,
+   "eps_ttm": 14.11,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-06",
+     "old": 369.75,
+     "new": 374.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-30",
+     "detected_on": "2026-11-04",
+     "old": 373.29,
+     "new": 369.75
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-22",
+     "detected_on": "2026-10-28",
+     "old": 379.71,
+     "new": 373.29
+    }
+   ]
+  },
+  "3533": {
+   "target": 2252.69,
+   "target_high": 2500.0,
+   "target_low": 1640.0,
+   "num_est": 13,
+   "rate_date": "2026-11-24",
+   "target_stale": false,
+   "upside": 44.40320512820512,
+   "pe": 19.83471074380165,
+   "eps_ttm": 78.65,
+   "recent_change": {
+    "dir": "down",
+    "days": 4
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-24",
+     "detected_on": "2026-11-27",
+     "old": 2273.75,
+     "new": 2252.69
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-21",
+     "detected_on": "2026-11-24",
+     "old": 2305.67,
+     "new": 2273.75
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-16",
+     "detected_on": "2026-11-19",
+     "old": 2317.67,
+     "new": 2305.67
+    }
+   ]
+  },
+  "3665": {
+   "target": 2774.88,
+   "target_high": 3955.0,
+   "target_low": 1900.0,
+   "num_est": 16,
+   "rate_date": "2026-11-23",
+   "target_stale": false,
+   "upside": 65.17142857142856,
+   "pe": 26.687847498014296,
+   "eps_ttm": 62.95,
+   "recent_change": {
+    "dir": "down",
+    "days": 5
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-23",
+     "detected_on": "2026-11-26",
+     "old": 2809.25,
+     "new": 2774.88
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-24",
+     "old": 2853.0,
+     "new": 2809.25
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-16",
+     "detected_on": "2026-11-19",
+     "old": 3029.53,
+     "new": 2853.0
+    }
+   ]
+  },
+  "6197": {
+   "target": 404.0,
+   "target_high": 404.0,
+   "target_low": 404.0,
+   "num_est": 1,
+   "rate_date": "2026-08-18",
+   "target_stale": false,
+   "upside": 98.52579852579852,
+   "pe": 15.824261275272162,
+   "eps_ttm": 12.86,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-18",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 404.0
+    }
+   ]
+  },
+  "6290": {
+   "target": 323.0,
+   "target_high": 323.0,
+   "target_low": 323.0,
+   "num_est": 1,
+   "rate_date": "2026-06-26",
+   "target_stale": false,
+   "upside": 108.38709677419357,
+   "pe": 14.07811080835604,
+   "eps_ttm": 11.01,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-06-26",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 323.0
+    }
+   ]
+  },
+  "2327": {
+   "target": 855.07,
+   "target_high": 1310.0,
+   "target_low": 318.0,
+   "num_est": 14,
+   "rate_date": "2026-11-22",
+   "target_stale": false,
+   "upside": 148.5668604651163,
+   "pe": 19.534355479841,
+   "eps_ttm": 17.61,
+   "recent_change": {
+    "dir": "down",
+    "days": 6
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-22",
+     "detected_on": "2026-11-24",
+     "old": 896.38,
+     "new": 855.07
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-21",
+     "old": 926.23,
+     "new": 896.38
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-13",
+     "old": 945.79,
+     "new": 926.23
+    }
+   ]
+  },
+  "2492": {
+   "target": 140.0,
+   "target_high": 140.0,
+   "target_low": 140.0,
+   "num_est": 1,
+   "rate_date": "2024-02-29",
+   "target_stale": true,
+   "upside": -32.853717026378895,
+   "pe": 18.209606986899566,
+   "eps_ttm": 11.45,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2024-02-29",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 140.0
+    }
+   ]
+  },
+  "3026": {
+   "target": 797.5,
+   "target_high": 1000.0,
+   "target_low": 580.0,
+   "num_est": 4,
+   "rate_date": "2026-11-11",
+   "target_stale": false,
+   "upside": 125.92067988668556,
+   "pe": 27.321981424148607,
+   "eps_ttm": 12.92,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-17",
+     "old": 995.0,
+     "new": 797.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-21",
+     "detected_on": "2026-10-24",
+     "old": 1040.0,
+     "new": 995.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-05",
+     "detected_on": "2026-10-08",
+     "old": 1000.0,
+     "new": 1040.0
+    }
+   ]
+  },
+  "6173": {
+   "target": 200.0,
+   "target_high": 200.0,
+   "target_low": 200.0,
+   "num_est": 1,
+   "rate_date": "2026-11-23",
+   "target_stale": false,
+   "upside": 39.372822299651574,
+   "pe": 21.709531013615734,
+   "eps_ttm": 6.61,
+   "recent_change": {
+    "dir": "down",
+    "days": 5
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-23",
+     "detected_on": "2026-11-27",
+     "old": 403.0,
+     "new": 200.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-27",
+     "detected_on": "2026-11-20",
+     "old": 428.72,
+     "new": 403.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-21",
+     "detected_on": "2026-10-20",
+     "old": 403.0,
+     "new": 428.72
+    }
+   ]
+  },
+  "2472": {
+   "target": 493.0,
+   "target_high": 493.0,
+   "target_low": 493.0,
+   "num_est": 1,
+   "rate_date": "2026-09-20",
+   "target_stale": false,
+   "upside": 263.8376383763838,
+   "pe": 12.954110898661567,
+   "eps_ttm": 10.46,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-22",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 493.0
+    }
+   ]
+  },
+  "2478": {
+   "target": null,
+   "target_high": null,
+   "target_low": null,
+   "num_est": null,
+   "rate_date": null,
+   "target_stale": false,
+   "upside": null,
+   "pe": 13.349514563106796,
+   "eps_ttm": 6.18,
+   "recent_change": null,
+   "changes": []
+  },
+  "2375": {
+   "target": 64.0,
+   "target_high": 64.0,
+   "target_low": 64.0,
+   "num_est": 1,
+   "rate_date": "2025-08-27",
+   "target_stale": true,
+   "upside": -22.51815980629539,
+   "pe": 15.915221579961463,
+   "eps_ttm": 5.19,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2025-08-27",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 64.0
+    }
+   ]
+  },
+  "2356": {
+   "target": 58.5,
+   "target_high": 65.0,
+   "target_low": 54.0,
+   "num_est": 8,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 39.618138424821005,
+   "pe": 13.737704918032787,
+   "eps_ttm": 3.05,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-24",
+     "old": 59.0,
+     "new": 58.43
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-21",
+     "old": 60.72,
+     "new": 59.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-17",
+     "old": 62.19,
+     "new": 60.72
+    }
+   ]
+  },
+  "2382": {
+   "target": 380.32,
+   "target_high": 450.0,
+   "target_low": 270.0,
+   "num_est": 19,
+   "rate_date": "2026-11-22",
+   "target_stale": false,
+   "upside": 36.80575539568345,
+   "pe": 10.791925465838508,
+   "eps_ttm": 25.76,
+   "recent_change": {
+    "dir": "down",
+    "days": 6
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-22",
+     "detected_on": "2026-11-24",
+     "old": 398.67,
+     "new": 380.32
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-17",
+     "old": 415.0,
+     "new": 398.67
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-14",
+     "old": 418.95,
+     "new": 415.0
+    }
+   ]
+  },
+  "3231": {
+   "target": 300.62,
+   "target_high": 365.0,
+   "target_low": 250.0,
+   "num_est": 13,
+   "rate_date": "2026-11-17",
+   "target_stale": false,
+   "upside": 85.5679012345679,
+   "pe": 10.043397396156232,
+   "eps_ttm": 16.13,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-14",
+     "old": 293.94,
+     "new": 299.86
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-13",
+     "old": 285.38,
+     "new": 293.94
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-10",
+     "old": 280.65,
+     "new": 285.38
+    }
+   ]
+  },
+  "3706": {
+   "target": 104.6,
+   "target_high": 104.6,
+   "target_low": 104.6,
+   "num_est": 1,
+   "rate_date": "2026-11-25",
+   "target_stale": false,
+   "upside": 77.28813559322032,
+   "pe": 10.786106032906766,
+   "eps_ttm": 5.47,
+   "recent_change": {
+    "dir": "down",
+    "days": 3
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-25",
+     "detected_on": "2026-11-28",
+     "old": 106.36,
+     "new": 104.6
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-11",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 106.36
+    }
+   ]
+  },
+  "6669": {
+   "target": 2706.78,
+   "target_high": 4000.0,
+   "target_low": 1800.0,
+   "num_est": 18,
+   "rate_date": "2026-11-21",
+   "target_stale": false,
+   "upside": 62.08263473053894,
+   "pe": 6.13857746737732,
+   "eps_ttm": 272.05,
+   "recent_change": {
+    "dir": "up",
+    "days": 7
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-21",
+     "detected_on": "2026-11-24",
+     "old": 2692.81,
+     "new": 2706.78
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-13",
+     "old": 2731.79,
+     "new": 2692.81
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-12",
+     "old": 2770.38,
+     "new": 2731.79
+    }
+   ]
+  },
+  "2059": {
+   "target": 11606.14,
+   "target_high": 13850.0,
+   "target_low": 8390.0,
+   "num_est": 7,
+   "rate_date": "2026-11-26",
+   "target_stale": false,
+   "upside": 65.21195729537365,
+   "pe": 25.957949968591805,
+   "eps_ttm": 270.63,
+   "recent_change": {
+    "dir": "down",
+    "days": 2
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-26",
+     "detected_on": "2026-11-28",
+     "old": 12071.33,
+     "new": 11606.14
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-23",
+     "detected_on": "2026-11-26",
+     "old": 12807.6,
+     "new": 12071.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-21",
+     "detected_on": "2026-11-24",
+     "old": 13476.86,
+     "new": 12807.6
+    }
+   ]
+  },
+  "3693": {
+   "target": null,
+   "target_high": null,
+   "target_low": null,
+   "num_est": null,
+   "rate_date": null,
+   "target_stale": false,
+   "upside": null,
+   "pe": 20.72898032200358,
+   "eps_ttm": 22.36,
+   "recent_change": null,
+   "changes": []
+  },
+  "8210": {
+   "target": 812.44,
+   "target_high": 1400.0,
+   "target_low": 582.0,
+   "num_est": 9,
+   "rate_date": "2026-11-22",
+   "target_stale": false,
+   "upside": 71.40084388185655,
+   "pe": 12.311688311688311,
+   "eps_ttm": 38.5,
+   "recent_change": {
+    "dir": "down",
+    "days": 6
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-22",
+     "detected_on": "2026-11-24",
+     "old": 876.2,
+     "new": 812.44
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-13",
+     "old": 1015.56,
+     "new": 876.2
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-12",
+     "old": 1036.33,
+     "new": 1015.56
+    }
+   ]
+  },
+  "3376": {
+   "target": 231.75,
+   "target_high": 300.0,
+   "target_low": 124.0,
+   "num_est": 4,
+   "rate_date": "2026-11-25",
+   "target_stale": false,
+   "upside": 170.4200700116686,
+   "pe": 108.48101265822784,
+   "eps_ttm": 0.79,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-17",
+     "old": 241.4,
+     "new": 231.75
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-05",
+     "detected_on": "2026-11-10",
+     "old": 266.6,
+     "new": 241.4
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-22",
+     "detected_on": "2026-10-27",
+     "old": 262.5,
+     "new": 266.6
+    }
+   ]
+  },
+  "2376": {
+   "target": 446.89,
+   "target_high": 540.0,
+   "target_low": 370.0,
+   "num_est": 9,
+   "rate_date": "2026-11-22",
+   "target_stale": false,
+   "upside": 63.39670932358317,
+   "pe": 7.8254649499284685,
+   "eps_ttm": 34.95,
+   "recent_change": {
+    "dir": "up",
+    "days": 6
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-22",
+     "detected_on": "2026-11-24",
+     "old": 441.2,
+     "new": 446.89
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-16",
+     "detected_on": "2026-11-19",
+     "old": 467.7,
+     "new": 441.2
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-16",
+     "detected_on": "2026-11-17",
+     "old": 492.2,
+     "new": 467.7
+    }
+   ]
+  },
+  "4938": {
+   "target": 98.0,
+   "target_high": 120.0,
+   "target_low": 71.0,
+   "num_est": 9,
+   "rate_date": "2026-11-16",
+   "target_stale": false,
+   "upside": 16.113744075829374,
+   "pe": 14.755244755244757,
+   "eps_ttm": 5.72,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-17",
+     "old": 97.41,
+     "new": 98.37
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-30",
+     "detected_on": "2026-11-04",
+     "old": 96.49,
+     "new": 97.41
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-08",
+     "detected_on": "2026-10-13",
+     "old": 94.31,
+     "new": 96.49
+    }
+   ]
+  },
+  "2317": {
+   "target": 339.37,
+   "target_high": 400.0,
+   "target_low": 267.0,
+   "num_est": 17,
+   "rate_date": "2026-11-26",
+   "target_stale": false,
+   "upside": 54.96347031963471,
+   "pe": 13.216656608328304,
+   "eps_ttm": 16.57,
+   "recent_change": {
+    "dir": "up",
+    "days": 2
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-26",
+     "detected_on": "2026-11-28",
+     "old": 337.49,
+     "new": 339.37
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-22",
+     "detected_on": "2026-11-24",
+     "old": 343.81,
+     "new": 337.49
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-21",
+     "old": 346.97,
+     "new": 343.81
+    }
+   ]
+  },
+  "2454": {
+   "target": 6175.89,
+   "target_high": 10400.0,
+   "target_low": 4000.0,
+   "num_est": 27,
+   "rate_date": "2026-11-13",
+   "target_stale": false,
+   "upside": 67.82309782608698,
+   "pe": 59.02165196471532,
+   "eps_ttm": 62.35,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-14",
+     "old": 6108.89,
+     "new": 6149.96
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-13",
+     "old": 6072.46,
+     "new": 6108.89
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-03",
+     "detected_on": "2026-11-05",
+     "old": 6126.07,
+     "new": 6072.46
+    }
+   ]
+  },
+  "3443": {
+   "target": 9240.27,
+   "target_high": 12000.0,
+   "target_low": 6700.0,
+   "num_est": 15,
+   "rate_date": "2026-11-24",
+   "target_stale": false,
+   "upside": 81.537721021611,
+   "pe": 102.8490604162457,
+   "eps_ttm": 49.49,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-18",
+     "old": 9173.6,
+     "new": 9240.27
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-17",
+     "old": 8858.0,
+     "new": 9173.6
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-13",
+     "old": 8679.38,
+     "new": 8858.0
+    }
+   ]
+  },
+  "3661": {
+   "target": 5651.8,
+   "target_high": 7699.0,
+   "target_low": 4535.0,
+   "num_est": 15,
+   "rate_date": "2026-11-22",
+   "target_stale": false,
+   "upside": 57.21279554937413,
+   "pe": 38.43686517694857,
+   "eps_ttm": 93.53,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-13",
+     "old": 5799.82,
+     "new": 5666.59
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-10",
+     "old": 5977.47,
+     "new": 5799.82
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-15",
+     "detected_on": "2026-10-16",
+     "old": 5854.0,
+     "new": 5977.47
+    }
+   ]
+  },
+  "3529": {
+   "target": 3660.0,
+   "target_high": 5100.0,
+   "target_low": 3000.0,
+   "num_est": 5,
+   "rate_date": "2026-11-27",
+   "target_stale": false,
+   "upside": 96.24664879356568,
+   "pe": 58.55572998430141,
+   "eps_ttm": 31.85,
+   "recent_change": {
+    "dir": "down",
+    "days": 1
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-27",
+     "detected_on": "2026-11-28",
+     "old": 3680.83,
+     "new": 3660.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-26",
+     "detected_on": "2026-11-27",
+     "old": 3630.71,
+     "new": 3680.83
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-19",
+     "old": 3745.0,
+     "new": 3630.71
+    }
+   ]
+  },
+  "6643": {
+   "target": 445.0,
+   "target_high": 550.0,
+   "target_low": 340.0,
+   "num_est": 2,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 43.780290791599356,
+   "pe": 207.71812080536913,
+   "eps_ttm": 1.49,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-21",
+     "old": 488.33,
+     "new": 445.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-11",
+     "old": 520.0,
+     "new": 488.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-10",
+     "old": 526.67,
+     "new": 520.0
+    }
+   ]
+  },
+  "2345": {
+   "target": 2967.8,
+   "target_high": 3700.0,
+   "target_low": 2250.0,
+   "num_est": 10,
+   "rate_date": "2026-11-14",
+   "target_stale": false,
+   "upside": 90.85530546623795,
+   "pe": 21.28970427163198,
+   "eps_ttm": 73.04,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-14",
+     "detected_on": "2026-11-19",
+     "old": 3043.11,
+     "new": 2967.8
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-14",
+     "detected_on": "2026-11-18",
+     "old": 3071.8,
+     "new": 3043.11
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-14",
+     "old": 3307.56,
+     "new": 3071.8
+    }
+   ]
+  },
+  "6285": {
+   "target": 264.4,
+   "target_high": 380.0,
+   "target_low": 200.0,
+   "num_est": 5,
+   "rate_date": "2026-11-27",
+   "target_stale": false,
+   "upside": 31.542288557213926,
+   "pe": 16.529605263157894,
+   "eps_ttm": 12.16,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-17",
+     "old": 287.0,
+     "new": 264.4
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-14",
+     "old": 302.0,
+     "new": 287.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-12",
+     "old": 322.4,
+     "new": 302.0
+    }
+   ]
+  },
+  "5274": {
+   "target": 19733.8,
+   "target_high": 23590.0,
+   "target_low": 10000.0,
+   "num_est": 15,
+   "rate_date": "2026-11-18",
+   "target_stale": false,
+   "upside": 105.56041666666664,
+   "pe": 59.44272445820433,
+   "eps_ttm": 161.5,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-16",
+     "detected_on": "2026-11-19",
+     "old": 20700.44,
+     "new": 19733.8
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-11",
+     "old": 21349.38,
+     "new": 20700.44
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-05",
+     "detected_on": "2026-11-07",
+     "old": 22884.38,
+     "new": 21349.38
+    }
+   ]
+  },
+  "3035": {
+   "target": 197.06,
+   "target_high": 225.0,
+   "target_low": 120.0,
+   "num_est": 9,
+   "rate_date": "2026-11-18",
+   "target_stale": false,
+   "upside": 18.354354354354353,
+   "pe": 54.95049504950495,
+   "eps_ttm": 3.03,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-08",
+     "detected_on": "2026-11-10",
+     "old": 193.95,
+     "new": 197.06
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-27",
+     "detected_on": "2026-10-30",
+     "old": 195.77,
+     "new": 193.95
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-27",
+     "detected_on": "2026-10-29",
+     "old": 189.5,
+     "new": 195.77
+    }
+   ]
+  },
+  "2379": {
+   "target": 829.46,
+   "target_high": 920.0,
+   "target_low": 680.0,
+   "num_est": 13,
+   "rate_date": "2026-11-21",
+   "target_stale": false,
+   "upside": 9.862251655629152,
+   "pe": 25.953936060501892,
+   "eps_ttm": 29.09,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-20",
+     "old": 818.07,
+     "new": 829.46
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-15",
+     "detected_on": "2026-11-17",
+     "old": 826.87,
+     "new": 818.07
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-08",
+     "detected_on": "2026-11-10",
+     "old": 819.88,
+     "new": 826.87
+    }
+   ]
+  },
+  "5269": {
+   "target": 1462.13,
+   "target_high": 1725.0,
+   "target_low": 1170.0,
+   "num_est": 8,
+   "rate_date": "2026-11-11",
+   "target_stale": false,
+   "upside": 30.54732142857144,
+   "pe": 11.341772151898734,
+   "eps_ttm": 98.75,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-17",
+     "old": 1502.75,
+     "new": 1462.13
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 1667.5,
+     "new": 1502.75
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-03",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 1667.5
+    }
+   ]
+  },
+  "3034": {
+   "target": 520.71,
+   "target_high": 640.0,
+   "target_low": 414.0,
+   "num_est": 14,
+   "rate_date": "2026-11-15",
+   "target_stale": false,
+   "upside": 17.541760722347632,
+   "pe": 13.568147013782543,
+   "eps_ttm": 32.65,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-15",
+     "detected_on": "2026-11-18",
+     "old": 529.33,
+     "new": 520.71
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-14",
+     "detected_on": "2026-11-17",
+     "old": 532.19,
+     "new": 529.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-11",
+     "old": 544.4,
+     "new": 532.19
+    }
+   ]
+  },
+  "6526": {
+   "target": 870.0,
+   "target_high": 920.0,
+   "target_low": 760.0,
+   "num_est": 4,
+   "rate_date": "2026-11-14",
+   "target_stale": false,
+   "upside": 34.6749226006192,
+   "pe": 33.66336633663366,
+   "eps_ttm": 19.19,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-14",
+     "detected_on": "2026-11-17",
+     "old": 836.0,
+     "new": 870.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-13",
+     "old": 801.67,
+     "new": 836.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-03",
+     "detected_on": "2026-11-10",
+     "old": 796.0,
+     "new": 801.67
+    }
+   ]
+  },
+  "4919": {
+   "target": 95.0,
+   "target_high": 95.0,
+   "target_low": 95.0,
+   "num_est": 1,
+   "rate_date": "2026-10-19",
+   "target_stale": false,
+   "upside": 7.954545454545459,
+   "pe": null,
+   "eps_ttm": -3.46,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-14",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 95.0
+    }
+   ]
+  },
+  "2303": {
+   "target": 153.11,
+   "target_high": 258.0,
+   "target_low": 79.0,
+   "num_est": 22,
+   "rate_date": "2026-11-21",
+   "target_stale": false,
+   "upside": 74.98285714285716,
+   "pe": 12.867647058823529,
+   "eps_ttm": 6.8,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-30",
+     "detected_on": "2026-10-31",
+     "old": 151.31,
+     "new": 152.73
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-29",
+     "detected_on": "2026-10-30",
+     "old": 147.21,
+     "new": 151.31
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-28",
+     "detected_on": "2026-10-29",
+     "old": 148.64,
+     "new": 147.21
+    }
+   ]
+  },
+  "5347": {
+   "target": 173.2,
+   "target_high": 250.0,
+   "target_low": 118.0,
+   "num_est": 15,
+   "rate_date": "2026-11-13",
+   "target_stale": false,
+   "upside": 42.551440329218096,
+   "pe": 22.171532846715326,
+   "eps_ttm": 5.48,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-14",
+     "old": 175.8,
+     "new": 173.2
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-13",
+     "old": 181.24,
+     "new": 175.8
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-10",
+     "old": 193.12,
+     "new": 181.24
+    }
+   ]
+  },
+  "6770": {
+   "target": 91.32,
+   "target_high": 125.0,
+   "target_low": 54.0,
+   "num_est": 5,
+   "rate_date": "2026-11-10",
+   "target_stale": false,
+   "upside": 80.83168316831681,
+   "pe": 9.439252336448599,
+   "eps_ttm": 5.35,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 102.72,
+     "new": 91.32
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-22",
+     "detected_on": "2026-10-23",
+     "old": 97.27,
+     "new": 102.72
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-08",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 97.27
+    }
+   ]
+  },
+  "2330": {
+   "target": 3444.22,
+   "target_high": 5000.0,
+   "target_low": 2700.0,
+   "num_est": 32,
+   "rate_date": "2026-11-11",
+   "target_stale": false,
+   "upside": 57.99174311926605,
+   "pe": 22.18377938333164,
+   "eps_ttm": 98.27,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-05",
+     "detected_on": "2026-11-12",
+     "old": 3452.19,
+     "new": 3430.31
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-05",
+     "detected_on": "2026-11-06",
+     "old": 3427.33,
+     "new": 3452.19
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-29",
+     "detected_on": "2026-11-04",
+     "old": 3397.5,
+     "new": 3427.33
+    }
+   ]
+  },
+  "6691": {
+   "target": 836.0,
+   "target_high": 922.0,
+   "target_low": 750.0,
+   "num_est": 2,
+   "rate_date": "2026-11-10",
+   "target_stale": false,
+   "upside": 59.847036328871894,
+   "pe": 13.274111675126903,
+   "eps_ttm": 39.4,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-17",
+     "old": 856.0,
+     "new": 836.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-30",
+     "detected_on": "2026-10-03",
+     "old": 790.0,
+     "new": 856.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-28",
+     "detected_on": "2026-10-01",
+     "old": 636.36,
+     "new": 790.0
+    }
+   ]
+  },
+  "6196": {
+   "target": 637.75,
+   "target_high": 750.0,
+   "target_low": 555.0,
+   "num_est": 4,
+   "rate_date": "2026-11-09",
+   "target_stale": false,
+   "upside": 91.22938530734632,
+   "pe": 15.152203543843706,
+   "eps_ttm": 22.01,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-12",
+     "old": 700.25,
+     "new": 637.75
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-06",
+     "detected_on": "2026-10-10",
+     "old": 655.25,
+     "new": 700.25
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-07",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 655.25
+    }
+   ]
+  },
+  "6139": {
+   "target": 1480.0,
+   "target_high": 1480.0,
+   "target_low": 1480.0,
+   "num_est": 1,
+   "rate_date": "2026-09-28",
+   "target_stale": false,
+   "upside": 147.90619765494137,
+   "pe": 10.970231532524807,
+   "eps_ttm": 54.42,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-09-28",
+     "detected_on": "2026-09-30",
+     "old": 1500.0,
+     "new": 1480.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-07",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 1500.0
+    }
+   ]
+  },
+  "5536": {
+   "target": 1090.5,
+   "target_high": 1415.0,
+   "target_low": 766.0,
+   "num_est": 2,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 76.74230145867098,
+   "pe": 13.81549484997761,
+   "eps_ttm": 44.66,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-25",
+     "old": 1357.5,
+     "new": 1090.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-07",
+     "detected_on": "2026-10-09",
+     "old": 1300.0,
+     "new": 1357.5
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-20",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 1300.0
+    }
+   ]
+  },
+  "2404": {
+   "target": 1357.5,
+   "target_high": 1550.0,
+   "target_low": 1165.0,
+   "num_est": 2,
+   "rate_date": "2026-11-12",
+   "target_stale": false,
+   "upside": 46.2823275862069,
+   "pe": 12.468090823592636,
+   "eps_ttm": 74.43,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-18",
+     "old": 1687.5,
+     "new": 1357.5
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-12",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 1687.5
+    }
+   ]
+  },
+  "2464": {
+   "target": 178.63,
+   "target_high": 178.63,
+   "target_low": 178.63,
+   "num_est": 1,
+   "rate_date": "2026-08-19",
+   "target_stale": false,
+   "upside": 32.31851851851852,
+   "pe": 42.05607476635514,
+   "eps_ttm": 3.21,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-19",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 178.63
+    }
+   ]
+  },
+  "3583": {
+   "target": 930.0,
+   "target_high": 1100.0,
+   "target_low": 760.0,
+   "num_est": 2,
+   "rate_date": "2026-11-19",
+   "target_stale": false,
+   "upside": 129.91347342398024,
+   "pe": 18.25361010830325,
+   "eps_ttm": 22.16,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-20",
+     "old": 1083.33,
+     "new": 930.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-18",
+     "detected_on": "2026-09-21",
+     "old": 1075.0,
+     "new": 1083.33
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-16",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 1075.0
+    }
+   ]
+  },
+  "3131": {
+   "target": 3188.83,
+   "target_high": 4400.0,
+   "target_low": 1370.0,
+   "num_est": 6,
+   "rate_date": "2026-11-25",
+   "target_stale": false,
+   "upside": 118.41301369863015,
+   "pe": 24.34550608637652,
+   "eps_ttm": 59.97,
+   "recent_change": {
+    "dir": "down",
+    "days": 3
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-25",
+     "detected_on": "2026-11-28",
+     "old": 3465.5,
+     "new": 3188.83
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-23",
+     "detected_on": "2026-11-26",
+     "old": 3526.63,
+     "new": 3465.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-03",
+     "detected_on": "2026-11-05",
+     "old": 3606.25,
+     "new": 3526.63
+    }
+   ]
+  },
+  "2467": {
+   "target": 429.33,
+   "target_high": 480.0,
+   "target_low": 358.0,
+   "num_est": 3,
+   "rate_date": "2026-11-18",
+   "target_stale": false,
+   "upside": 75.23673469387755,
+   "pe": 19.789983844911145,
+   "eps_ttm": 12.38,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-18",
+     "detected_on": "2026-11-21",
+     "old": 561.67,
+     "new": 429.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-12",
+     "old": 661.67,
+     "new": 561.67
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-11",
+     "old": 752.5,
+     "new": 661.67
+    }
+   ]
+  },
+  "6187": {
+   "target": 1528.57,
+   "target_high": 2000.0,
+   "target_low": 800.0,
+   "num_est": 7,
+   "rate_date": "2026-11-21",
+   "target_stale": false,
+   "upside": 120.57287157287155,
+   "pe": 29.240506329113924,
+   "eps_ttm": 23.7,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-08",
+     "detected_on": "2026-10-10",
+     "old": 1468.57,
+     "new": 1528.57
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-28",
+     "detected_on": "2026-10-02",
+     "old": 1580.0,
+     "new": 1468.57
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-14",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 1580.0
+    }
+   ]
+  },
+  "6239": {
+   "target": 359.57,
+   "target_high": 500.0,
+   "target_low": 280.0,
+   "num_est": 7,
+   "rate_date": "2026-11-13",
+   "target_stale": false,
+   "upside": 76.6928746928747,
+   "pe": 17.588591184096803,
+   "eps_ttm": 11.57,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-18",
+     "old": 369.63,
+     "new": 359.57
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-22",
+     "detected_on": "2026-09-23",
+     "old": 360.78,
+     "new": 369.63
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-19",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 360.78
+    }
+   ]
+  },
+  "3711": {
+   "target": 869.5,
+   "target_high": 1050.0,
+   "target_low": 626.0,
+   "num_est": 20,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 69.16342412451361,
+   "pe": 29.287749287749286,
+   "eps_ttm": 17.55,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-12",
+     "old": 877.05,
+     "new": 869.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-30",
+     "detected_on": "2026-11-04",
+     "old": 866.8,
+     "new": 877.05
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-30",
+     "detected_on": "2026-11-03",
+     "old": 844.55,
+     "new": 866.8
+    }
+   ]
+  },
+  "3374": {
+   "target": 357.0,
+   "target_high": 357.0,
+   "target_low": 357.0,
+   "num_est": 1,
+   "rate_date": "2026-09-12",
+   "target_stale": false,
+   "upside": 8.018154311649006,
+   "pe": 47.01280227596017,
+   "eps_ttm": 7.03,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-12",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 357.0
+    }
+   ]
+  },
+  "2449": {
+   "target": 317.36,
+   "target_high": 360.0,
+   "target_low": 280.0,
+   "num_est": 14,
+   "rate_date": "2026-11-09",
+   "target_stale": false,
+   "upside": 72.47826086956522,
+   "pe": 23.5595390524968,
+   "eps_ttm": 7.81,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-14",
+     "old": 319.93,
+     "new": 317.36
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-13",
+     "old": 323.5,
+     "new": 319.93
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-11",
+     "old": 325.64,
+     "new": 323.5
+    }
+   ]
+  },
+  "6257": {
+   "target": 315.5,
+   "target_high": 327.0,
+   "target_low": 304.0,
+   "num_est": 2,
+   "rate_date": "2026-10-12",
+   "target_stale": false,
+   "upside": 118.33910034602076,
+   "pe": 14.912280701754387,
+   "eps_ttm": 9.69,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-12",
+     "detected_on": "2026-10-15",
+     "old": 302.5,
+     "new": 315.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-18",
+     "detected_on": "2026-09-22",
+     "old": 314.5,
+     "new": 302.5
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-29",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 314.5
+    }
+   ]
+  },
+  "6147": {
+   "target": 291.88,
+   "target_high": 365.0,
+   "target_low": 225.0,
+   "num_est": 8,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 125.38996138996139,
+   "pe": 23.761467889908257,
+   "eps_ttm": 5.45,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-02",
+     "detected_on": "2026-11-05",
+     "old": 286.88,
+     "new": 291.88
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-02",
+     "detected_on": "2026-11-03",
+     "old": 294.29,
+     "new": 286.88
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-26",
+     "detected_on": "2026-10-29",
+     "old": 286.67,
+     "new": 294.29
+    }
+   ]
+  },
+  "3264": {
+   "target": 358.5,
+   "target_high": 395.0,
+   "target_low": 322.0,
+   "num_est": 2,
+   "rate_date": "2026-10-15",
+   "target_stale": false,
+   "upside": 134.31372549019608,
+   "pe": 16.487068965517242,
+   "eps_ttm": 9.28,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-15",
+     "detected_on": "2026-10-20",
+     "old": 331.0,
+     "new": 358.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-18",
+     "detected_on": "2026-09-22",
+     "old": 307.5,
+     "new": 331.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-09",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 307.5
+    }
+   ]
+  },
+  "7734": {
+   "target": 4660.0,
+   "target_high": 4660.0,
+   "target_low": 4660.0,
+   "num_est": 1,
+   "rate_date": "2026-10-24",
+   "target_stale": false,
+   "upside": 219.17808219178082,
+   "pe": 26.857983811626195,
+   "eps_ttm": 54.36,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-24",
+     "detected_on": "2026-10-27",
+     "old": 4580.0,
+     "new": 4660.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-30",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 4580.0
+    }
+   ]
+  },
+  "6640": {
+   "target": 1105.0,
+   "target_high": 1105.0,
+   "target_low": 1105.0,
+   "num_est": 1,
+   "rate_date": "2026-08-07",
+   "target_stale": false,
+   "upside": 67.93313069908815,
+   "pe": 29.573033707865168,
+   "eps_ttm": 22.25,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-07",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 1105.0
+    }
+   ]
+  },
+  "3481": {
+   "target": 28.8,
+   "target_high": 28.8,
+   "target_low": 28.8,
+   "num_est": 1,
+   "rate_date": "2026-11-26",
+   "target_stale": false,
+   "upside": -11.520737327188934,
+   "pe": 18.815028901734102,
+   "eps_ttm": 1.73,
+   "recent_change": {
+    "dir": "down",
+    "days": 2
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-26",
+     "detected_on": "2026-11-27",
+     "old": 35.9,
+     "new": 28.8
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-12",
+     "detected_on": "2026-11-14",
+     "old": 34.5,
+     "new": 35.9
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-21",
+     "detected_on": "2026-10-22",
+     "old": 56.08,
+     "new": 34.5
+    }
+   ]
+  },
+  "8150": {
+   "target": 155.0,
+   "target_high": 155.0,
+   "target_low": 155.0,
+   "num_est": 1,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 125.94752186588924,
+   "pe": 14.91304347826087,
+   "eps_ttm": 4.6,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-21",
+     "old": 122.0,
+     "new": 155.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-12",
+     "old": 124.75,
+     "new": 122.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-16",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 124.75
+    }
+   ]
+  },
+  "8064": {
+   "target": 60.0,
+   "target_high": 60.0,
+   "target_low": 60.0,
+   "num_est": 1,
+   "rate_date": "2024-10-19",
+   "target_stale": true,
+   "upside": -18.144611186903138,
+   "pe": 33.470319634703195,
+   "eps_ttm": 2.19,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2024-10-19",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 60.0
+    }
+   ]
+  },
+  "7751": {
+   "target": 1610.0,
+   "target_high": 1625.0,
+   "target_low": 1595.0,
+   "num_est": 2,
+   "rate_date": "2026-10-16",
+   "target_stale": false,
+   "upside": 90.75829383886256,
+   "pe": 30.480317804261464,
+   "eps_ttm": 27.69,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-16",
+     "detected_on": "2026-11-17",
+     "old": 1800.0,
+     "new": 1610.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-06",
+     "old": 1610.0,
+     "new": 1800.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-16",
+     "detected_on": "2026-10-20",
+     "old": 1873.33,
+     "new": 1610.0
+    }
+   ]
+  },
+  "7769": {
+   "target": 8797.87,
+   "target_high": 12600.0,
+   "target_low": 3400.0,
+   "num_est": 15,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 187.98265139116205,
+   "pe": 26.41819439640263,
+   "eps_ttm": 115.64,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-25",
+     "old": 9131.2,
+     "new": 8797.87
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-12",
+     "old": 9328.79,
+     "new": 9131.2
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-07",
+     "detected_on": "2026-11-10",
+     "old": 9111.44,
+     "new": 9328.79
+    }
+   ]
+  },
+  "2360": {
+   "target": 2894.0,
+   "target_high": 4000.0,
+   "target_low": 2400.0,
+   "num_est": 15,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 170.46728971962617,
+   "pe": 26.33522028058085,
+   "eps_ttm": 40.63,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-20",
+     "detected_on": "2026-11-24",
+     "old": 2863.13,
+     "new": 2894.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-21",
+     "old": 2899.29,
+     "new": 2863.13
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-05",
+     "old": 2924.29,
+     "new": 2899.29
+    }
+   ]
+  },
+  "1560": {
+   "target": 977.5,
+   "target_high": 1060.0,
+   "target_low": 860.0,
+   "num_est": 8,
+   "rate_date": "2026-11-10",
+   "target_stale": false,
+   "upside": 49.23664122137406,
+   "pe": 48.161764705882355,
+   "eps_ttm": 13.6,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-10",
+     "old": 954.0,
+     "new": 973.75
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-29",
+     "detected_on": "2026-11-03",
+     "old": 938.6,
+     "new": 954.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-30",
+     "detected_on": "2026-10-01",
+     "old": 912.6,
+     "new": 938.6
+    }
+   ]
+  },
+  "3680": {
+   "target": 555.0,
+   "target_high": 610.0,
+   "target_low": 500.0,
+   "num_est": 2,
+   "rate_date": "2026-11-18",
+   "target_stale": false,
+   "upside": 59.25394548063127,
+   "pe": 19.611705120990433,
+   "eps_ttm": 17.77,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-18",
+     "detected_on": "2026-11-21",
+     "old": 720.0,
+     "new": 555.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-19",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 720.0
+    }
+   ]
+  },
+  "5434": {
+   "target": 626.45,
+   "target_high": 698.91,
+   "target_low": 554.0,
+   "num_est": 2,
+   "rate_date": "2026-11-22",
+   "target_stale": false,
+   "upside": 46.19603267211203,
+   "pe": 13.59023152553124,
+   "eps_ttm": 31.53,
+   "recent_change": {
+    "dir": "down",
+    "days": 6
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-22",
+     "detected_on": "2026-11-24",
+     "old": 632.98,
+     "new": 626.45
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-19",
+     "detected_on": "2026-11-21",
+     "old": 627.31,
+     "new": 632.98
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-18",
+     "detected_on": "2026-11-20",
+     "old": 645.0,
+     "new": 627.31
+    }
+   ]
+  },
+  "4749": {
+   "target": 1062.67,
+   "target_high": 1680.0,
+   "target_low": 800.0,
+   "num_est": 6,
+   "rate_date": "2026-11-25",
+   "target_stale": false,
+   "upside": 81.03407155025555,
+   "pe": 37.50798722044728,
+   "eps_ttm": 15.65,
+   "recent_change": {
+    "dir": "down",
+    "days": 3
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-25",
+     "detected_on": "2026-11-26",
+     "old": 1110.0,
+     "new": 1062.67
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-15",
+     "detected_on": "2026-11-17",
+     "old": 1055.71,
+     "new": 1110.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-08",
+     "detected_on": "2026-10-14",
+     "old": 951.67,
+     "new": 1055.71
+    }
+   ]
+  },
+  "4772": {
+   "target": 288.75,
+   "target_high": 325.0,
+   "target_low": 200.0,
+   "num_est": 4,
+   "rate_date": "2026-11-25",
+   "target_stale": false,
+   "upside": 62.2191011235955,
+   "pe": 29.716193656093488,
+   "eps_ttm": 5.99,
+   "recent_change": {
+    "dir": "down",
+    "days": 3
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-25",
+     "detected_on": "2026-11-27",
+     "old": 318.33,
+     "new": 288.75
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-25",
+     "detected_on": "2026-11-26",
+     "old": 313.2,
+     "new": 318.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-09-29",
+     "detected_on": "2026-10-01",
+     "old": 310.25,
+     "new": 313.2
+    }
+   ]
+  },
+  "1773": {
+   "target": 200.0,
+   "target_high": 200.0,
+   "target_low": 200.0,
+   "num_est": 1,
+   "rate_date": "2026-09-29",
+   "target_stale": false,
+   "upside": 44.404332129963905,
+   "pe": 16.06728538283063,
+   "eps_ttm": 8.62,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-07",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 200.0
+    }
+   ]
+  },
+  "3030": {
+   "target": 160.0,
+   "target_high": 160.0,
+   "target_low": 160.0,
+   "num_est": 1,
+   "rate_date": "2025-06-27",
+   "target_stale": true,
+   "upside": -25.233644859813086,
+   "pe": 15.518491660623642,
+   "eps_ttm": 13.79,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2025-06-27",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 160.0
+    }
+   ]
+  },
+  "3563": {
+   "target": 1000.0,
+   "target_high": 1000.0,
+   "target_low": 1000.0,
+   "num_est": 1,
+   "rate_date": "2026-11-06",
+   "target_stale": false,
+   "upside": 98.80715705765408,
+   "pe": 28.841743119266052,
+   "eps_ttm": 17.44,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-06",
+     "detected_on": "2026-11-07",
+     "old": 822.5,
+     "new": 1000.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-06",
+     "old": 645.0,
+     "new": 822.5
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-07-29",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 645.0
+    }
+   ]
+  },
+  "3455": {
+   "target": 173.0,
+   "target_high": 173.0,
+   "target_low": 173.0,
+   "num_est": 1,
+   "rate_date": "2024-09-19",
+   "target_stale": true,
+   "upside": 36.75889328063242,
+   "pe": 54.05982905982906,
+   "eps_ttm": 2.34,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2024-09-19",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 173.0
+    }
+   ]
+  },
+  "6223": {
+   "target": 6660.0,
+   "target_high": 8600.0,
+   "target_low": 4760.0,
+   "num_est": 12,
+   "rate_date": "2026-11-26",
+   "target_stale": false,
+   "upside": 69.46564885496183,
+   "pe": 68.82661996497373,
+   "eps_ttm": 57.1,
+   "recent_change": {
+    "dir": "down",
+    "days": 2
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-26",
+     "detected_on": "2026-11-28",
+     "old": 6765.45,
+     "new": 6660.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-26",
+     "detected_on": "2026-11-27",
+     "old": 6891.92,
+     "new": 6765.45
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-17",
+     "detected_on": "2026-11-19",
+     "old": 7287.31,
+     "new": 6891.92
+    }
+   ]
+  },
+  "6510": {
+   "target": 4077.22,
+   "target_high": 4900.0,
+   "target_low": 2820.0,
+   "num_est": 9,
+   "rate_date": "2026-11-23",
+   "target_stale": false,
+   "upside": 72.03459915611813,
+   "pe": 46.58018867924528,
+   "eps_ttm": 50.88,
+   "recent_change": {
+    "dir": "down",
+    "days": 5
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-23",
+     "detected_on": "2026-11-25",
+     "old": 4203.0,
+     "new": 4077.22
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-28",
+     "detected_on": "2026-10-30",
+     "old": 4141.5,
+     "new": 4203.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-06",
+     "detected_on": "2026-10-09",
+     "old": 4046.11,
+     "new": 4141.5
+    }
+   ]
+  },
+  "6515": {
+   "target": 7940.5,
+   "target_high": 12800.0,
+   "target_low": 3645.0,
+   "num_est": 10,
+   "rate_date": "2026-11-26",
+   "target_stale": false,
+   "upside": 141.35258358662614,
+   "pe": 40.96115537848606,
+   "eps_ttm": 80.32,
+   "recent_change": {
+    "dir": "down",
+    "days": 2
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-26",
+     "detected_on": "2026-11-28",
+     "old": 8417.78,
+     "new": 7940.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-18",
+     "detected_on": "2026-11-19",
+     "old": 8718.0,
+     "new": 8417.78
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-10",
+     "old": 9402.0,
+     "new": 8718.0
+    }
+   ]
+  },
+  "6683": {
+   "target": 2280.0,
+   "target_high": 2280.0,
+   "target_low": 2280.0,
+   "num_est": 1,
+   "rate_date": "2026-11-03",
+   "target_stale": false,
+   "upside": 227.11621233859395,
+   "pe": 29.672200936568753,
+   "eps_ttm": 23.49,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-03",
+     "detected_on": "2026-11-11",
+     "old": 2160.0,
+     "new": 2280.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-05",
+     "detected_on": "2026-10-07",
+     "old": 450.0,
+     "new": 2160.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-03-02",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 450.0
+    }
+   ]
+  },
+  "2455": {
+   "target": 604.88,
+   "target_high": 846.0,
+   "target_low": 427.0,
+   "num_est": 8,
+   "rate_date": "2026-11-25",
+   "target_stale": false,
+   "upside": 110.7595818815331,
+   "pe": 56.71936758893281,
+   "eps_ttm": 5.06,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-16",
+     "detected_on": "2026-11-20",
+     "old": 624.88,
+     "new": 604.88
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-14",
+     "old": 617.63,
+     "new": 624.88
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-13",
+     "old": 610.13,
+     "new": 617.63
+    }
+   ]
+  },
+  "4971": {
+   "target": 359.0,
+   "target_high": 410.0,
+   "target_low": 308.0,
+   "num_est": 2,
+   "rate_date": "2026-11-25",
+   "target_stale": false,
+   "upside": 22.945205479452046,
+   "pe": 55.93869731800766,
+   "eps_ttm": 5.22,
+   "recent_change": {
+    "dir": "down",
+    "days": 3
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-25",
+     "detected_on": "2026-11-27",
+     "old": 579.5,
+     "new": 359.0
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-18",
+     "old": 802.0,
+     "new": 579.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-16",
+     "detected_on": "2026-10-20",
+     "old": 734.67,
+     "new": 802.0
+    }
+   ]
+  },
+  "3105": {
+   "target": 646.45,
+   "target_high": 800.0,
+   "target_low": 162.0,
+   "num_est": 11,
+   "rate_date": "2026-11-20",
+   "target_stale": false,
+   "upside": 45.43307086614175,
+   "pe": 42.17267552182164,
+   "eps_ttm": 10.54,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-14",
+     "old": 620.08,
+     "new": 646.45
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-01",
+     "detected_on": "2026-11-03",
+     "old": 538.08,
+     "new": 620.08
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-29",
+     "detected_on": "2026-10-31",
+     "old": 499.54,
+     "new": 538.08
+    }
+   ]
+  },
+  "8086": {
+   "target": 133.8,
+   "target_high": 150.0,
+   "target_low": 126.0,
+   "num_est": 5,
+   "rate_date": "2026-11-22",
+   "target_stale": false,
+   "upside": 55.76251455180443,
+   "pe": 16.424474187380497,
+   "eps_ttm": 5.23,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-12",
+     "old": 139.8,
+     "new": 133.8
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-09",
+     "detected_on": "2026-11-11",
+     "old": 142.0,
+     "new": 139.8
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-10-20",
+     "detected_on": "2026-10-22",
+     "old": 146.0,
+     "new": 142.0
+    }
+   ]
+  },
+  "2481": {
+   "target": 169.33,
+   "target_high": 190.0,
+   "target_low": 130.0,
+   "num_est": 3,
+   "rate_date": "2026-11-24",
+   "target_stale": false,
+   "upside": 84.45533769063182,
+   "pe": 19.657387580299787,
+   "eps_ttm": 4.67,
+   "recent_change": {
+    "dir": "down",
+    "days": 4
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-24",
+     "detected_on": "2026-11-26",
+     "old": 179.33,
+     "new": 169.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-16",
+     "detected_on": "2026-11-18",
+     "old": 189.0,
+     "new": 179.33
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-16",
+     "detected_on": "2026-11-17",
+     "old": 202.0,
+     "new": 189.0
+    }
+   ]
+  },
+  "3675": {
+   "target": 296.39,
+   "target_high": 296.39,
+   "target_low": 296.39,
+   "num_est": 1,
+   "rate_date": "2023-12-18",
+   "target_stale": true,
+   "upside": 55.58530183727033,
+   "pe": 27.02127659574468,
+   "eps_ttm": 7.05,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2023-12-18",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 296.39
+    }
+   ]
+  },
+  "5425": {
+   "target": 120.0,
+   "target_high": 130.0,
+   "target_low": 110.0,
+   "num_est": 2,
+   "rate_date": "2026-10-09",
+   "target_stale": false,
+   "upside": 81.81818181818181,
+   "pe": 19.07514450867052,
+   "eps_ttm": 3.46,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-09",
+     "detected_on": "2026-10-14",
+     "old": 110.0,
+     "new": 120.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-27",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 110.0
+    }
+   ]
+  },
+  "3016": {
+   "target": 170.0,
+   "target_high": 188.0,
+   "target_low": 152.0,
+   "num_est": 2,
+   "rate_date": "2026-11-21",
+   "target_stale": false,
+   "upside": 94.95412844036697,
+   "pe": 44.263959390862944,
+   "eps_ttm": 1.97,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-09-23",
+     "detected_on": "2026-09-25",
+     "old": 129.81,
+     "new": 170.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-09",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 129.81
+    }
+   ]
+  },
+  "8261": {
+   "target": 110.0,
+   "target_high": 110.0,
+   "target_low": 110.0,
+   "num_est": 1,
+   "rate_date": "2025-07-29",
+   "target_stale": true,
+   "upside": 9.45273631840795,
+   "pe": 16.054313099041533,
+   "eps_ttm": 6.26,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2025-07-29",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 110.0
+    }
+   ]
+  },
+  "6488": {
+   "target": 1068.08,
+   "target_high": 1800.0,
+   "target_low": 580.0,
+   "num_est": 12,
+   "rate_date": "2026-11-18",
+   "target_stale": false,
+   "upside": 109.01761252446182,
+   "pe": 26.058133605303418,
+   "eps_ttm": 19.61,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-18",
+     "detected_on": "2026-11-20",
+     "old": 1078.23,
+     "new": 1068.08
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-13",
+     "detected_on": "2026-11-17",
+     "old": 1058.36,
+     "new": 1078.23
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-10",
+     "detected_on": "2026-11-12",
+     "old": 1021.08,
+     "new": 1058.36
+    }
+   ]
+  },
+  "3532": {
+   "target": 489.0,
+   "target_high": 489.0,
+   "target_low": 489.0,
+   "num_est": 1,
+   "rate_date": "2026-09-23",
+   "target_stale": false,
+   "upside": 167.94520547945206,
+   "pe": 164.4144144144144,
+   "eps_ttm": 1.11,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-09-23",
+     "detected_on": "2026-09-25",
+     "old": 106.8,
+     "new": 489.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2025-07-17",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 106.8
+    }
+   ]
+  },
+  "6182": {
+   "target": 31.79,
+   "target_high": 31.79,
+   "target_low": 31.79,
+   "num_est": 1,
+   "rate_date": "2024-12-09",
+   "target_stale": true,
+   "upside": -49.77883096366509,
+   "pe": 204.19354838709677,
+   "eps_ttm": 0.31,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2024-12-09",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 31.79
+    }
+   ]
+  },
+  "5483": {
+   "target": 225.0,
+   "target_high": 225.0,
+   "target_low": 225.0,
+   "num_est": 1,
+   "rate_date": "2026-08-11",
+   "target_stale": false,
+   "upside": 59.01060070671378,
+   "pe": 15.313852813852813,
+   "eps_ttm": 9.24,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-11",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 225.0
+    }
+   ]
+  },
+  "2395": {
+   "target": 765.08,
+   "target_high": 830.0,
+   "target_low": 678.0,
+   "num_est": 13,
+   "rate_date": "2026-11-25",
+   "target_stale": false,
+   "upside": 27.301164725457582,
+   "pe": 30.384226491405457,
+   "eps_ttm": 19.78,
+   "recent_change": {
+    "dir": "down",
+    "days": 3
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-25",
+     "detected_on": "2026-11-26",
+     "old": 771.4,
+     "new": 765.08
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-11",
+     "old": 761.87,
+     "new": 771.4
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-04",
+     "detected_on": "2026-11-05",
+     "old": 753.2,
+     "new": 761.87
+    }
+   ]
+  },
+  "3022": {
+   "target": 92.0,
+   "target_high": 92.0,
+   "target_low": 92.0,
+   "num_est": 1,
+   "rate_date": "2026-08-19",
+   "target_stale": false,
+   "upside": 36.70133729569094,
+   "pe": 8.584183673469388,
+   "eps_ttm": 7.84,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-19",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 92.0
+    }
+   ]
+  },
+  "6166": {
+   "target": 96.0,
+   "target_high": 96.0,
+   "target_low": 96.0,
+   "num_est": 1,
+   "rate_date": "2026-11-24",
+   "target_stale": false,
+   "upside": 19.254658385093173,
+   "pe": 14.222614840989399,
+   "eps_ttm": 5.66,
+   "recent_change": {
+    "dir": "down",
+    "days": 4
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-24",
+     "detected_on": "2026-11-27",
+     "old": 138.0,
+     "new": 96.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-08-04",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 138.0
+    }
+   ]
+  },
+  "6414": {
+   "target": 517.4,
+   "target_high": 715.0,
+   "target_low": 395.0,
+   "num_est": 5,
+   "rate_date": "2026-11-26",
+   "target_stale": false,
+   "upside": 65.56799999999998,
+   "pe": 11.868590960881125,
+   "eps_ttm": 26.33,
+   "recent_change": {
+    "dir": "up",
+    "days": 2
+   },
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-11-26",
+     "detected_on": "2026-11-28",
+     "old": 514.5,
+     "new": 517.4
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-22",
+     "detected_on": "2026-11-24",
+     "old": 508.43,
+     "new": 514.5
+    },
+    {
+     "kind": "change",
+     "rate_date": "2026-11-11",
+     "detected_on": "2026-11-17",
+     "old": 523.86,
+     "new": 508.43
+    }
+   ]
+  },
+  "6579": {
+   "target": 158.13,
+   "target_high": 158.13,
+   "target_low": 158.13,
+   "num_est": 1,
+   "rate_date": "2023-08-15",
+   "target_stale": true,
+   "upside": 19.3433962264151,
+   "pe": 11.592300962379703,
+   "eps_ttm": 11.43,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "initial",
+     "rate_date": "2023-08-15",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 158.13
+    }
+   ]
+  }
+ }
+}

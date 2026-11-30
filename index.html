@@ -27,10 +27,9 @@
   --s-half:#e3c04a;   /* 過半但未滿 */
   --s-low:#ef8c3f;    /* 偏低 */
   --s-min:#f0564a;    /* 極低 */
-  /* 輪動標記。刻意用藍／紫／灰，避開分數那套綠黃橘紅——同一列兩套色系會打架。 */
-  --mk-in:#5b91f0;
-  --mk-relay:#a98fd4;
-  --mk-out:#8c9bb2;
+  /* 目標價。紅漲綠跌是台股慣例，跟分數那套綠黃橘紅不同義，所以只用在價差與調整箭頭。 */
+  --tp-up:#f0564a;
+  --tp-down:#2fbf71;
   --track:#232e45;      /* 進度條底 */
   --shadow:0 14px 34px rgba(0,0,0,.45);
 }
@@ -112,19 +111,16 @@ main{max-width:1480px;margin:0 auto;padding:28px 30px 60px}
 .state.alert{background:rgba(228,112,126,.14);color:var(--red)}
 .state.wait{background:rgba(217,164,65,.14);color:var(--amber)}
 .complete-value{font-weight:800}
-.col-mark{min-width:92px;width:92px}
-.mk{display:flex;flex-direction:column;gap:3px}
-.mk-row{display:flex;align-items:center;gap:5px}
-.mk-tag{width:13px;text-align:center;font-size:11px;font-weight:800;color:var(--dim)}
-.mk-dots{display:flex;gap:3px}
-.mk-dot{width:7px;height:7px;border-radius:50%;background:var(--track);display:block;cursor:help}
-.mk-in .mk-tag{color:var(--mk-in)}
-.mk-in .mk-dot.on{background:var(--mk-in)}
-.mk-relay .mk-tag{color:var(--mk-relay)}
-.mk-relay .mk-dot.on{background:var(--mk-relay)}
-.mk-out .mk-tag{color:var(--mk-out)}
-.mk-out .mk-dot.on{background:var(--mk-out)}
-.mk-none{color:var(--dim);font-size:12px}
+.col-num{min-width:84px;width:84px;text-align:right;font-variant-numeric:tabular-nums}
+.tp-main{font-weight:700}
+.tp-sub{font-size:11px;color:var(--muted);margin-top:2px}
+.tp-up{color:var(--tp-up)}
+.tp-down{color:var(--tp-down)}
+.tp-move{font-size:11px;font-weight:800;margin-left:5px;white-space:nowrap}
+.tp-stale{color:var(--muted)}
+.tp-none{color:var(--dim)}
+.tp-chg{font-size:12px;line-height:1.7}
+.tp-chg .d{color:var(--muted);margin-right:6px;font-variant-numeric:tabular-nums}
 .pop{position:fixed;z-index:30;width:min(360px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:13px;box-shadow:0 18px 44px rgba(0,0,0,.6);padding:13px 15px;display:none}
 .pop.open{display:block}
 .pop-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:4px}
@@ -210,13 +206,12 @@ main{max-width:1480px;margin:0 auto;padding:28px 30px 60px}
     <div class="toolbar">
       <label class="field search"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜尋股票名稱或代號" aria-label="搜尋股票名稱或代號"></label>
       <label class="field select"><select id="major" aria-label="篩選主要族群"><option value="">所有主要族群</option></select></label>
-      <label class="field select"><select id="marker" aria-label="篩選輪動標記"><option value="">輪動標記：不限</option></select></label>
       <label class="field select"><select id="status" aria-label="篩選狀態"><option value="all">所有條件狀態</option><option value="ready">核心 8 項全達標</option><option value="near">核心只差 1～2 項</option><option value="block">必要條件不符合</option><option value="missing">資料完整度不足 80%</option></select></label>
       <span class="toolbar-spacer"></span>
       <label class="field select date"><select id="date" aria-label="檢視資料日期"><option value="">尚無資料日期</option></select></label>
     </div>
     <div class="section-heading"><h2>個股快速總覽</h2><div class="hint" id="tableHint">匯入資料後可搜尋、篩選並點選股票。</div></div>
-    <div class="table-scroll"><table class="table" aria-label="股票觀察總覽"><thead><tr><th>股票</th><th class="col-group">主要族群</th><th class="col-mark">輪動標記</th><th class="sortable" data-sort="core" tabindex="0" role="button">核心<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="basic" tabindex="0" role="button">基本面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="tech" tabindex="0" role="button">技術面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="chip" tabindex="0" role="button">籌碼面<span class="sort-arrow">↕</span></th><th>資料完整度</th><th>觀察狀態</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="table-scroll"><table class="table" aria-label="股票觀察總覽"><thead><tr><th>股票</th><th class="col-group">主要族群</th><th class="sortable col-num" data-sort="upside" tabindex="0" role="button">目標價差<span class="sort-arrow">↕</span></th><th class="col-num">目標價</th><th class="sortable col-num" data-sort="pe" tabindex="0" role="button">本益比<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="core" tabindex="0" role="button">核心<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="basic" tabindex="0" role="button">基本面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="tech" tabindex="0" role="button">技術面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="chip" tabindex="0" role="button">籌碼面<span class="sort-arrow">↕</span></th><th>資料完整度</th><th>觀察狀態</th></tr></thead><tbody id="rows"></tbody></table></div>
     <div class="empty-area" id="empty"><div class="empty-icon">▤</div><h3>尚未載入每日分析資料</h3><p>匯入一份或多份 <code>analysis_data_YYYYMMDD.csv</code>，<br>以及 <code>fundamental_YYYYMM.csv</code>（可選）即可開始檢視。</p></div>
   </section>
   <div class="footer"><span>規則 v1.1 · 核心 8／基本面 5／技術 7／籌碼 4</span><span>本機離線計算，不會自動上傳或連線 GitHub。分數不代表未來報酬機率。</span></div>
@@ -256,12 +251,9 @@ const RULES = [
 {"group":"chip","id":"P2","label":"投信中期買盤","criteria":"投信最近 10 日淨買超比率 > 0","fields":["feature__trust_ratio_10d"],"why":"","must":false},
 {"group":"chip","id":"P3","label":"400 張大戶持續增加","criteria":"400 張以上大戶近 4 週持股比例變化 > 0 百分點","fields":["feature__holder_over_400_lots_pct_change_4w_pp"],"why":"必須至少 5 週有效歷史","must":false},
 {"group":"chip","id":"P4","label":"1000 張大戶增加","criteria":"1000 張以上大戶近 2 週持股比例變化 > 0 百分點","fields":["feature__holder_over_1000_lots_pct_change_2w_pp"],"why":"與 400 張級距有包含關係","must":false}];
-// 輪動標記：scoring/export_labels.py 從試算表的三個預測分頁匯出。
-// 存的是 group 不是股票——股票↔族群的對應在這裡用「當天的」analysis_data 做，
-// 分類改了也不會回頭污染歷史，跟計分 members_on(資料日) 的道理一樣。
-let labels = null;
-const MARKERS = [{k:'流入',ch:'入',cls:'mk-in'},{k:'接棒',ch:'棒',cls:'mk-relay'},{k:'流出',ch:'出',cls:'mk-out'}];
-const MARK_DAYS = 5;
+// 目標價：target_tracker 產出的 target_prices.json，以股票代號對應。
+// 它追蹤的股票比儀表板多，build_site.py 已經先砍成只剩這裡會出現的那些。
+let targets = null;          // target_prices.json 的 stocks（symbol → 目標價資料）
 const dataMap = new Map();        // 分析日 -> Map(股票代號 -> 原始列)
 const fundamentalMap = new Map(); // 股票代號 -> 依可取得日排序的基本面快照
 let isDemo = false, openedSymbol = null;
@@ -296,7 +288,7 @@ function csvParse(source){
 }
 const notify = (txt,warning=false) => {const el=$('message');el.textContent=txt;el.classList.add('visible');
   el.style.background=warning?'rgba(217,164,65,.09)':'#14243f';el.style.borderColor=warning?'rgba(217,164,65,.3)':'#27406b';el.style.color=warning?'#e0bd77':'#9fc0f0';};
-function clearData(){dataMap.clear();fundamentalMap.clear();labels=null;openedSymbol=null;closeDrawer();isDemo=false;$('demoRibbon').classList.remove('show');}
+function clearData(){dataMap.clear();fundamentalMap.clear();targets=null;openedSymbol=null;closeDrawer();isDemo=false;$('demoRibbon').classList.remove('show');}
 function addAnalysis(rows,file){
   if(!rows.length)return 0;
   if(!('股票代號' in rows[0])||!('股票名稱' in rows[0])||!('indicator__MA20' in rows[0]))throw new Error(`${file}：不是預期的 analysis_data 欄位格式`);
@@ -404,64 +396,67 @@ function evaluate(row){
 }
 function majors(row){return String(row.major_group||'').split('|').map(s=>s.trim()).filter(Boolean);}
 function subsOf(row){return new Set(String(row.sub_groups||'').split('|').map(s=>s.trim()).filter(Boolean));}
-// 以 upto 為右端、往回取最多 5 個已匯入的交易日。跟詳情頁折線圖用同一套視窗，
-// 所以兩邊看到的「最近五天」一定是同一批日期。
-function markerDays(upto){return [...dataMap.keys()].filter(d=>d<=upto).sort().slice(-MARK_DAYS);}
-function markerHits(symbol,upto){
-  if(!labels)return null;
-  const days=markerDays(upto),out=[];
-  for(const m of MARKERS){
-    const cells=days.map(d=>{
-      const row=dataMap.get(d)?.get(symbol);if(!row)return null;
-      const subs=subsOf(row);
-      const got=(((labels.days||{})[d]||{})[m.k]||[]).filter(x=>subs.has(x.group));
-      return got.length?{got}:null;
-    });
-    if(cells.some(Boolean))out.push({m,days,cells});
-  }
-  return out;
+// 目標價。資料來自 target_tracker（每個交易日 23:00 更新），以股票代號對應；
+// 儀表板有、但沒有券商覆蓋的股票拿不到值，一律顯示「—」而不是 0。
+function tgt(symbol){return targets?targets[symbol]||null:null;}
+// 7 天內的共識目標價調整。▲紅＝調升、▼綠＝調降，跟價差同一套顏色語意。
+function tpMove(t){
+  const rc=t&&t.recent_change;if(!rc)return '';
+  const cls=rc.dir==='up'?'tp-up':'tp-down',arrow=rc.dir==='up'?'▲':'▼';
+  const when=rc.days===0?'今日':rc.days+'天';
+  return `<span class="tp-move ${cls}" title="${when==='今日'?'今日':rc.days+' 天前'}目標價${rc.dir==='up'?'調升':'調降'}">${arrow}${when}</span>`;
 }
-function markerCell(symbol,upto){
-  const rows=markerHits(symbol,upto);
-  if(rows===null)return '<td class="col-mark"></td>';
-  if(!rows.length)return '<td class="col-mark"><span class="mk-none">—</span></td>';
-  const tip=(day,m,c)=>c
-    ? `${day} ${m.k}：`+c.got.map(g=>`${g.group}${g.rank?' #'+g.rank:''}${g.state?'（'+g.state+'）':''}`).join('、')
-    : `${day} 無${m.k}`;
-  return '<td class="col-mark"><div class="mk">'+rows.map(({m,days,cells})=>
-    `<div class="mk-row ${m.cls}"><span class="mk-tag">${m.ch}</span><span class="mk-dots">`
-    +cells.map((c,i)=>`<i class="mk-dot ${c?'on':''}" title="${esc(tip(days[i],m,c))}"></i>`).join('')
-    +'</span></div>').join('')+'</div></td>';
-}
-// scope: 'today' 只看所選資料日、'win' 看整個五日視窗
-function markerMatch(symbol,upto,scope,kind){
-  const rows=markerHits(symbol,upto);if(!rows)return false;
-  const r=rows.find(x=>x.m.k===kind);if(!r)return false;
-  return scope==='win'||!!r.cells[r.cells.length-1];
+function tpCells(symbol){
+  const t=tgt(symbol);
+  if(!t||t.target===null||t.target===undefined)
+    return '<td class="col-num"><span class="tp-none">—</span></td><td class="col-num"><span class="tp-none">—</span></td>'
+      +`<td class="col-num">${t&&t.pe!==null&&t.pe!==undefined?fmt(t.pe,1):'<span class="tp-none">—</span>'}</td>`;
+  const up=t.upside;
+  const upHtml=up===null||up===undefined?'<span class="tp-none">—</span>'
+    :`<span class="${up>0?'tp-up':up<0?'tp-down':''}">${up>0?'+':''}${fmt(up,1)}%</span>`;
+  const est=t.num_est?`${t.num_est} 家`:'';
+  return `<td class="col-num"><div class="tp-main">${upHtml}</div></td>`
+    +`<td class="col-num ${t.target_stale?'tp-stale':''}"><div class="tp-main">${fmt(t.target,t.target>=1000?0:2)}</div>`
+    +`<div class="tp-sub">${esc(est)}${t.target_stale?'・資料較舊':''}</div></td>`
+    +`<td class="col-num">${t.pe===null||t.pe===undefined?'<span class="tp-none">—</span>':fmt(t.pe,1)}</td>`;
 }
 function getSelectedDate(){return $('date').value;}
 function currentSnapshots(){return Array.from(dataMap.get(getSelectedDate())?.values()||[]);}
 // 排序狀態。預設就是「核心達成率高的在上面」，跟點一下核心標題的結果一致——
 // 一開始就把箭頭標出來，畫面才對得上實際的排列方式。
 let sortKey='core',sortDir='desc';
-function displayed(){const q=$('search').value.trim().toLowerCase(),major=$('major').value,status=$('status').value,mark=$('marker').value,date=getSelectedDate();
+function sortLabel(){
+  const g=GROUPS.find(x=>x.k===sortKey);
+  return g?g.title+'達成率':{upside:'目標價差',pe:'本益比'}[sortKey]||sortKey;
+}
+function displayed(){const q=$('search').value.trim().toLowerCase(),major=$('major').value,status=$('status').value;
   const g=GROUPS.find(x=>x.k===sortKey),sign=sortDir==='desc'?1:-1;
+  // 目標價差／本益比沒有「達成率」，比的是數值本身；沒有資料的一律排最後，
+  // 不管升冪降冪——空值不是「最小」，是「不知道」。
+  const numeric=!g, val=x=>{const t=tgt(x.row['股票代號']);const v=t?t[sortKey]:null;return v===undefined?null:v;};
   const rate=x=>x.ev[sortKey].pass/g.n;
   return currentSnapshots().map(row=>({row,ev:evaluate(row)})).filter(x=>{
     const row=x.row,e=x.ev;if(q&&!String(row['股票代號']||'').toLowerCase().includes(q)&&!String(row['股票名稱']||'').toLowerCase().includes(q))return false;
     if(major&&!majors(row).includes(major))return false;
-    if(mark){const[scope,kind]=mark.split(':');if(!markerMatch(row['股票代號'],date,scope,kind))return false;}
     if(status==='ready'&&!e.ready)return false;
     if(status==='near'&&!(e.core.pass>=6&&e.core.pass<8&&e.blockers.length===0))return false;
     if(status==='block'&&!e.blockers.length)return false;
     if(status==='missing'&&e.completeness>=80)return false;return true;
-  }).sort((a,b)=>
-    sign*(rate(b)-rate(a))
+  }).sort((a,b)=>{
+    if(numeric){
+      const va=val(a),vb=val(b);
+      if(va===null&&vb===null)return String(a.row['股票代號']).localeCompare(String(b.row['股票代號']));
+      if(va===null)return 1;
+      if(vb===null)return -1;
+      return sign*(vb-va)||String(a.row['股票代號']).localeCompare(String(b.row['股票代號']));
+    }
+    return sign*(rate(b)-rate(a))
     // 同分時「未確認少的」優先，而且不跟著升降序翻轉：那比的是確定程度，不是好壞。
     // 1/8 全部判得出來，跟 1/8 有五項還不知道，是兩種不同的 1/8。
     ||a.ev[sortKey].unknown-b.ev[sortKey].unknown
     ||b.ev.completeness-a.ev.completeness
-    ||String(a.row['股票代號']).localeCompare(String(b.row['股票代號'])));
+    ||String(a.row['股票代號']).localeCompare(String(b.row['股票代號']));
+  });
 }
 // 四段熱度。四個模組的分母不同（8／5／7／4），所以用比例而不是絕對數量——
 // 「只有 2、3 個達標」在 /8 是偏低，在 /4 卻已經過半，同一句話換個分母就變調。
@@ -492,21 +487,10 @@ function stateBadge(ev){const cls=ev.status==='核心全部達標'?'ok':ev.block
 function refresh(){
   const all=currentSnapshots(),evaluated=all.map(r=>evaluate(r)),list=displayed();
   $('totalStocks').textContent=all.length||'—';$('coreReady').textContent=all.length?evaluated.filter(e=>e.ready).length:'—';$('pendingMust').textContent=all.length?evaluated.filter(e=>e.blockers.length||e.pendingMust.length).length:'—';$('avgCompleteness').textContent=all.length?`${Math.round(evaluated.reduce((sum,e)=>sum+e.completeness,0)/all.length)}%`:'—';
-  $('tableHint').textContent=all.length?`顯示 ${list.length} / ${all.length} 檔 · ${getSelectedDate()} · 依${esc(GROUPS.find(g=>g.k===sortKey).title)}達成率${sortDir==='desc'?'由高到低':'由低到高'} · 點標題換排序、點分數看未達標、點名稱開詳情`:'匯入資料後可搜尋、篩選並點選股票。';
+  $('tableHint').textContent=all.length?`顯示 ${list.length} / ${all.length} 檔 · ${getSelectedDate()} · 依${esc(sortLabel())}${sortDir==='desc'?'由高到低':'由低到高'} · 點標題換排序、點分數看未達標、點名稱開詳情`:'匯入資料後可搜尋、篩選並點選股票。';
   // 股票名稱開詳情、四個分數格開小卡，所以兩者都是按鈕，整列不再可點。
   // 完整度的進度條刻意不用綠色——綠在這張表裡已經代表「達成很少」了。
-  $('rows').innerHTML=list.map(({row,ev})=>`<tr><td><button type="button" class="stock-open" data-symbol="${esc(row['股票代號'])}">${esc(row['股票名稱'])}</button><div class="stock-id">${esc(row['股票代號'])} · ${esc(row['市場']||'')}${row['交易狀態']?` · ${esc(row['交易狀態'])}`:''}</div></td><td class="col-group"><div class="tags">${(majors(row).length?majors(row):['未分類']).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></td>${markerCell(row['股票代號'],getSelectedDate())}${GROUPS.map(g=>scoreCell(ev[g.k],row['股票代號'],g.k,g.title)).join('')}<td><div class="complete-value">${ev.completeness}%</div><div class="bar ${ev.completeness<75?'warning':''}"><span style="width:${ev.completeness}%"></span></div></td><td>${stateBadge(ev)}</td></tr>`).join('');
-  // 選項附上符合檔數：「今日接棒（0）」比選下去看到空表好——那天還沒貼就是 0，不是壞了
-  const sel=$('marker'),keep=sel.value;
-  const date=getSelectedDate();
-  const opts=['<option value="">輪動標記：不限</option>'];
-  if(labels&&all.length)for(const scope of ['today','win'])for(const m of MARKERS){
-    const n=all.filter(r=>markerMatch(r['股票代號'],date,scope,m.k)).length;
-    opts.push(`<option value="${scope}:${esc(m.k)}">${scope==='today'?'今日':'5 日內'}${esc(m.k)}（${n}）</option>`);
-  }
-  sel.innerHTML=opts.join('');
-  if([...sel.options].some(o=>o.value===keep))sel.value=keep;
-  sel.disabled=!labels;
+  $('rows').innerHTML=list.map(({row,ev})=>`<tr><td><button type="button" class="stock-open" data-symbol="${esc(row['股票代號'])}">${esc(row['股票名稱'])}</button>${tpMove(tgt(row['股票代號']))}<div class="stock-id">${esc(row['股票代號'])} · ${esc(row['市場']||'')}${row['交易狀態']?` · ${esc(row['交易狀態'])}`:''}</div></td><td class="col-group"><div class="tags">${(majors(row).length?majors(row):['未分類']).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></td>${tpCells(row['股票代號'])}${GROUPS.map(g=>scoreCell(ev[g.k],row['股票代號'],g.k,g.title)).join('')}<td><div class="complete-value">${ev.completeness}%</div><div class="bar ${ev.completeness<75?'warning':''}"><span style="width:${ev.completeness}%"></span></div></td><td>${stateBadge(ev)}</td></tr>`).join('');
   document.querySelectorAll('.table th.sortable').forEach(th=>{
     const on=th.dataset.sort===sortKey;
     th.classList.toggle('sorted',on);
@@ -547,6 +531,32 @@ function renderRisk(row){const fields=[['融資餘額近五日變化','feature__
   return fields.map(([name,change,flag,pressure,pname])=>{let ch=n(row[change]),fl=String(row[flag]||''),pr=n(row[pressure]);if((change.includes('margin')&&b(row.has_margin)===false)||(change.includes('sbl')&&b(row.has_sbl)===false)){ch=null;pr=null;}
     const status=fl==='NEW_POSITION'?'新建部位（變化率不適用）':fl==='ZERO_TO_ZERO'?'前後均為 0':ch===null?'資料不足':pct(ch);
     return `<div class="risk-item"><div class="main">${name}</div><div class="info">${esc(status)}</div><div class="info">${pname}：${pr===null?'—':fmt(pr,2)+' 天均量'}</div></div>`;}).join('');}
+// 詳情頁的目標價區塊。表格只放三個數字，分歧程度（高/低）、券商家數與調整歷史放這裡。
+function renderTarget(symbol){
+  const t=tgt(symbol);
+  if(!t||t.target===null||t.target===undefined)
+    return '<p class="hint">這檔沒有券商目標價（target_tracker 追蹤範圍內無分析師覆蓋），或今天的資料還沒產生。</p>';
+  const row=(k,v)=>`<div class="dmetric"><div class="k">${k}</div><div class="v">${v}</div></div>`;
+  const price=v=>v===null||v===undefined?'—':fmt(v,v>=1000?0:2);
+  const up=t.upside;
+  const head=[
+    row('共識目標價',price(t.target)),
+    row('目標價差',up===null||up===undefined?'—':`<span class="${up>0?'tp-up':'tp-down'}">${up>0?'+':''}${fmt(up,1)}%</span>`),
+    row('最高／最低',`${price(t.target_high)} / ${price(t.target_low)}`),
+    row('券商家數',t.num_est?`${t.num_est} 家`:'—'),
+    row('本益比',t.pe===null||t.pe===undefined?'—':fmt(t.pe,1)),
+    row('近四季 EPS',t.eps_ttm===null||t.eps_ttm===undefined?'—':fmt(t.eps_ttm,2)),
+  ].join('');
+  const chg=(t.changes||[]).map(c=>{
+    if(c.kind==='initial')return `<div><span class="d">${esc(c.rate_date)}</span>${price(c.new)} <span class="hint">首次紀錄</span></div>`;
+    const pct=c.old?(c.new/c.old-1)*100:null;
+    return `<div><span class="d">${esc(c.rate_date)}</span>${price(c.old)} → ${price(c.new)} `
+      +`<span class="${c.new>c.old?'tp-up':'tp-down'}">${c.new>c.old?'▲':'▼'}${pct===null?'':fmt(Math.abs(pct),1)+'%'}</span></div>`;
+  }).join('')||'<div class="hint">尚無變動紀錄</div>';
+  return `<div class="dmetrics">${head}</div><div class="tp-chg" style="margin-top:10px">${chg}</div>`
+    +`<p class="hint">共識更新日 ${esc(t.rate_date||'—')}${t.target_stale?'（超過 180 天未更新）':''}。`
+    +'目標價為 FactSet 分析師共識均值（來源：鉅亨網），變動由系統每日比對快照偵測，變動幅度未達 0.5% 不記為調整。</p>';
+}
 function renderDetails(symbol){const date=getSelectedDate(),row=dataMap.get(date)?.get(symbol);if(!row){closeDrawer();return;}const ev=evaluate(row);const hist=recentHistory(symbol,date);const f=ev.fund;
   $('detailName').textContent=`${row['股票名稱']}　${symbol}`;$('detailSub').textContent=`${date} · ${majors(row).join(' / ')||'未分類'} · ${ev.status}${row['交易狀態']?` · ${row['交易狀態']}`:''}`;
   let metricHtml=GROUPS.map(g=>{const e=ev[g.k];return `<div class="dmetric"><div class="k">${g.title}</div><div class="v ${scoreTone(e)}">${e.unknown===e.n?'—':e.pass}/${g.n}</div><div class="m">${e.unknown?`待確認 ${e.unknown} 項`:'全部可判定'}</div></div>`;}).join('');metricHtml+=`<div class="dmetric"><div class="k">資料完整度</div><div class="v">${ev.completeness}%</div><div class="m">有效來源欄位覆蓋率</div></div>`;
@@ -558,7 +568,7 @@ function renderDetails(symbol){const date=getSelectedDate(),row=dataMap.get(date
   if(f)notices.push(`季報 ${f['fin__quarter']||'—'} 滯後約 3.5 個月，回答的是「有沒有基本面支撐」，不是「今天為什麼漲」；月營收滯後約 10 天，較即時。`);
   const rules=GROUPS.map(g=>{const e=ev[g.k];return `<details ${g.k==='core'?'open':''}><summary><span><strong>${g.title}檢查</strong><span class="hint" style="margin-left:9px">${e.pass}/${g.n} 達標 · ${e.unknown} 項待確認</span></span></summary><div>${e.details.map(displayRule).join('')}</div></details>`;}).join('');
   const fundLine=f?`基本面快照：${esc(f['快照年月'])}（${esc(f['可取得日'])} 起可用）· 營收月份 ${esc(f['rev__month']||'—')} · 季報 ${esc(f['fin__quarter']||'—')}`:'基本面快照：未接入';
-  $('detailBody').innerHTML=`<div class="dmetrics">${metricHtml}</div>${notices.length?`<div class="notice">${notices.map(esc).join('<br>')}</div>`:''}<section class="section"><h3 class="section-title">最近一週｜核心、技術、籌碼的歷史分數</h3>${renderChart(hist)}</section><section class="section"><h3 class="section-title">全部評分條件與未達標項目</h3><div class="hint">以中文顯示門檻與實際數值。核心必要條件即使總分高仍會提示。</div>${rules}</section><section class="section"><h3 class="section-title">籌碼風險觀察（不計分）</h3><div class="risk-grid">${renderRisk(row)}</div><p class="hint">融資與借券餘額增減需搭配股價及市場結構，這裡不設未驗證的固定警戒值。</p></section><div class="hint" style="padding:12px 3px">資料日期：${esc(date)} · 集保基準日：${esc(row['holders__as_of_date']||'未提供')} · ${fundLine}。歷史得分以 v1.1 規則回算。</div>`;
+  $('detailBody').innerHTML=`<div class="dmetrics">${metricHtml}</div>${notices.length?`<div class="notice">${notices.map(esc).join('<br>')}</div>`:''}<section class="section"><h3 class="section-title">最近一週｜核心、技術、籌碼的歷史分數</h3>${renderChart(hist)}</section><section class="section"><h3 class="section-title">分析師目標價</h3>${renderTarget(symbol)}</section><section class="section"><h3 class="section-title">全部評分條件與未達標項目</h3><div class="hint">以中文顯示門檻與實際數值。核心必要條件即使總分高仍會提示。</div>${rules}</section><section class="section"><h3 class="section-title">籌碼風險觀察（不計分）</h3><div class="risk-grid">${renderRisk(row)}</div><p class="hint">融資與借券餘額增減需搭配股價及市場結構，這裡不設未驗證的固定警戒值。</p></section><div class="hint" style="padding:12px 3px">資料日期：${esc(date)} · 集保基準日：${esc(row['holders__as_of_date']||'未提供')} · ${fundLine}。歷史得分以 v1.1 規則回算。</div>`;
 }
 function openDrawer(symbol){openedSymbol=symbol;renderDetails(symbol);$('overlay').classList.add('open');$('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('close').focus();}
 function closeDrawer(){openedSymbol=null;$('overlay').classList.remove('open');$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');document.body.style.overflow='';}
@@ -605,7 +615,7 @@ document.addEventListener('click',e=>{if(!e.target.closest('.score-cell')&&!e.ta
 // 捲動或改變視窗大小時小卡會跟錨點脫節，直接收起來比重算位置簡單也不會閃
 window.addEventListener('scroll',hidePop,true);
 window.addEventListener('resize',hidePop);
-['search','major','status','marker','date'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',refresh));
+['search','major','status','date'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',refresh));
 // 點分數欄的標題排序：同一欄再點一次換升降序，換一欄就回到由高到低
 document.querySelectorAll('.table th.sortable').forEach(th=>{
   th.addEventListener('click',()=>{
@@ -661,11 +671,11 @@ async function autoload(){
     if(!res.ok)return;
     manifest=await res.json();
   }catch(err){return;}   // file:// 或沒有 manifest，兩者都當成「手動模式」
-  if(manifest.labels){
-    // 標記抓不到不該擋住整頁——沒有它頁面照常運作，只是少一欄
+  if(manifest.targets){
+    // 目標價抓不到不該擋住整頁——沒有它頁面照常運作，那三欄顯示「—」
     try{
-      const res=await fetch(manifest.labels,{cache:'no-cache'});
-      if(res.ok)labels=await res.json();
+      const res=await fetch(manifest.targets,{cache:'no-cache'});
+      if(res.ok)targets=(await res.json()).stocks||null;
     }catch(err){}
   }
   const files=[...(manifest.analysis||[]),...(manifest.fundamental?[manifest.fundamental]:[])];
