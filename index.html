@@ -396,7 +396,7 @@ function evaluate(row){
 }
 function majors(row){return String(row.major_group||'').split('|').map(s=>s.trim()).filter(Boolean);}
 function subsOf(row){return new Set(String(row.sub_groups||'').split('|').map(s=>s.trim()).filter(Boolean));}
-// 目標價。資料來自 target_tracker（每個交易日 23:00 更新），以股票代號對應；
+// 目標價。資料來自 target_tracker（每個交易日 20:00 更新），以股票代號對應；
 // 儀表板有、但沒有券商覆蓋的股票拿不到值，一律顯示「—」而不是 0。
 function tgt(symbol){return targets?targets[symbol]||null:null;}
 // 7 天內的共識目標價調整。▲紅＝調升、▼綠＝調降，跟價差同一套顏色語意。
@@ -554,7 +554,7 @@ function renderTarget(symbol){
       +`<span class="${c.new>c.old?'tp-up':'tp-down'}">${c.new>c.old?'▲':'▼'}${pct===null?'':fmt(Math.abs(pct),1)+'%'}</span></div>`;
   }).join('')||'<div class="hint">尚無變動紀錄</div>';
   return `<div class="dmetrics">${head}</div><div class="tp-chg" style="margin-top:10px">${chg}</div>`
-    +`<p class="hint">共識更新日 ${esc(t.rate_date||'—')}${t.target_stale?'（超過 180 天未更新）':''}。`
+    +`<p class="hint">${t.close_date?`目標價差與本益比以 ${esc(t.close_date)} 收盤價 ${price(t.close)} 計算。`:''}共識更新日 ${esc(t.rate_date||'—')}${t.target_stale?'（超過 180 天未更新）':''}。`
     +'目標價為 FactSet 分析師共識均值（來源：鉅亨網），變動由系統每日比對快照偵測，變動幅度未達 0.5% 不記為調整。</p>';
 }
 function renderDetails(symbol){const date=getSelectedDate(),row=dataMap.get(date)?.get(symbol);if(!row){closeDrawer();return;}const ev=evaluate(row);const hist=recentHistory(symbol,date);const f=ev.fund;
