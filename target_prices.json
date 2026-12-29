@@ -1,6 +1,6 @@
 {
  "run_date": "2026-12-29",
- "price_date": "2026-12-28",
+ "price_date": "2026-12-29",
  "stocks": {
   "3006": {
    "target": 294.0,
@@ -9,8 +9,8 @@
    "num_est": 1,
    "rate_date": "2026-11-04",
    "target_stale": false,
-   "upside": 63.33333333333333,
-   "pe": 2.6509572901325478,
+   "upside": 58.49056603773586,
+   "pe": 2.7319587628865976,
    "eps_ttm": 67.9,
    "recent_change": null,
    "changes": [
@@ -29,8 +29,8 @@
      "new": 280.0
     }
    ],
-   "close": 180.0,
-   "close_date": "2026-12-28"
+   "close": 185.5,
+   "close_date": "2026-12-29"
   },
   "6531": {
    "target": 1232.5,
@@ -39,8 +39,8 @@
    "num_est": 2,
    "rate_date": "2026-11-12",
    "target_stale": false,
-   "upside": 198.06529625151148,
-   "pe": 20.419753086419753,
+   "upside": 180.43230944254836,
+   "pe": 21.703703703703702,
    "eps_ttm": 20.25,
    "recent_change": null,
    "changes": [
@@ -66,8 +66,8 @@
      "new": 1666.0
     }
    ],
-   "close": 413.5,
-   "close_date": "2026-12-28"
+   "close": 439.5,
+   "close_date": "2026-12-29"
   },
   "2408": {
    "target": 613.07,
@@ -76,8 +76,8 @@
    "num_est": 15,
    "rate_date": "2026-12-28",
    "target_stale": false,
-   "upside": 127.06296296296298,
-   "pe": 5.187319884726225,
+   "upside": 113.24173913043478,
+   "pe": 5.5235350624399615,
    "eps_ttm": 52.05,
    "recent_change": null,
    "changes": [
@@ -103,8 +103,8 @@
      "new": 662.83
     }
    ],
-   "close": 270.0,
-   "close_date": "2026-12-28"
+   "close": 287.5,
+   "close_date": "2026-12-29"
   },
   "5351": {
    "target": null,
@@ -114,12 +114,12 @@
    "rate_date": null,
    "target_stale": false,
    "upside": null,
-   "pe": 5.6728778467908905,
+   "pe": 5.797101449275362,
    "eps_ttm": 14.49,
    "recent_change": null,
    "changes": [],
-   "close": 82.2,
-   "close_date": "2026-12-28"
+   "close": 84.0,
+   "close_date": "2026-12-29"
   },
   "2337": {
    "target": 106.25,
@@ -128,8 +128,8 @@
    "num_est": 4,
    "rate_date": "2026-11-11",
    "target_stale": false,
-   "upside": 82.56013745704468,
-   "pe": 5.717092337917486,
+   "upside": 75.33003300330033,
+   "pe": 5.952848722986248,
    "eps_ttm": 10.18,
    "recent_change": null,
    "changes": [
@@ -155,8 +155,8 @@
      "new": 143.6
     }
    ],
-   "close": 58.2,
-   "close_date": "2026-12-28"
+   "close": 60.6,
+   "close_date": "2026-12-29"
   },
   "2344": {
    "target": 167.4,
@@ -165,8 +165,8 @@
    "num_est": 5,
    "rate_date": "2026-12-13",
    "target_stale": false,
-   "upside": 73.4715025906736,
-   "pe": 6.035021888680425,
+   "upside": 64.92610837438424,
+   "pe": 6.347717323327079,
    "eps_ttm": 15.99,
    "recent_change": null,
    "changes": [
@@ -192,8 +192,8 @@
      "new": 183.33
     }
    ],
-   "close": 96.5,
-   "close_date": "2026-12-28"
+   "close": 101.5,
+   "close_date": "2026-12-29"
   },
   "2451": {
    "target": 300.0,
@@ -202,8 +202,8 @@
    "num_est": 1,
    "rate_date": "2026-09-11",
    "target_stale": false,
-   "upside": 0.6711409395973256,
-   "pe": 4.235963041933192,
+   "upside": -0.497512437810943,
+   "pe": 4.2857142857142865,
    "eps_ttm": 70.35,
    "recent_change": null,
    "changes": [
@@ -215,8 +215,8 @@
      "new": 300.0
     }
    ],
-   "close": 298.0,
-   "close_date": "2026-12-28"
+   "close": 301.5,
+   "close_date": "2026-12-29"
   },
   "3260": {
    "target": 480.23,
@@ -225,8 +225,8 @@
    "num_est": 1,
    "rate_date": "2026-09-13",
    "target_stale": false,
-   "upside": 46.41158536585366,
-   "pe": 2.8713998074061102,
+   "upside": 53.42811501597444,
+   "pe": 2.740085791823514,
    "eps_ttm": 114.23,
    "recent_change": null,
    "changes": [
@@ -245,8 +245,8 @@
      "new": 486.0
     }
    ],
-   "close": 328.0,
-   "close_date": "2026-12-28"
+   "close": 313.0,
+   "close_date": "2026-12-29"
   },
   "4967": {
    "target": 223.0,
@@ -255,8 +255,8 @@
    "num_est": 1,
    "rate_date": "2026-01-02",
    "target_stale": true,
-   "upside": 7.729468599033806,
-   "pe": 2.064837905236908,
+   "upside": 5.938242280285033,
+   "pe": 2.0997506234413965,
    "eps_ttm": 100.25,
    "recent_change": null,
    "changes": [
@@ -268,8 +268,8 @@
      "new": 223.0
     }
    ],
-   "close": 207.0,
-   "close_date": "2026-12-28"
+   "close": 210.5,
+   "close_date": "2026-12-29"
   },
   "8271": {
    "target": 255.0,
@@ -278,8 +278,8 @@
    "num_est": 1,
    "rate_date": "2026-07-27",
    "target_stale": false,
-   "upside": 80.2120141342756,
-   "pe": 2.617462079171291,
+   "upside": 73.46938775510203,
+   "pe": 2.7192008879023306,
    "eps_ttm": 54.06,
    "recent_change": null,
    "changes": [
@@ -291,8 +291,8 @@
      "new": 255.0
     }
    ],
-   "close": 141.5,
-   "close_date": "2026-12-28"
+   "close": 147.0,
+   "close_date": "2026-12-29"
   },
   "5289": {
    "target": 1828.33,
@@ -301,8 +301,8 @@
    "num_est": 3,
    "rate_date": "2026-12-26",
    "target_stale": false,
-   "upside": 134.70218228498072,
-   "pe": 2.898388957100867,
+   "upside": 128.54125000000002,
+   "pe": 2.9765226773821487,
    "eps_ttm": 268.77,
    "recent_change": null,
    "changes": [
@@ -328,8 +328,8 @@
      "new": 1926.67
     }
    ],
-   "close": 779.0,
-   "close_date": "2026-12-28"
+   "close": 800.0,
+   "close_date": "2026-12-29"
   },
   "8299": {
    "target": 2194.7,
@@ -338,8 +338,8 @@
    "num_est": 10,
    "rate_date": "2026-12-18",
    "target_stale": false,
-   "upside": 33.0121212121212,
-   "pe": 4.74888473161606,
+   "upside": 22.952380952380945,
+   "pe": 5.137429846021011,
    "eps_ttm": 347.45,
    "recent_change": null,
    "changes": [
@@ -365,8 +365,8 @@
      "new": 2232.0
     }
    ],
-   "close": 1650.0,
-   "close_date": "2026-12-28"
+   "close": 1785.0,
+   "close_date": "2026-12-29"
   },
   "2313": {
    "target": 279.75,
@@ -375,8 +375,8 @@
    "num_est": 4,
    "rate_date": "2026-12-10",
    "target_stale": false,
-   "upside": 59.40170940170941,
-   "pe": 28.306451612903224,
+   "upside": 47.23684210526316,
+   "pe": 30.64516129032258,
    "eps_ttm": 6.2,
    "recent_change": null,
    "changes": [
@@ -402,8 +402,8 @@
      "new": 279.2
     }
    ],
-   "close": 175.5,
-   "close_date": "2026-12-28"
+   "close": 190.0,
+   "close_date": "2026-12-29"
   },
   "2368": {
    "target": 1518.0,
@@ -412,8 +412,8 @@
    "num_est": 10,
    "rate_date": "2026-12-16",
    "target_stale": false,
-   "upside": 151.7412935323383,
-   "pe": 17.63673588768646,
+   "upside": 137.5586854460094,
+   "pe": 18.68967534366774,
    "eps_ttm": 34.19,
    "recent_change": null,
    "changes": [
@@ -439,8 +439,8 @@
      "new": 1640.0
     }
    ],
-   "close": 603.0,
-   "close_date": "2026-12-28"
+   "close": 639.0,
+   "close_date": "2026-12-29"
   },
   "6672": {
    "target": 460.0,
@@ -449,8 +449,8 @@
    "num_est": 1,
    "rate_date": "2026-09-28",
    "target_stale": false,
-   "upside": 49.8371335504886,
-   "pe": 25.41390728476821,
+   "upside": 42.635658914728694,
+   "pe": 26.69701986754967,
    "eps_ttm": 12.08,
    "recent_change": null,
    "changes": [
@@ -469,8 +469,8 @@
      "new": 75.0
     }
    ],
-   "close": 307.0,
-   "close_date": "2026-12-28"
+   "close": 322.5,
+   "close_date": "2026-12-29"
   },
   "3044": {
    "target": 707.14,
@@ -479,8 +479,8 @@
    "num_est": 7,
    "rate_date": "2026-12-09",
    "target_stale": false,
-   "upside": 47.16753381893861,
-   "pe": 16.200269723533378,
+   "upside": 41.71142284569138,
+   "pe": 16.824005394470667,
    "eps_ttm": 29.66,
    "recent_change": null,
    "changes": [
@@ -506,8 +506,8 @@
      "new": 705.0
     }
    ],
-   "close": 480.5,
-   "close_date": "2026-12-28"
+   "close": 499.0,
+   "close_date": "2026-12-29"
   },
   "3715": {
    "target": 176.33,
@@ -516,7 +516,7 @@
    "num_est": 3,
    "rate_date": "2026-12-23",
    "target_stale": false,
-   "upside": 18.342281879194644,
+   "upside": 14.129449838187714,
    "pe": null,
    "eps_ttm": -1.14,
    "recent_change": {
@@ -546,8 +546,8 @@
      "new": 154.5
     }
    ],
-   "close": 149.0,
-   "close_date": "2026-12-28"
+   "close": 154.5,
+   "close_date": "2026-12-29"
   },
   "4958": {
    "target": 755.0,
@@ -556,8 +556,8 @@
    "num_est": 5,
    "rate_date": "2026-12-21",
    "target_stale": false,
-   "upside": 192.06963249516443,
-   "pe": 24.24953095684803,
+   "upside": 179.11275415896486,
+   "pe": 25.375234521575983,
    "eps_ttm": 10.66,
    "recent_change": null,
    "changes": [
@@ -583,8 +583,8 @@
      "new": 726.14
     }
    ],
-   "close": 258.5,
-   "close_date": "2026-12-28"
+   "close": 270.5,
+   "close_date": "2026-12-29"
   },
   "5439": {
    "target": 370.0,
@@ -593,8 +593,8 @@
    "num_est": 1,
    "rate_date": "2026-05-24",
    "target_stale": true,
-   "upside": 260.9756097560976,
-   "pe": 5.8705612829324165,
+   "upside": 247.41784037558685,
+   "pe": 6.099656357388316,
    "eps_ttm": 17.46,
    "recent_change": null,
    "changes": [
@@ -606,8 +606,8 @@
      "new": 370.0
     }
    ],
-   "close": 102.5,
-   "close_date": "2026-12-28"
+   "close": 106.5,
+   "close_date": "2026-12-29"
   },
   "8155": {
    "target": 252.5,
@@ -616,8 +616,8 @@
    "num_est": 2,
    "rate_date": "2026-06-05",
    "target_stale": true,
-   "upside": 63.43042071197411,
-   "pe": 10.560492139439507,
+   "upside": 56.346749226006196,
+   "pe": 11.038961038961038,
    "eps_ttm": 14.63,
    "recent_change": null,
    "changes": [
@@ -629,8 +629,8 @@
      "new": 252.5
     }
    ],
-   "close": 154.5,
-   "close_date": "2026-12-28"
+   "close": 161.5,
+   "close_date": "2026-12-29"
   },
   "1802": {
    "target": 72.0,
@@ -639,8 +639,8 @@
    "num_est": 1,
    "rate_date": "2026-12-10",
    "target_stale": false,
-   "upside": 45.01510574018128,
-   "pe": 29.205882352941178,
+   "upside": 38.46153846153846,
+   "pe": 30.58823529411765,
    "eps_ttm": 1.7,
    "recent_change": null,
    "changes": [
@@ -666,8 +666,8 @@
      "new": 81.0
     }
    ],
-   "close": 49.65,
-   "close_date": "2026-12-28"
+   "close": 52.0,
+   "close_date": "2026-12-29"
   },
   "5340": {
    "target": null,
@@ -677,12 +677,12 @@
    "rate_date": null,
    "target_stale": false,
    "upside": null,
-   "pe": 27.21461187214612,
+   "pe": 28.538812785388128,
    "eps_ttm": 2.19,
    "recent_change": null,
    "changes": [],
-   "close": 59.6,
-   "close_date": "2026-12-28"
+   "close": 62.5,
+   "close_date": "2026-12-29"
   },
   "5475": {
    "target": null,
@@ -692,12 +692,12 @@
    "rate_date": null,
    "target_stale": false,
    "upside": null,
-   "pe": 35.977337110481585,
+   "pe": 38.243626062322946,
    "eps_ttm": 3.53,
    "recent_change": null,
    "changes": [],
-   "close": 127.0,
-   "close_date": "2026-12-28"
+   "close": 135.0,
+   "close_date": "2026-12-29"
   },
   "1815": {
    "target": 196.19,
@@ -706,8 +706,8 @@
    "num_est": 1,
    "rate_date": "2026-07-05",
    "target_stale": false,
-   "upside": 133.00475059382424,
-   "pe": 19.35632183908046,
+   "upside": 121.4334085778781,
+   "pe": 20.367816091954023,
    "eps_ttm": 4.35,
    "recent_change": null,
    "changes": [
@@ -719,8 +719,8 @@
      "new": 196.19
     }
    ],
-   "close": 84.2,
-   "close_date": "2026-12-28"
+   "close": 88.6,
+   "close_date": "2026-12-29"
   },
   "2383": {
    "target": 8075.5,
@@ -729,8 +729,8 @@
    "num_est": 20,
    "rate_date": "2026-12-18",
    "target_stale": false,
-   "upside": 153.54788069073783,
-   "pe": 34.115252784918596,
+   "upside": 133.05916305916304,
+   "pe": 37.11439588688946,
    "eps_ttm": 93.36,
    "recent_change": null,
    "changes": [
@@ -756,8 +756,8 @@
      "new": 8516.32
     }
    ],
-   "close": 3185.0,
-   "close_date": "2026-12-28"
+   "close": 3465.0,
+   "close_date": "2026-12-29"
   },
   "6213": {
    "target": 965.78,
@@ -766,8 +766,8 @@
    "num_est": 9,
    "rate_date": "2026-12-28",
    "target_stale": false,
-   "upside": 135.55609756097562,
-   "pe": 29.32761087267525,
+   "upside": 127.24235294117645,
+   "pe": 30.400572246065806,
    "eps_ttm": 13.98,
    "recent_change": null,
    "changes": [
@@ -793,8 +793,8 @@
      "new": 956.2
     }
    ],
-   "close": 410.0,
-   "close_date": "2026-12-28"
+   "close": 425.0,
+   "close_date": "2026-12-29"
   },
   "6274": {
    "target": 2141.0,
@@ -803,8 +803,8 @@
    "num_est": 15,
    "rate_date": "2026-12-22",
    "target_stale": false,
-   "upside": 318.98238747553813,
-   "pe": 17.60854583046175,
+   "upside": 285.76576576576576,
+   "pe": 19.12474155754652,
    "eps_ttm": 29.02,
    "recent_change": {
     "dir": "down",
@@ -833,8 +833,8 @@
      "new": 2256.33
     }
    ],
-   "close": 511.0,
-   "close_date": "2026-12-28"
+   "close": 555.0,
+   "close_date": "2026-12-29"
   },
   "8358": {
    "target": 682.5,
@@ -843,8 +843,8 @@
    "num_est": 4,
    "rate_date": "2026-12-25",
    "target_stale": false,
-   "upside": 207.43243243243242,
-   "pe": 27.306273062730625,
+   "upside": 179.71311475409837,
+   "pe": 30.01230012300123,
    "eps_ttm": 8.13,
    "recent_change": {
     "dir": "down",
@@ -873,8 +873,8 @@
      "new": 728.2
     }
    ],
-   "close": 222.0,
-   "close_date": "2026-12-28"
+   "close": 244.0,
+   "close_date": "2026-12-29"
   },
   "1303": {
    "target": 358.22,
@@ -883,8 +883,8 @@
    "num_est": 9,
    "rate_date": "2026-12-27",
    "target_stale": false,
-   "upside": 98.45983379501386,
-   "pe": 16.884939195509823,
+   "upside": 88.53684210526318,
+   "pe": 17.773620205799812,
    "eps_ttm": 10.69,
    "recent_change": null,
    "changes": [
@@ -910,8 +910,8 @@
      "new": 394.57
     }
    ],
-   "close": 180.5,
-   "close_date": "2026-12-28"
+   "close": 190.0,
+   "close_date": "2026-12-29"
   },
   "3037": {
    "target": 1396.33,
@@ -920,8 +920,8 @@
    "num_est": 15,
    "rate_date": "2026-12-28",
    "target_stale": false,
-   "upside": 152.500904159132,
-   "pe": 27.09456148946595,
+   "upside": 129.6595394736842,
+   "pe": 29.789318961293482,
    "eps_ttm": 20.41,
    "recent_change": null,
    "changes": [
@@ -947,8 +947,8 @@
      "new": 1469.0
     }
    ],
-   "close": 553.0,
-   "close_date": "2026-12-28"
+   "close": 608.0,
+   "close_date": "2026-12-29"
   },
   "3189": {
    "target": 1104.62,
@@ -957,8 +957,8 @@
    "num_est": 13,
    "rate_date": "2026-12-28",
    "target_stale": false,
-   "upside": 210.28651685393257,
-   "pe": 36.51282051282051,
+   "upside": 182.15070242656446,
+   "pe": 40.15384615384615,
    "eps_ttm": 9.75,
    "recent_change": {
     "dir": "down",
@@ -987,8 +987,8 @@
      "new": 1191.67
     }
    ],
-   "close": 356.0,
-   "close_date": "2026-12-28"
+   "close": 391.5,
+   "close_date": "2026-12-29"
   },
   "8046": {
    "target": 1694.17,
@@ -997,8 +997,8 @@
    "num_est": 12,
    "rate_date": "2026-12-28",
    "target_stale": false,
-   "upside": 273.5766262403528,
-   "pe": 36.30904723779023,
+   "upside": 239.85356068204618,
+   "pe": 39.911929543634905,
    "eps_ttm": 12.49,
    "recent_change": {
     "dir": "down",
@@ -1027,8 +1027,8 @@
      "new": 1761.07
     }
    ],
-   "close": 453.5,
-   "close_date": "2026-12-28"
+   "close": 498.5,
+   "close_date": "2026-12-29"
   },
   "8021": {
    "target": 415.0,
@@ -1037,8 +1037,8 @@
    "num_est": 1,
    "rate_date": "2026-12-10",
    "target_stale": false,
-   "upside": 115.0259067357513,
-   "pe": 26.694329183955738,
+   "upside": 99.04076738609113,
+   "pe": 28.838174273858918,
    "eps_ttm": 7.23,
    "recent_change": null,
    "changes": [
@@ -1064,8 +1064,8 @@
      "new": 576.21
     }
    ],
-   "close": 193.0,
-   "close_date": "2026-12-28"
+   "close": 208.5,
+   "close_date": "2026-12-29"
   },
   "8074": {
    "target": null,
@@ -1075,12 +1075,12 @@
    "rate_date": null,
    "target_stale": false,
    "upside": null,
-   "pe": 20.303867403314918,
+   "pe": 21.464088397790057,
    "eps_ttm": 1.81,
    "recent_change": null,
    "changes": [],
-   "close": 36.75,
-   "close_date": "2026-12-28"
+   "close": 38.85,
+   "close_date": "2026-12-29"
   },
   "3167": {
    "target": 1020.0,
@@ -1089,8 +1089,8 @@
    "num_est": 1,
    "rate_date": "2026-11-11",
    "target_stale": false,
-   "upside": 118.41541755888652,
-   "pe": 21.314468279324508,
+   "upside": 105.0251256281407,
+   "pe": 22.706526700136923,
    "eps_ttm": 21.91,
    "recent_change": null,
    "changes": [
@@ -1116,8 +1116,8 @@
      "new": 302.0
     }
    ],
-   "close": 467.0,
-   "close_date": "2026-12-28"
+   "close": 497.5,
+   "close_date": "2026-12-29"
   },
   "2367": {
    "target": 91.64,
@@ -1126,7 +1126,7 @@
    "num_est": 1,
    "rate_date": "2026-05-12",
    "target_stale": true,
-   "upside": 149.02173913043478,
+   "upside": 143.72340425531914,
    "pe": null,
    "eps_ttm": -0.77,
    "recent_change": null,
@@ -1139,8 +1139,8 @@
      "new": 91.64
     }
    ],
-   "close": 36.8,
-   "close_date": "2026-12-28"
+   "close": 37.6,
+   "close_date": "2026-12-29"
   },
   "3081": {
    "target": 2849.5,
@@ -1149,8 +1149,8 @@
    "num_est": 10,
    "rate_date": "2026-12-21",
    "target_stale": false,
-   "upside": 115.87121212121212,
-   "pe": 81.23076923076923,
+   "upside": 104.99999999999999,
+   "pe": 85.53846153846153,
    "eps_ttm": 16.25,
    "recent_change": null,
    "changes": [
@@ -1176,8 +1176,8 @@
      "new": 3157.5
     }
    ],
-   "close": 1320.0,
-   "close_date": "2026-12-28"
+   "close": 1390.0,
+   "close_date": "2026-12-29"
   },
   "3163": {
    "target": 560.0,
@@ -1186,8 +1186,8 @@
    "num_est": 1,
    "rate_date": "2026-12-08",
    "target_stale": false,
-   "upside": 73.37461300309597,
-   "pe": 39.009661835748794,
+   "upside": 57.746478873239425,
+   "pe": 42.874396135265705,
    "eps_ttm": 8.28,
    "recent_change": null,
    "changes": [
@@ -1206,8 +1206,8 @@
      "new": 1702.13
     }
    ],
-   "close": 323.0,
-   "close_date": "2026-12-28"
+   "close": 355.0,
+   "close_date": "2026-12-29"
   },
   "3363": {
    "target": 751.33,
@@ -1216,7 +1216,7 @@
    "num_est": 3,
    "rate_date": "2026-12-23",
    "target_stale": false,
-   "upside": 238.43693693693697,
+   "upside": 207.922131147541,
    "pe": null,
    "eps_ttm": -1.47,
    "recent_change": null,
@@ -1243,8 +1243,8 @@
      "new": 747.0
     }
    ],
-   "close": 222.0,
-   "close_date": "2026-12-28"
+   "close": 244.0,
+   "close_date": "2026-12-29"
   },
   "6442": {
    "target": 1505.0,
@@ -1253,8 +1253,8 @@
    "num_est": 1,
    "rate_date": "2026-12-03",
    "target_stale": false,
-   "upside": 62.87878787878789,
-   "pe": 20.85308056872038,
+   "upside": 51.256281407035175,
+   "pe": 22.45542766869781,
    "eps_ttm": 44.31,
    "recent_change": null,
    "changes": [
@@ -1273,8 +1273,8 @@
      "new": 2500.0
     }
    ],
-   "close": 924.0,
-   "close_date": "2026-12-28"
+   "close": 995.0,
+   "close_date": "2026-12-29"
   },
   "3450": {
    "target": 650.0,
@@ -1283,8 +1283,8 @@
    "num_est": 1,
    "rate_date": "2026-11-28",
    "target_stale": false,
-   "upside": 161.56941649899395,
-   "pe": 33.672086720867206,
+   "upside": 138.0952380952381,
+   "pe": 36.99186991869919,
    "eps_ttm": 7.38,
    "recent_change": null,
    "changes": [
@@ -1310,8 +1310,8 @@
      "new": 675.0
     }
    ],
-   "close": 248.5,
-   "close_date": "2026-12-28"
+   "close": 273.0,
+   "close_date": "2026-12-29"
   },
   "4979": {
    "target": 300.0,
@@ -1320,8 +1320,8 @@
    "num_est": 1,
    "rate_date": "2026-12-14",
    "target_stale": false,
-   "upside": 11.940298507462677,
-   "pe": 38.89695210449928,
+   "upside": 1.8675721561969505,
+   "pe": 42.743105950653124,
    "eps_ttm": 6.89,
    "recent_change": null,
    "changes": [
@@ -1347,8 +1347,8 @@
      "new": 623.5
     }
    ],
-   "close": 268.0,
-   "close_date": "2026-12-28"
+   "close": 294.5,
+   "close_date": "2026-12-29"
   },
   "4991": {
    "target": 499.67,
@@ -1357,8 +1357,8 @@
    "num_est": 6,
    "rate_date": "2026-12-17",
    "target_stale": false,
-   "upside": 141.97094430992738,
-   "pe": 45.68584070796461,
+   "upside": 120.11894273127753,
+   "pe": 50.221238938053105,
    "eps_ttm": 4.52,
    "recent_change": null,
    "changes": [
@@ -1384,8 +1384,8 @@
      "new": 506.6
     }
    ],
-   "close": 206.5,
-   "close_date": "2026-12-28"
+   "close": 227.0,
+   "close_date": "2026-12-29"
   },
   "4908": {
    "target": null,
@@ -1395,12 +1395,12 @@
    "rate_date": null,
    "target_stale": false,
    "upside": null,
-   "pe": 42.52669039145908,
+   "pe": 46.619217081850536,
    "eps_ttm": 2.81,
    "recent_change": null,
    "changes": [],
-   "close": 119.5,
-   "close_date": "2026-12-28"
+   "close": 131.0,
+   "close_date": "2026-12-29"
   },
   "4977": {
    "target": 128.08,
@@ -1409,8 +1409,8 @@
    "num_est": 1,
    "rate_date": "2025-12-02",
    "target_stale": true,
-   "upside": -0.7131782945736354,
-   "pe": 24.478178368121444,
+   "upside": -9.48409893992932,
+   "pe": 26.850094876660343,
    "eps_ttm": 5.27,
    "recent_change": null,
    "changes": [
@@ -1422,8 +1422,8 @@
      "new": 128.08
     }
    ],
-   "close": 129.0,
-   "close_date": "2026-12-28"
+   "close": 141.5,
+   "close_date": "2026-12-29"
   },
   "3234": {
    "target": 48.07,
@@ -1432,7 +1432,7 @@
    "num_est": 1,
    "rate_date": "2025-03-27",
    "target_stale": true,
-   "upside": -55.28372093023256,
+   "upside": -59.26271186440678,
    "pe": null,
    "eps_ttm": -0.62,
    "recent_change": null,
@@ -1445,8 +1445,8 @@
      "new": 48.07
     }
    ],
-   "close": 107.5,
-   "close_date": "2026-12-28"
+   "close": 118.0,
+   "close_date": "2026-12-29"
   },
   "6451": {
    "target": null,
@@ -1456,12 +1456,12 @@
    "rate_date": null,
    "target_stale": false,
    "upside": null,
-   "pe": 988.8888888888889,
+   "pe": 1086.111111111111,
    "eps_ttm": 0.18,
    "recent_change": null,
    "changes": [],
-   "close": 178.0,
-   "close_date": "2026-12-28"
+   "close": 195.5,
+   "close_date": "2026-12-29"
   },
   "6426": {
    "target": 280.5,
@@ -1470,8 +1470,8 @@
    "num_est": 2,
    "rate_date": "2026-12-14",
    "target_stale": false,
-   "upside": 17.610062893081757,
-   "pe": 44.83082706766917,
+   "upside": 8.092485549132956,
+   "pe": 48.7781954887218,
    "eps_ttm": 5.32,
    "recent_change": null,
    "changes": [
@@ -1497,8 +1497,8 @@
      "new": 321.0
     }
    ],
-   "close": 238.5,
-   "close_date": "2026-12-28"
+   "close": 259.5,
+   "close_date": "2026-12-29"
   },
   "3017": {
    "target": 4115.39,
@@ -1507,8 +1507,8 @@
    "num_est": 18,
    "rate_date": "2026-12-17",
    "target_stale": false,
-   "upside": 69.0098562628337,
-   "pe": 26.823088786076227,
+   "upside": 63.9597609561753,
+   "pe": 27.6492619519718,
    "eps_ttm": 90.78,
    "recent_change": null,
    "changes": [
@@ -1534,8 +1534,8 @@
      "new": 4185.59
     }
    ],
-   "close": 2435.0,
-   "close_date": "2026-12-28"
+   "close": 2510.0,
+   "close_date": "2026-12-29"
   },
   "3324": {
    "target": 1497.46,
@@ -1544,8 +1544,8 @@
    "num_est": 13,
    "rate_date": "2026-12-04",
    "target_stale": false,
-   "upside": 87.1825,
-   "pe": 17.881090746535538,
+   "upside": 70.1659090909091,
+   "pe": 19.669199821189093,
    "eps_ttm": 44.74,
    "recent_change": null,
    "changes": [
@@ -1571,8 +1571,8 @@
      "new": 1575.54
     }
    ],
-   "close": 800.0,
-   "close_date": "2026-12-28"
+   "close": 880.0,
+   "close_date": "2026-12-29"
   },
   "2421": {
    "target": 230.0,
@@ -1581,8 +1581,8 @@
    "num_est": 2,
    "rate_date": "2026-11-09",
    "target_stale": false,
-   "upside": 90.08264462809919,
-   "pe": 11.851126346718901,
+   "upside": 82.53968253968253,
+   "pe": 12.340842311459353,
    "eps_ttm": 10.21,
    "recent_change": null,
    "changes": [
@@ -1608,8 +1608,8 @@
      "new": 213.0
     }
    ],
-   "close": 121.0,
-   "close_date": "2026-12-28"
+   "close": 126.0,
+   "close_date": "2026-12-29"
   },
   "3653": {
    "target": 8370.0,
@@ -1618,8 +1618,8 @@
    "num_est": 11,
    "rate_date": "2026-12-28",
    "target_stale": false,
-   "upside": 63.4765625,
-   "pe": 93.3284724753919,
+   "upside": 51.767905711695384,
+   "pe": 100.52861830113015,
    "eps_ttm": 54.86,
    "recent_change": {
     "dir": "up",
@@ -1648,8 +1648,8 @@
      "new": 8142.73
     }
    ],
-   "close": 5120.0,
-   "close_date": "2026-12-28"
+   "close": 5515.0,
+   "close_date": "2026-12-29"
   },
   "8996": {
    "target": 1851.67,
@@ -1658,8 +1658,8 @@
    "num_est": 6,
    "rate_date": "2026-12-03",
    "target_stale": false,
-   "upside": 63.142731277533045,
-   "pe": 63.58543417366946,
+   "upside": 48.72851405622492,
+   "pe": 69.74789915966386,
    "eps_ttm": 17.85,
    "recent_change": null,
    "changes": [
@@ -1685,8 +1685,8 @@
      "new": 2198.33
     }
    ],
-   "close": 1135.0,
-   "close_date": "2026-12-28"
+   "close": 1245.0,
+   "close_date": "2026-12-29"
   },
   "6805": {
    "target": 2934.44,
@@ -1695,8 +1695,8 @@
    "num_est": 9,
    "rate_date": "2026-12-17",
    "target_stale": false,
-   "upside": 141.51769547325102,
-   "pe": 22.155361050328228,
+   "upside": 119.80823970037453,
+   "pe": 24.34354485776805,
    "eps_ttm": 54.84,
    "recent_change": null,
    "changes": [
@@ -1722,8 +1722,8 @@
      "new": 2951.5
     }
    ],
-   "close": 1215.0,
-   "close_date": "2026-12-28"
+   "close": 1335.0,
+   "close_date": "2026-12-29"
   },
   "2301": {
    "target": 300.38,
@@ -1732,8 +1732,8 @@
    "num_est": 13,
    "rate_date": "2026-12-14",
    "target_stale": false,
-   "upside": 39.387470997679806,
-   "pe": 22.057318321392017,
+   "upside": 30.600000000000005,
+   "pe": 23.54145342886387,
    "eps_ttm": 9.77,
    "recent_change": null,
    "changes": [
@@ -1759,8 +1759,8 @@
      "new": 311.92
     }
    ],
-   "close": 215.5,
-   "close_date": "2026-12-28"
+   "close": 230.0,
+   "close_date": "2026-12-29"
   },
   "2308": {
    "target": 2178.05,
@@ -1769,8 +1769,8 @@
    "num_est": 21,
    "rate_date": "2026-12-11",
    "target_stale": false,
-   "upside": 108.42583732057416,
-   "pe": 31.381381381381384,
+   "upside": 98.00454545454546,
+   "pe": 33.033033033033036,
    "eps_ttm": 33.3,
    "recent_change": null,
    "changes": [
@@ -1796,8 +1796,8 @@
      "new": 2236.75
     }
    ],
-   "close": 1045.0,
-   "close_date": "2026-12-28"
+   "close": 1100.0,
+   "close_date": "2026-12-29"
   },
   "3211": {
    "target": 250.0,
@@ -1806,8 +1806,8 @@
    "num_est": 1,
    "rate_date": "2026-12-19",
    "target_stale": false,
-   "upside": 63.934426229508205,
-   "pe": 18.484848484848484,
+   "upside": 53.846153846153854,
+   "pe": 19.696969696969695,
    "eps_ttm": 8.25,
    "recent_change": null,
    "changes": [
@@ -1833,8 +1833,8 @@
      "new": 500.0
     }
    ],
-   "close": 152.5,
-   "close_date": "2026-12-28"
+   "close": 162.5,
+   "close_date": "2026-12-29"
   },
   "4931": {
    "target": null,
@@ -1844,12 +1844,12 @@
    "rate_date": null,
    "target_stale": false,
    "upside": null,
-   "pe": 17.05128205128205,
+   "pe": 18.71794871794872,
    "eps_ttm": 7.8,
    "recent_change": null,
    "changes": [],
-   "close": 133.0,
-   "close_date": "2026-12-28"
+   "close": 146.0,
+   "close_date": "2026-12-29"
   },
   "6781": {
    "target": 1174.0,
@@ -1858,8 +1858,8 @@
    "num_est": 3,
    "rate_date": "2026-12-07",
    "target_stale": false,
-   "upside": 79.51070336391437,
-   "pe": 14.392605633802818,
+   "upside": 70.14492753623189,
+   "pe": 15.184859154929578,
    "eps_ttm": 45.44,
    "recent_change": null,
    "changes": [
@@ -1885,8 +1885,8 @@
      "new": 1552.5
     }
    ],
-   "close": 654.0,
-   "close_date": "2026-12-28"
+   "close": 690.0,
+   "close_date": "2026-12-29"
   },
   "3023": {
    "target": 344.33,
@@ -1895,8 +1895,8 @@
    "num_est": 9,
    "rate_date": "2026-12-19",
    "target_stale": false,
-   "upside": 11.433656957928795,
-   "pe": 21.899362154500356,
+   "upside": 6.438948995363214,
+   "pe": 22.927002126151667,
    "eps_ttm": 14.11,
    "recent_change": null,
    "changes": [
@@ -1922,8 +1922,8 @@
      "new": 359.38
     }
    ],
-   "close": 309.0,
-   "close_date": "2026-12-28"
+   "close": 323.5,
+   "close_date": "2026-12-29"
   },
   "3533": {
    "target": 2243.85,
@@ -1932,8 +1932,8 @@
    "num_est": 13,
    "rate_date": "2026-12-24",
    "target_stale": false,
-   "upside": 30.07826086956522,
-   "pe": 21.93261284170375,
+   "upside": 29.32853025936599,
+   "pe": 22.059758423394786,
    "eps_ttm": 78.65,
    "recent_change": null,
    "changes": [
@@ -1959,8 +1959,8 @@
      "new": 2305.67
     }
    ],
-   "close": 1725.0,
-   "close_date": "2026-12-28"
+   "close": 1735.0,
+   "close_date": "2026-12-29"
   },
   "3665": {
    "target": 2704.56,
@@ -1969,8 +1969,8 @@
    "num_est": 16,
    "rate_date": "2026-12-03",
    "target_stale": false,
-   "upside": 139.341592920354,
-   "pe": 17.950754567116757,
+   "upside": 124.44481327800831,
+   "pe": 19.14217633042097,
    "eps_ttm": 62.95,
    "recent_change": null,
    "changes": [
@@ -1996,8 +1996,8 @@
      "new": 2809.25
     }
    ],
-   "close": 1130.0,
-   "close_date": "2026-12-28"
+   "close": 1205.0,
+   "close_date": "2026-12-29"
   },
   "6197": {
    "target": 404.0,
@@ -2006,8 +2006,8 @@
    "num_est": 1,
    "rate_date": "2026-08-18",
    "target_stale": false,
-   "upside": 111.51832460732982,
-   "pe": 14.85225505443235,
+   "upside": 102.0,
+   "pe": 15.552099533437016,
    "eps_ttm": 12.86,
    "recent_change": null,
    "changes": [
@@ -2019,8 +2019,8 @@
      "new": 404.0
     }
    ],
-   "close": 191.0,
-   "close_date": "2026-12-28"
+   "close": 200.0,
+   "close_date": "2026-12-29"
   },
   "6290": {
    "target": 323.0,
@@ -2029,8 +2029,8 @@
    "num_est": 1,
    "rate_date": "2026-06-26",
    "target_stale": true,
-   "upside": 99.38271604938271,
-   "pe": 14.713896457765667,
+   "upside": 87.79069767441861,
+   "pe": 15.622161671207992,
    "eps_ttm": 11.01,
    "recent_change": null,
    "changes": [
@@ -2042,8 +2042,8 @@
      "new": 323.0
     }
    ],
-   "close": 162.0,
-   "close_date": "2026-12-28"
+   "close": 172.0,
+   "close_date": "2026-12-29"
   },
   "2327": {
    "target": 816.86,
@@ -2052,8 +2052,8 @@
    "num_est": 14,
    "rate_date": "2026-12-16",
    "target_stale": false,
-   "upside": 149.80428134556573,
-   "pe": 18.56899488926746,
+   "upside": 139.5483870967742,
+   "pe": 19.363997728563316,
    "eps_ttm": 17.61,
    "recent_change": null,
    "changes": [
@@ -2079,8 +2079,8 @@
      "new": 855.07
     }
    ],
-   "close": 327.0,
-   "close_date": "2026-12-28"
+   "close": 341.0,
+   "close_date": "2026-12-29"
   },
   "2492": {
    "target": 140.0,
@@ -2089,8 +2089,8 @@
    "num_est": 1,
    "rate_date": "2024-02-29",
    "target_stale": true,
-   "upside": -33.01435406698564,
-   "pe": 18.253275109170307,
+   "upside": -37.639198218262806,
+   "pe": 19.60698689956332,
    "eps_ttm": 11.45,
    "recent_change": null,
    "changes": [
@@ -2102,8 +2102,8 @@
      "new": 140.0
     }
    ],
-   "close": 209.0,
-   "close_date": "2026-12-28"
+   "close": 224.5,
+   "close_date": "2026-12-29"
   },
   "3026": {
    "target": 767.5,
@@ -2112,8 +2112,8 @@
    "num_est": 4,
    "rate_date": "2026-12-07",
    "target_stale": false,
-   "upside": 146.38844301765653,
-   "pe": 24.109907120743035,
+   "upside": 136.15384615384616,
+   "pe": 25.154798761609907,
    "eps_ttm": 12.92,
    "recent_change": null,
    "changes": [
@@ -2139,8 +2139,8 @@
      "new": 995.0
     }
    ],
-   "close": 311.5,
-   "close_date": "2026-12-28"
+   "close": 325.0,
+   "close_date": "2026-12-29"
   },
   "6173": {
    "target": 200.0,
@@ -2149,8 +2149,8 @@
    "num_est": 1,
    "rate_date": "2026-11-23",
    "target_stale": false,
-   "upside": 56.86274509803921,
-   "pe": 19.28895612708018,
+   "upside": 42.85714285714286,
+   "pe": 21.18003025718608,
    "eps_ttm": 6.61,
    "recent_change": null,
    "changes": [
@@ -2176,8 +2176,8 @@
      "new": 428.72
     }
    ],
-   "close": 127.5,
-   "close_date": "2026-12-28"
+   "close": 140.0,
+   "close_date": "2026-12-29"
   },
   "2472": {
    "target": 493.0,
@@ -2186,8 +2186,8 @@
    "num_est": 1,
    "rate_date": "2026-09-20",
    "target_stale": false,
-   "upside": 274.90494296577947,
-   "pe": 12.571701720841299,
+   "upside": 254.67625899280577,
+   "pe": 13.288718929254301,
    "eps_ttm": 10.46,
    "recent_change": null,
    "changes": [
@@ -2199,8 +2199,8 @@
      "new": 493.0
     }
    ],
-   "close": 131.5,
-   "close_date": "2026-12-28"
+   "close": 139.0,
+   "close_date": "2026-12-29"
   },
   "2478": {
    "target": null,
@@ -2210,12 +2210,12 @@
    "rate_date": null,
    "target_stale": false,
    "upside": null,
-   "pe": 12.281553398058254,
+   "pe": 12.880258899676376,
    "eps_ttm": 6.18,
    "recent_change": null,
    "changes": [],
-   "close": 75.9,
-   "close_date": "2026-12-28"
+   "close": 79.6,
+   "close_date": "2026-12-29"
   },
   "2375": {
    "target": 64.0,
@@ -2224,8 +2224,8 @@
    "num_est": 1,
    "rate_date": "2025-08-27",
    "target_stale": true,
-   "upside": -15.789473684210531,
-   "pe": 14.643545279383428,
+   "upside": -19.496855345911946,
+   "pe": 15.317919075144507,
    "eps_ttm": 5.19,
    "recent_change": null,
    "changes": [
@@ -2237,8 +2237,8 @@
      "new": 64.0
     }
    ],
-   "close": 76.0,
-   "close_date": "2026-12-28"
+   "close": 79.5,
+   "close_date": "2026-12-29"
   },
   "2356": {
    "target": 58.5,
@@ -2247,8 +2247,8 @@
    "num_est": 8,
    "rate_date": "2026-11-20",
    "target_stale": false,
-   "upside": 43.91143911439115,
-   "pe": 13.327868852459016,
+   "upside": 40.963855421686745,
+   "pe": 13.606557377049182,
    "eps_ttm": 3.05,
    "recent_change": null,
    "changes": [
@@ -2274,8 +2274,8 @@
      "new": 60.72
     }
    ],
-   "close": 40.65,
-   "close_date": "2026-12-28"
+   "close": 41.5,
+   "close_date": "2026-12-29"
   },
   "2382": {
    "target": 377.58,
@@ -2284,8 +2284,8 @@
    "num_est": 19,
    "rate_date": "2026-12-28",
    "target_stale": false,
-   "upside": 27.776649746192895,
-   "pe": 11.471273291925465,
+   "upside": 29.308219178082197,
+   "pe": 11.335403726708075,
    "eps_ttm": 25.76,
    "recent_change": null,
    "changes": [
@@ -2311,8 +2311,8 @@
      "new": 398.67
     }
    ],
-   "close": 295.5,
-   "close_date": "2026-12-28"
+   "close": 292.0,
+   "close_date": "2026-12-29"
   },
   "3231": {
    "target": 283.93,
@@ -2321,8 +2321,8 @@
    "num_est": 15,
    "rate_date": "2026-12-16",
    "target_stale": false,
-   "upside": 93.80887372013653,
-   "pe": 9.082455052696838,
+   "upside": 88.03311258278146,
+   "pe": 9.361438313701179,
    "eps_ttm": 16.13,
    "recent_change": null,
    "changes": [
@@ -2348,8 +2348,8 @@
      "new": 293.43
     }
    ],
-   "close": 146.5,
-   "close_date": "2026-12-28"
+   "close": 151.0,
+   "close_date": "2026-12-29"
   },
   "3706": {
    "target": 104.6,
@@ -2358,8 +2358,8 @@
    "num_est": 1,
    "rate_date": "2026-11-25",
    "target_stale": false,
-   "upside": 50.93795093795093,
-   "pe": 12.6691042047532,
+   "upside": 50.28735632183909,
+   "pe": 12.723948811700183,
    "eps_ttm": 5.47,
    "recent_change": null,
    "changes": [
@@ -2378,8 +2378,8 @@
      "new": 106.36
     }
    ],
-   "close": 69.3,
-   "close_date": "2026-12-28"
+   "close": 69.6,
+   "close_date": "2026-12-29"
   },
   "6669": {
    "target": 2657.67,
@@ -2388,8 +2388,8 @@
    "num_est": 18,
    "rate_date": "2026-12-28",
    "target_stale": false,
-   "upside": 67.67634069400631,
-   "pe": 5.826134901672487,
+   "upside": 62.053048780487806,
+   "pe": 6.028303620657967,
    "eps_ttm": 272.05,
    "recent_change": null,
    "changes": [
@@ -2415,8 +2415,8 @@
      "new": 2698.01
     }
    ],
-   "close": 1585.0,
-   "close_date": "2026-12-28"
+   "close": 1640.0,
+   "close_date": "2026-12-29"
   },
   "2059": {
    "target": 11496.63,
@@ -2425,8 +2425,8 @@
    "num_est": 8,
    "rate_date": "2026-12-25",
    "target_stale": false,
-   "upside": 95.85400340715502,
-   "pe": 21.690130436389165,
+   "upside": 78.10426026336172,
+   "pe": 23.85175331633596,
    "eps_ttm": 270.63,
    "recent_change": {
     "dir": "down",
@@ -2455,8 +2455,8 @@
      "new": 12030.38
     }
    ],
-   "close": 5870.0,
-   "close_date": "2026-12-28"
+   "close": 6455.0,
+   "close_date": "2026-12-29"
   },
   "3693": {
    "target": null,
@@ -2466,12 +2466,12 @@
    "rate_date": null,
    "target_stale": false,
    "upside": null,
-   "pe": 20.192307692307693,
+   "pe": 22.204830053667262,
    "eps_ttm": 22.36,
    "recent_change": null,
    "changes": [],
-   "close": 451.5,
-   "close_date": "2026-12-28"
+   "close": 496.5,
+   "close_date": "2026-12-29"
   },
   "8210": {
    "target": 818.0,
@@ -2480,8 +2480,8 @@
    "num_est": 9,
    "rate_date": "2026-12-18",
    "target_stale": false,
-   "upside": 91.56908665105385,
-   "pe": 11.090909090909092,
+   "upside": 82.58928571428572,
+   "pe": 11.636363636363637,
    "eps_ttm": 38.5,
    "recent_change": null,
    "changes": [
@@ -2507,8 +2507,8 @@
      "new": 812.44
     }
    ],
-   "close": 427.0,
-   "close_date": "2026-12-28"
+   "close": 448.0,
+   "close_date": "2026-12-29"
   },
   "3376": {
    "target": 209.0,
@@ -2517,8 +2517,8 @@
    "num_est": 3,
    "rate_date": "2026-12-16",
    "target_stale": false,
-   "upside": 160.27397260273975,
-   "pe": 101.64556962025316,
+   "upside": 161.24999999999997,
+   "pe": 101.26582278481013,
    "eps_ttm": 0.79,
    "recent_change": null,
    "changes": [
@@ -2544,8 +2544,8 @@
      "new": 241.4
     }
    ],
-   "close": 80.3,
-   "close_date": "2026-12-28"
+   "close": 80.0,
+   "close_date": "2026-12-29"
   },
   "2376": {
    "target": 375.0,
@@ -2554,8 +2554,8 @@
    "num_est": 7,
    "rate_date": "2026-12-14",
    "target_stale": false,
-   "upside": 49.70059880239521,
-   "pe": 7.167381974248927,
+   "upside": 44.230769230769226,
+   "pe": 7.439198855507867,
    "eps_ttm": 34.95,
    "recent_change": null,
    "changes": [
@@ -2581,8 +2581,8 @@
      "new": 424.0
     }
    ],
-   "close": 250.5,
-   "close_date": "2026-12-28"
+   "close": 260.0,
+   "close_date": "2026-12-29"
   },
   "4938": {
    "target": 98.0,
@@ -2591,8 +2591,8 @@
    "num_est": 9,
    "rate_date": "2026-12-22",
    "target_stale": false,
-   "upside": 9.865470852017943,
-   "pe": 15.594405594405595,
+   "upside": 5.150214592274671,
+   "pe": 16.293706293706293,
    "eps_ttm": 5.72,
    "recent_change": null,
    "changes": [
@@ -2618,8 +2618,8 @@
      "new": 96.49
     }
    ],
-   "close": 89.2,
-   "close_date": "2026-12-28"
+   "close": 93.2,
+   "close_date": "2026-12-29"
   },
   "2317": {
    "target": 340.67,
@@ -2628,8 +2628,8 @@
    "num_est": 17,
    "rate_date": "2026-12-17",
    "target_stale": false,
-   "upside": 52.76681614349776,
-   "pe": 13.458056729028364,
+   "upside": 48.76419213973799,
+   "pe": 13.820156910078454,
    "eps_ttm": 16.57,
    "recent_change": null,
    "changes": [
@@ -2655,8 +2655,8 @@
      "new": 339.37
     }
    ],
-   "close": 223.0,
-   "close_date": "2026-12-28"
+   "close": 229.0,
+   "close_date": "2026-12-29"
   },
   "2454": {
    "target": 6153.42,
@@ -2665,8 +2665,8 @@
    "num_est": 26,
    "rate_date": "2026-12-20",
    "target_stale": false,
-   "upside": 77.07683453237411,
-   "pe": 55.73376102646351,
+   "upside": 67.44000000000001,
+   "pe": 58.94145950280674,
    "eps_ttm": 62.35,
    "recent_change": null,
    "changes": [
@@ -2692,8 +2692,8 @@
      "new": 6072.46
     }
    ],
-   "close": 3475.0,
-   "close_date": "2026-12-28"
+   "close": 3675.0,
+   "close_date": "2026-12-29"
   },
   "3443": {
    "target": 9289.0,
@@ -2702,8 +2702,8 @@
    "num_est": 16,
    "rate_date": "2026-12-19",
    "target_stale": false,
-   "upside": 54.174273858921154,
-   "pe": 121.74176601333602,
+   "upside": 40.211320754716986,
+   "pe": 133.86542735906244,
    "eps_ttm": 49.49,
    "recent_change": null,
    "changes": [
@@ -2729,8 +2729,8 @@
      "new": 9240.27
     }
    ],
-   "close": 6025.0,
-   "close_date": "2026-12-28"
+   "close": 6625.0,
+   "close_date": "2026-12-29"
   },
   "3661": {
    "target": 5823.81,
@@ -2739,8 +2739,8 @@
    "num_est": 16,
    "rate_date": "2026-12-17",
    "target_stale": false,
-   "upside": 52.85590551181103,
-   "pe": 40.73559285790655,
+   "upside": 51.07159533073931,
+   "pe": 41.21672190740939,
    "eps_ttm": 93.53,
    "recent_change": null,
    "changes": [
@@ -2766,8 +2766,8 @@
      "new": 5666.59
     }
    ],
-   "close": 3810.0,
-   "close_date": "2026-12-28"
+   "close": 3855.0,
+   "close_date": "2026-12-29"
   },
   "3529": {
    "target": 3929.17,
@@ -2776,8 +2776,8 @@
    "num_est": 6,
    "rate_date": "2026-12-17",
    "target_stale": false,
-   "upside": 2.7233986928104637,
-   "pe": 120.09419152276294,
+   "upside": -1.4010037641154272,
+   "pe": 125.11773940345368,
    "eps_ttm": 31.85,
    "recent_change": null,
    "changes": [
@@ -2803,8 +2803,8 @@
      "new": 3825.0
     }
    ],
-   "close": 3825.0,
-   "close_date": "2026-12-28"
+   "close": 3985.0,
+   "close_date": "2026-12-29"
   },
   "6643": {
    "target": 445.0,
@@ -2813,8 +2813,8 @@
    "num_est": 2,
    "rate_date": "2026-11-20",
    "target_stale": false,
-   "upside": 46.38157894736843,
-   "pe": 204.0268456375839,
+   "upside": 37.98449612403101,
+   "pe": 216.44295302013424,
    "eps_ttm": 1.49,
    "recent_change": null,
    "changes": [
@@ -2840,8 +2840,8 @@
      "new": 520.0
     }
    ],
-   "close": 304.0,
-   "close_date": "2026-12-28"
+   "close": 322.5,
+   "close_date": "2026-12-29"
   },
   "2345": {
    "target": 2867.15,
@@ -2850,8 +2850,8 @@
    "num_est": 12,
    "rate_date": "2026-12-21",
    "target_stale": false,
-   "upside": 75.36085626911316,
-   "pe": 22.384994523548738,
+   "upside": 67.66959064327487,
+   "pe": 23.411829134720698,
    "eps_ttm": 73.04,
    "recent_change": null,
    "changes": [
@@ -2877,8 +2877,8 @@
      "new": 2868.91
     }
    ],
-   "close": 1635.0,
-   "close_date": "2026-12-28"
+   "close": 1710.0,
+   "close_date": "2026-12-29"
   },
   "6285": {
    "target": 267.4,
@@ -2887,8 +2887,8 @@
    "num_est": 5,
    "rate_date": "2026-12-29",
    "target_stale": false,
-   "upside": 2.0610687022900587,
-   "pe": 21.54605263157895,
+   "upside": 0.9056603773584859,
+   "pe": 21.792763157894736,
    "eps_ttm": 12.16,
    "recent_change": null,
    "changes": [
@@ -2914,8 +2914,8 @@
      "new": 287.0
     }
    ],
-   "close": 262.0,
-   "close_date": "2026-12-28"
+   "close": 265.0,
+   "close_date": "2026-12-29"
   },
   "5274": {
    "target": 17746.5,
@@ -2924,8 +2924,8 @@
    "num_est": 16,
    "rate_date": "2026-12-25",
    "target_stale": false,
-   "upside": 84.76314419573139,
-   "pe": 59.473684210526315,
+   "upside": 77.55377688844422,
+   "pe": 61.88854489164087,
    "eps_ttm": 161.5,
    "recent_change": {
     "dir": "down",
@@ -2954,8 +2954,8 @@
      "new": 18176.27
     }
    ],
-   "close": 9605.0,
-   "close_date": "2026-12-28"
+   "close": 9995.0,
+   "close_date": "2026-12-29"
   },
   "3035": {
    "target": 201.05,
@@ -2964,8 +2964,8 @@
    "num_est": 10,
    "rate_date": "2026-12-08",
    "target_stale": false,
-   "upside": 11.694444444444452,
-   "pe": 59.40594059405941,
+   "upside": 5.815789473684219,
+   "pe": 62.70627062706271,
    "eps_ttm": 3.03,
    "recent_change": null,
    "changes": [
@@ -2991,8 +2991,8 @@
      "new": 193.95
     }
    ],
-   "close": 180.0,
-   "close_date": "2026-12-28"
+   "close": 190.0,
+   "close_date": "2026-12-29"
   },
   "2379": {
    "target": 825.71,
@@ -3001,8 +3001,8 @@
    "num_est": 14,
    "rate_date": "2026-12-17",
    "target_stale": false,
-   "upside": -7.223595505617975,
-   "pe": 30.594706084565143,
+   "upside": -9.26263736263736,
+   "pe": 31.28222756961155,
    "eps_ttm": 29.09,
    "recent_change": null,
    "changes": [
@@ -3028,8 +3028,8 @@
      "new": 826.87
     }
    ],
-   "close": 890.0,
-   "close_date": "2026-12-28"
+   "close": 910.0,
+   "close_date": "2026-12-29"
   },
   "5269": {
    "target": 1464.5,
@@ -3038,8 +3038,8 @@
    "num_est": 6,
    "rate_date": "2026-12-11",
    "target_stale": false,
-   "upside": 20.534979423868304,
-   "pe": 12.30379746835443,
+   "upside": 21.03305785123968,
+   "pe": 12.253164556962025,
    "eps_ttm": 98.75,
    "recent_change": null,
    "changes": [
@@ -3065,8 +3065,8 @@
      "new": 1667.5
     }
    ],
-   "close": 1215.0,
-   "close_date": "2026-12-28"
+   "close": 1210.0,
+   "close_date": "2026-12-29"
   },
   "3034": {
    "target": 515.94,
@@ -3075,8 +3075,8 @@
    "num_est": 16,
    "rate_date": "2026-12-21",
    "target_stale": false,
-   "upside": 19.15473441108546,
-   "pe": 13.26186830015314,
+   "upside": 15.165178571428584,
+   "pe": 13.721286370597245,
    "eps_ttm": 32.65,
    "recent_change": null,
    "changes": [
@@ -3102,8 +3102,8 @@
      "new": 529.33
     }
    ],
-   "close": 433.0,
-   "close_date": "2026-12-28"
+   "close": 448.0,
+   "close_date": "2026-12-29"
   },
   "6526": {
    "target": 906.67,
@@ -3112,8 +3112,8 @@
    "num_est": 3,
    "rate_date": "2026-12-26",
    "target_stale": false,
-   "upside": 3.2653758542141142,
-   "pe": 45.752996352266806,
+   "upside": -1.018558951965065,
+   "pe": 47.73319437206878,
    "eps_ttm": 19.19,
    "recent_change": {
     "dir": "up",
@@ -3142,8 +3142,8 @@
      "new": 836.0
     }
    ],
-   "close": 878.0,
-   "close_date": "2026-12-28"
+   "close": 916.0,
+   "close_date": "2026-12-29"
   },
   "4919": {
    "target": 87.0,
@@ -3152,7 +3152,7 @@
    "num_est": 1,
    "rate_date": "2026-12-21",
    "target_stale": false,
-   "upside": -22.666666666666668,
+   "upside": -27.800829875518673,
    "pe": null,
    "eps_ttm": -3.46,
    "recent_change": null,
@@ -3172,8 +3172,8 @@
      "new": 95.0
     }
    ],
-   "close": 112.5,
-   "close_date": "2026-12-28"
+   "close": 120.5,
+   "close_date": "2026-12-29"
   },
   "2303": {
    "target": 148.23,
@@ -3182,8 +3182,8 @@
    "num_est": 24,
    "rate_date": "2026-12-21",
    "target_stale": false,
-   "upside": 81.6544117647059,
-   "pe": 12.0,
+   "upside": 74.79952830188678,
+   "pe": 12.470588235294118,
    "eps_ttm": 6.8,
    "recent_change": null,
    "changes": [
@@ -3209,8 +3209,8 @@
      "new": 152.73
     }
    ],
-   "close": 81.6,
-   "close_date": "2026-12-28"
+   "close": 84.8,
+   "close_date": "2026-12-29"
   },
   "5347": {
    "target": 167.35,
@@ -3219,8 +3219,8 @@
    "num_est": 17,
    "rate_date": "2026-12-12",
    "target_stale": false,
-   "upside": 48.09734513274335,
-   "pe": 20.620437956204377,
+   "upside": 38.87966804979253,
+   "pe": 21.98905109489051,
    "eps_ttm": 5.48,
    "recent_change": null,
    "changes": [
@@ -3246,8 +3246,8 @@
      "new": 173.2
     }
    ],
-   "close": 113.0,
-   "close_date": "2026-12-28"
+   "close": 120.5,
+   "close_date": "2026-12-29"
   },
   "6770": {
    "target": 94.75,
@@ -3256,8 +3256,8 @@
    "num_est": 4,
    "rate_date": "2026-12-02",
    "target_stale": false,
-   "upside": 103.76344086021506,
-   "pe": 8.69158878504673,
+   "upside": 97.80793319415449,
+   "pe": 8.953271028037383,
    "eps_ttm": 5.35,
    "recent_change": null,
    "changes": [
@@ -3283,8 +3283,8 @@
      "new": 102.72
     }
    ],
-   "close": 46.5,
-   "close_date": "2026-12-28"
+   "close": 47.9,
+   "close_date": "2026-12-29"
   },
   "2330": {
    "target": 3434.22,
@@ -3293,8 +3293,8 @@
    "num_est": 32,
    "rate_date": "2026-12-23",
    "target_stale": false,
-   "upside": 61.99150943396226,
-   "pe": 21.573216648010582,
+   "upside": 60.477570093457935,
+   "pe": 21.77673755978427,
    "eps_ttm": 98.27,
    "recent_change": null,
    "changes": [
@@ -3320,8 +3320,8 @@
      "new": 3427.33
     }
    ],
-   "close": 2120.0,
-   "close_date": "2026-12-28"
+   "close": 2140.0,
+   "close_date": "2026-12-29"
   },
   "6691": {
    "target": 781.67,
@@ -3330,8 +3330,8 @@
    "num_est": 3,
    "rate_date": "2026-12-17",
    "target_stale": false,
-   "upside": 39.33511586452762,
-   "pe": 14.238578680203046,
+   "upside": 37.135087719298234,
+   "pe": 14.467005076142133,
    "eps_ttm": 39.4,
    "recent_change": null,
    "changes": [
@@ -3357,8 +3357,8 @@
      "new": 856.0
     }
    ],
-   "close": 561.0,
-   "close_date": "2026-12-28"
+   "close": 570.0,
+   "close_date": "2026-12-29"
   },
   "6196": {
    "target": 541.5,
@@ -3367,8 +3367,8 @@
    "num_est": 3,
    "rate_date": "2026-12-15",
    "target_stale": false,
-   "upside": 76.96078431372548,
-   "pe": 13.902771467514764,
+   "upside": 72.45222929936305,
+   "pe": 14.266242616992276,
    "eps_ttm": 22.01,
    "recent_change": null,
    "changes": [
@@ -3394,8 +3394,8 @@
      "new": 637.75
     }
    ],
-   "close": 306.0,
-   "close_date": "2026-12-28"
+   "close": 314.0,
+   "close_date": "2026-12-29"
   },
   "6139": {
    "target": 1480.0,
@@ -3404,8 +3404,8 @@
    "num_est": 1,
    "rate_date": "2026-12-12",
    "target_stale": false,
-   "upside": 147.07846410684473,
-   "pe": 11.006982726938626,
+   "upside": 140.25974025974025,
+   "pe": 11.319367879456083,
    "eps_ttm": 54.42,
    "recent_change": null,
    "changes": [
@@ -3424,8 +3424,8 @@
      "new": 1500.0
     }
    ],
-   "close": 599.0,
-   "close_date": "2026-12-28"
+   "close": 616.0,
+   "close_date": "2026-12-29"
   },
   "5536": {
    "target": 1090.5,
@@ -3434,8 +3434,8 @@
    "num_est": 2,
    "rate_date": "2026-11-20",
    "target_stale": false,
-   "upside": 47.36486486486486,
-   "pe": 16.56963725929243,
+   "upside": 39.272030651341,
+   "pe": 17.532467532467535,
    "eps_ttm": 44.66,
    "recent_change": null,
    "changes": [
@@ -3461,8 +3461,8 @@
      "new": 1300.0
     }
    ],
-   "close": 740.0,
-   "close_date": "2026-12-28"
+   "close": 783.0,
+   "close_date": "2026-12-29"
   },
   "2404": {
    "target": 1165.0,
@@ -3471,8 +3471,8 @@
    "num_est": 1,
    "rate_date": "2026-12-03",
    "target_stale": false,
-   "upside": 25.674217907227614,
-   "pe": 12.454655380894799,
+   "upside": 23.411016949152554,
+   "pe": 12.683057906758027,
    "eps_ttm": 74.43,
    "recent_change": null,
    "changes": [
@@ -3498,8 +3498,8 @@
      "new": 1687.5
     }
    ],
-   "close": 927.0,
-   "close_date": "2026-12-28"
+   "close": 944.0,
+   "close_date": "2026-12-29"
   },
   "2464": {
    "target": 178.63,
@@ -3508,8 +3508,8 @@
    "num_est": 1,
    "rate_date": "2026-08-19",
    "target_stale": false,
-   "upside": -7.445595854922282,
-   "pe": 60.124610591900314,
+   "upside": -11.129353233830852,
+   "pe": 62.61682242990654,
    "eps_ttm": 3.21,
    "recent_change": null,
    "changes": [
@@ -3521,8 +3521,8 @@
      "new": 178.63
     }
    ],
-   "close": 193.0,
-   "close_date": "2026-12-28"
+   "close": 201.0,
+   "close_date": "2026-12-29"
   },
   "3583": {
    "target": 726.67,
@@ -3531,8 +3531,8 @@
    "num_est": 3,
    "rate_date": "2026-12-04",
    "target_stale": false,
-   "upside": 114.35693215339234,
-   "pe": 15.297833935018051,
+   "upside": 104.1207865168539,
+   "pe": 16.064981949458485,
    "eps_ttm": 22.16,
    "recent_change": null,
    "changes": [
@@ -3558,8 +3558,8 @@
      "new": 1083.33
     }
    ],
-   "close": 339.0,
-   "close_date": "2026-12-28"
+   "close": 356.0,
+   "close_date": "2026-12-29"
   },
   "3131": {
    "target": 2772.17,
@@ -3568,8 +3568,8 @@
    "num_est": 6,
    "rate_date": "2026-12-04",
    "target_stale": false,
-   "upside": 155.49953917050692,
-   "pe": 18.09237952309488,
+   "upside": 138.98017241379313,
+   "pe": 19.34300483575121,
    "eps_ttm": 59.97,
    "recent_change": null,
    "changes": [
@@ -3595,8 +3595,8 @@
      "new": 3188.83
     }
    ],
-   "close": 1085.0,
-   "close_date": "2026-12-28"
+   "close": 1160.0,
+   "close_date": "2026-12-29"
   },
   "2467": {
    "target": 437.0,
@@ -3605,8 +3605,8 @@
    "num_est": 4,
    "rate_date": "2026-12-10",
    "target_stale": false,
-   "upside": 79.0983606557377,
-   "pe": 19.7092084006462,
+   "upside": 69.0522243713733,
+   "pe": 20.88045234248788,
    "eps_ttm": 12.38,
    "recent_change": null,
    "changes": [
@@ -3632,8 +3632,8 @@
      "new": 429.33
     }
    ],
-   "close": 244.0,
-   "close_date": "2026-12-28"
+   "close": 258.5,
+   "close_date": "2026-12-29"
   },
   "6187": {
    "target": 1466.67,
@@ -3642,8 +3642,8 @@
    "num_est": 6,
    "rate_date": "2026-12-22",
    "target_stale": false,
-   "upside": 145.2625418060201,
-   "pe": 25.232067510548525,
+   "upside": 129.52582159624413,
+   "pe": 26.962025316455698,
    "eps_ttm": 23.7,
    "recent_change": null,
    "changes": [
@@ -3669,8 +3669,8 @@
      "new": 1468.57
     }
    ],
-   "close": 598.0,
-   "close_date": "2026-12-28"
+   "close": 639.0,
+   "close_date": "2026-12-29"
   },
   "6239": {
    "target": 359.57,
@@ -3679,8 +3679,8 @@
    "num_est": 7,
    "rate_date": "2026-11-13",
    "target_stale": false,
-   "upside": 93.83827493261457,
-   "pe": 16.032843560933447,
+   "upside": 82.5228426395939,
+   "pe": 17.026793431287814,
    "eps_ttm": 11.57,
    "recent_change": null,
    "changes": [
@@ -3706,8 +3706,8 @@
      "new": 360.78
     }
    ],
-   "close": 185.5,
-   "close_date": "2026-12-28"
+   "close": 197.0,
+   "close_date": "2026-12-29"
   },
   "3711": {
    "target": 838.76,
@@ -3716,8 +3716,8 @@
    "num_est": 21,
    "rate_date": "2026-12-26",
    "target_stale": false,
-   "upside": 68.42570281124497,
-   "pe": 28.376068376068375,
+   "upside": 61.3,
+   "pe": 29.62962962962963,
    "eps_ttm": 17.55,
    "recent_change": null,
    "changes": [
@@ -3743,8 +3743,8 @@
      "new": 869.5
     }
    ],
-   "close": 498.0,
-   "close_date": "2026-12-28"
+   "close": 520.0,
+   "close_date": "2026-12-29"
   },
   "3374": {
    "target": 357.0,
@@ -3753,8 +3753,8 @@
    "num_est": 1,
    "rate_date": "2026-09-12",
    "target_stale": false,
-   "upside": 47.520661157024804,
-   "pe": 34.42389758179232,
+   "upside": 34.210526315789465,
+   "pe": 37.83783783783784,
    "eps_ttm": 7.03,
    "recent_change": null,
    "changes": [
@@ -3766,8 +3766,8 @@
      "new": 357.0
     }
    ],
-   "close": 242.0,
-   "close_date": "2026-12-28"
+   "close": 266.0,
+   "close_date": "2026-12-29"
   },
   "2449": {
    "target": 310.73,
@@ -3776,8 +3776,8 @@
    "num_est": 15,
    "rate_date": "2026-12-24",
    "target_stale": false,
-   "upside": 93.60124610591902,
-   "pe": 20.550576184379004,
+   "upside": 81.71345029239767,
+   "pe": 21.895006402048658,
    "eps_ttm": 7.81,
    "recent_change": {
     "dir": "down",
@@ -3806,8 +3806,8 @@
      "new": 317.36
     }
    ],
-   "close": 160.5,
-   "close_date": "2026-12-28"
+   "close": 171.0,
+   "close_date": "2026-12-29"
   },
   "6257": {
    "target": 256.5,
@@ -3816,8 +3816,8 @@
    "num_est": 2,
    "rate_date": "2026-12-26",
    "target_stale": false,
-   "upside": 102.76679841897231,
-   "pe": 13.054695562435501,
+   "upside": 93.58490566037736,
+   "pe": 13.67389060887513,
    "eps_ttm": 9.69,
    "recent_change": null,
    "changes": [
@@ -3843,8 +3843,8 @@
      "new": 302.5
     }
    ],
-   "close": 126.5,
-   "close_date": "2026-12-28"
+   "close": 132.5,
+   "close_date": "2026-12-29"
   },
   "6147": {
    "target": 295.0,
@@ -3853,8 +3853,8 @@
    "num_est": 7,
    "rate_date": "2026-12-23",
    "target_stale": false,
-   "upside": 134.12698412698413,
-   "pe": 23.11926605504587,
+   "upside": 121.80451127819549,
+   "pe": 24.40366972477064,
    "eps_ttm": 5.45,
    "recent_change": {
     "dir": "up",
@@ -3883,8 +3883,8 @@
      "new": 286.88
     }
    ],
-   "close": 126.0,
-   "close_date": "2026-12-28"
+   "close": 133.0,
+   "close_date": "2026-12-29"
   },
   "3264": {
    "target": 282.33,
@@ -3893,8 +3893,8 @@
    "num_est": 3,
    "rate_date": "2026-12-09",
    "target_stale": false,
-   "upside": 102.38709677419355,
-   "pe": 15.032327586206897,
+   "upside": 89.48322147651007,
+   "pe": 16.056034482758623,
    "eps_ttm": 9.28,
    "recent_change": null,
    "changes": [
@@ -3920,8 +3920,8 @@
      "new": 358.5
     }
    ],
-   "close": 139.5,
-   "close_date": "2026-12-28"
+   "close": 149.0,
+   "close_date": "2026-12-29"
   },
   "7734": {
    "target": 1850.0,
@@ -3930,8 +3930,8 @@
    "num_est": 1,
    "rate_date": "2026-12-24",
    "target_stale": false,
-   "upside": 28.472222222222232,
-   "pe": 26.490066225165563,
+   "upside": 17.08860759493671,
+   "pe": 29.065489330389994,
    "eps_ttm": 54.36,
    "recent_change": {
     "dir": "down",
@@ -3960,8 +3960,8 @@
      "new": 4660.0
     }
    ],
-   "close": 1440.0,
-   "close_date": "2026-12-28"
+   "close": 1580.0,
+   "close_date": "2026-12-29"
   },
   "6640": {
    "target": 1105.0,
@@ -3970,8 +3970,8 @@
    "num_est": 1,
    "rate_date": "2026-08-07",
    "target_stale": false,
-   "upside": 85.09212730318258,
-   "pe": 26.831460674157302,
+   "upside": 83.55481727574752,
+   "pe": 27.0561797752809,
    "eps_ttm": 22.25,
    "recent_change": null,
    "changes": [
@@ -3983,8 +3983,8 @@
      "new": 1105.0
     }
    ],
-   "close": 597.0,
-   "close_date": "2026-12-28"
+   "close": 602.0,
+   "close_date": "2026-12-29"
   },
   "3481": {
    "target": 29.4,
@@ -3993,8 +3993,8 @@
    "num_est": 2,
    "rate_date": "2026-12-22",
    "target_stale": false,
-   "upside": -1.6722408026755842,
-   "pe": 17.283236994219653,
+   "upside": -5.31400966183575,
+   "pe": 17.947976878612717,
    "eps_ttm": 1.73,
    "recent_change": {
     "dir": "up",
@@ -4023,8 +4023,8 @@
      "new": 35.9
     }
    ],
-   "close": 29.9,
-   "close_date": "2026-12-28"
+   "close": 31.05,
+   "close_date": "2026-12-29"
   },
   "8150": {
    "target": 155.0,
@@ -4033,8 +4033,8 @@
    "num_est": 1,
    "rate_date": "2026-11-20",
    "target_stale": false,
-   "upside": 166.3230240549828,
-   "pe": 12.65217391304348,
+   "upside": 150.0,
+   "pe": 13.478260869565219,
    "eps_ttm": 4.6,
    "recent_change": null,
    "changes": [
@@ -4060,8 +4060,8 @@
      "new": 124.75
     }
    ],
-   "close": 58.2,
-   "close_date": "2026-12-28"
+   "close": 62.0,
+   "close_date": "2026-12-29"
   },
   "8064": {
    "target": 60.0,
@@ -4070,8 +4070,8 @@
    "num_est": 1,
    "rate_date": "2024-10-19",
    "target_stale": true,
-   "upside": -12.152269399707173,
-   "pe": 31.187214611872147,
+   "upside": -15.848527349228602,
+   "pe": 32.55707762557078,
    "eps_ttm": 2.19,
    "recent_change": null,
    "changes": [
@@ -4083,8 +4083,8 @@
      "new": 60.0
     }
    ],
-   "close": 68.3,
-   "close_date": "2026-12-28"
+   "close": 71.3,
+   "close_date": "2026-12-29"
   },
   "7751": {
    "target": 1610.0,
@@ -4093,8 +4093,8 @@
    "num_est": 2,
    "rate_date": "2026-10-16",
    "target_stale": false,
-   "upside": 130.98995695839312,
-   "pe": 25.171542072950523,
+   "upside": 118.15718157181574,
+   "pe": 26.6522210184182,
    "eps_ttm": 27.69,
    "recent_change": null,
    "changes": [
@@ -4120,8 +4120,8 @@
      "new": 1610.0
     }
    ],
-   "close": 697.0,
-   "close_date": "2026-12-28"
+   "close": 738.0,
+   "close_date": "2026-12-29"
   },
   "7769": {
    "target": 8531.2,
@@ -4130,8 +4130,8 @@
    "num_est": 15,
    "rate_date": "2026-12-06",
    "target_stale": false,
-   "upside": 254.72765072765077,
-   "pe": 20.797301971636113,
+   "upside": 233.9021526418787,
+   "pe": 22.09443099273608,
    "eps_ttm": 115.64,
    "recent_change": null,
    "changes": [
@@ -4157,8 +4157,8 @@
      "new": 9131.2
     }
    ],
-   "close": 2405.0,
-   "close_date": "2026-12-28"
+   "close": 2555.0,
+   "close_date": "2026-12-29"
   },
   "2360": {
    "target": 2840.0,
@@ -4167,8 +4167,8 @@
    "num_est": 14,
    "rate_date": "2026-12-15",
    "target_stale": false,
-   "upside": 220.1803833145434,
-   "pe": 21.831159241939453,
+   "upside": 204.06852248394003,
+   "pe": 22.987939945852816,
    "eps_ttm": 40.63,
    "recent_change": null,
    "changes": [
@@ -4194,8 +4194,8 @@
      "new": 2785.0
     }
    ],
-   "close": 887.0,
-   "close_date": "2026-12-28"
+   "close": 934.0,
+   "close_date": "2026-12-29"
   },
   "1560": {
    "target": 968.89,
@@ -4204,8 +4204,8 @@
    "num_est": 9,
    "rate_date": "2026-12-07",
    "target_stale": false,
-   "upside": 69.98070175438596,
-   "pe": 41.911764705882355,
+   "upside": 62.838655462184875,
+   "pe": 43.75,
    "eps_ttm": 13.6,
    "recent_change": null,
    "changes": [
@@ -4231,8 +4231,8 @@
      "new": 938.6
     }
    ],
-   "close": 570.0,
-   "close_date": "2026-12-28"
+   "close": 595.0,
+   "close_date": "2026-12-29"
   },
   "3680": {
    "target": 555.0,
@@ -4241,8 +4241,8 @@
    "num_est": 2,
    "rate_date": "2026-11-18",
    "target_stale": false,
-   "upside": 32.77511961722488,
-   "pe": 23.522791221159256,
+   "upside": 33.41346153846154,
+   "pe": 23.41024198086663,
    "eps_ttm": 17.77,
    "recent_change": null,
    "changes": [
@@ -4261,8 +4261,8 @@
      "new": 720.0
     }
    ],
-   "close": 418.0,
-   "close_date": "2026-12-28"
+   "close": 416.0,
+   "close_date": "2026-12-29"
   },
   "5434": {
    "target": 626.21,
@@ -4271,8 +4271,8 @@
    "num_est": 2,
    "rate_date": "2026-12-28",
    "target_stale": false,
-   "upside": 50.89397590361446,
-   "pe": 13.16206787186806,
+   "upside": 49.990419161676655,
+   "pe": 13.241357437361243,
    "eps_ttm": 31.53,
    "recent_change": null,
    "changes": [
@@ -4298,8 +4298,8 @@
      "new": 626.45
     }
    ],
-   "close": 415.0,
-   "close_date": "2026-12-28"
+   "close": 417.5,
+   "close_date": "2026-12-29"
   },
   "4749": {
    "target": 1079.33,
@@ -4308,8 +4308,8 @@
    "num_est": 6,
    "rate_date": "2026-12-20",
    "target_stale": false,
-   "upside": 74.64886731391584,
-   "pe": 39.4888178913738,
+   "upside": 80.48996655518394,
+   "pe": 38.2108626198083,
    "eps_ttm": 15.65,
    "recent_change": null,
    "changes": [
@@ -4335,8 +4335,8 @@
      "new": 1062.67
     }
    ],
-   "close": 618.0,
-   "close_date": "2026-12-28"
+   "close": 598.0,
+   "close_date": "2026-12-29"
   },
   "4772": {
    "target": 276.67,
@@ -4345,8 +4345,8 @@
    "num_est": 3,
    "rate_date": "2026-12-11",
    "target_stale": false,
-   "upside": 62.74705882352942,
-   "pe": 28.380634390651085,
+   "upside": 59.92485549132949,
+   "pe": 28.881469115191987,
    "eps_ttm": 5.99,
    "recent_change": null,
    "changes": [
@@ -4372,8 +4372,8 @@
      "new": 318.33
     }
    ],
-   "close": 170.0,
-   "close_date": "2026-12-28"
+   "close": 173.0,
+   "close_date": "2026-12-29"
   },
   "1773": {
    "target": 200.0,
@@ -4382,8 +4382,8 @@
    "num_est": 1,
    "rate_date": "2026-09-29",
    "target_stale": false,
-   "upside": 49.25373134328359,
-   "pe": 15.545243619489561,
+   "upside": 47.601476014760145,
+   "pe": 15.71925754060325,
    "eps_ttm": 8.62,
    "recent_change": null,
    "changes": [
@@ -4395,8 +4395,8 @@
      "new": 200.0
     }
    ],
-   "close": 134.0,
-   "close_date": "2026-12-28"
+   "close": 135.5,
+   "close_date": "2026-12-29"
   },
   "3030": {
    "target": 160.0,
@@ -4405,8 +4405,8 @@
    "num_est": 1,
    "rate_date": "2025-06-27",
    "target_stale": true,
-   "upside": -25.407925407925404,
-   "pe": 15.55474981870921,
+   "upside": -26.60550458715596,
+   "pe": 15.808556925308196,
    "eps_ttm": 13.79,
    "recent_change": null,
    "changes": [
@@ -4418,8 +4418,8 @@
      "new": 160.0
     }
    ],
-   "close": 214.5,
-   "close_date": "2026-12-28"
+   "close": 218.0,
+   "close_date": "2026-12-29"
   },
   "3563": {
    "target": 840.0,
@@ -4428,8 +4428,8 @@
    "num_est": 2,
    "rate_date": "2026-12-24",
    "target_stale": false,
-   "upside": 57.5984990619137,
-   "pe": 30.561926605504585,
+   "upside": 45.07772020725389,
+   "pe": 33.199541284403665,
    "eps_ttm": 17.44,
    "recent_change": {
     "dir": "down",
@@ -4458,8 +4458,8 @@
      "new": 822.5
     }
    ],
-   "close": 533.0,
-   "close_date": "2026-12-28"
+   "close": 579.0,
+   "close_date": "2026-12-29"
   },
   "3455": {
    "target": 173.0,
@@ -4468,8 +4468,8 @@
    "num_est": 1,
    "rate_date": "2024-09-19",
    "target_stale": true,
-   "upside": 37.848605577689256,
-   "pe": 53.63247863247864,
+   "upside": 35.15625,
+   "pe": 54.700854700854705,
    "eps_ttm": 2.34,
    "recent_change": null,
    "changes": [
@@ -4481,8 +4481,8 @@
      "new": 173.0
     }
    ],
-   "close": 125.5,
-   "close_date": "2026-12-28"
+   "close": 128.0,
+   "close_date": "2026-12-29"
   },
   "6223": {
    "target": 6524.58,
@@ -4491,8 +4491,8 @@
    "num_est": 12,
    "rate_date": "2026-12-04",
    "target_stale": false,
-   "upside": 121.1722033898305,
-   "pe": 51.66374781085814,
+   "upside": 108.45303514376998,
+   "pe": 54.81611208406304,
    "eps_ttm": 57.1,
    "recent_change": null,
    "changes": [
@@ -4518,8 +4518,8 @@
      "new": 6765.45
     }
    ],
-   "close": 2950.0,
-   "close_date": "2026-12-28"
+   "close": 3130.0,
+   "close_date": "2026-12-29"
   },
   "6510": {
    "target": 4007.22,
@@ -4528,8 +4528,8 @@
    "num_est": 9,
    "rate_date": "2026-12-18",
    "target_stale": false,
-   "upside": 139.23701492537313,
-   "pe": 32.920597484276726,
+   "upside": 129.64011461318051,
+   "pe": 34.29638364779874,
    "eps_ttm": 50.88,
    "recent_change": null,
    "changes": [
@@ -4555,8 +4555,8 @@
      "new": 4203.0
     }
    ],
-   "close": 1675.0,
-   "close_date": "2026-12-28"
+   "close": 1745.0,
+   "close_date": "2026-12-29"
   },
   "6515": {
    "target": 6922.5,
@@ -4565,8 +4565,8 @@
    "num_est": 10,
    "rate_date": "2026-12-21",
    "target_stale": false,
-   "upside": 161.22641509433961,
-   "pe": 32.99302788844622,
+   "upside": 151.72727272727272,
+   "pe": 34.23804780876495,
    "eps_ttm": 80.32,
    "recent_change": null,
    "changes": [
@@ -4592,8 +4592,8 @@
      "new": 7207.5
     }
    ],
-   "close": 2650.0,
-   "close_date": "2026-12-28"
+   "close": 2750.0,
+   "close_date": "2026-12-29"
   },
   "6683": {
    "target": 2280.0,
@@ -4602,8 +4602,8 @@
    "num_est": 1,
    "rate_date": "2026-11-03",
    "target_stale": false,
-   "upside": 263.05732484076435,
-   "pe": 26.734780757769265,
+   "upside": 240.2985074626866,
+   "pe": 28.522775649212434,
    "eps_ttm": 23.49,
    "recent_change": null,
    "changes": [
@@ -4629,8 +4629,8 @@
      "new": 450.0
     }
    ],
-   "close": 628.0,
-   "close_date": "2026-12-28"
+   "close": 670.0,
+   "close_date": "2026-12-29"
   },
   "2455": {
    "target": 479.11,
@@ -4639,8 +4639,8 @@
    "num_est": 9,
    "rate_date": "2026-12-25",
    "target_stale": false,
-   "upside": 85.34235976789168,
-   "pe": 51.08695652173913,
+   "upside": 68.70070422535213,
+   "pe": 56.12648221343874,
    "eps_ttm": 5.06,
    "recent_change": {
     "dir": "down",
@@ -4669,8 +4669,8 @@
      "new": 520.11
     }
    ],
-   "close": 258.5,
-   "close_date": "2026-12-28"
+   "close": 284.0,
+   "close_date": "2026-12-29"
   },
   "4971": {
    "target": 359.0,
@@ -4679,8 +4679,8 @@
    "num_est": 2,
    "rate_date": "2026-11-25",
    "target_stale": false,
-   "upside": 42.74353876739563,
-   "pe": 48.180076628352495,
+   "upside": 29.837251356238692,
+   "pe": 52.969348659003835,
    "eps_ttm": 5.22,
    "recent_change": null,
    "changes": [
@@ -4706,8 +4706,8 @@
      "new": 802.0
     }
    ],
-   "close": 251.5,
-   "close_date": "2026-12-28"
+   "close": 276.5,
+   "close_date": "2026-12-29"
   },
   "3105": {
    "target": 618.58,
@@ -4716,8 +4716,8 @@
    "num_est": 12,
    "rate_date": "2026-12-16",
    "target_stale": false,
-   "upside": 17.82476190476192,
-   "pe": 49.81024667931689,
+   "upside": 7.206239168110917,
+   "pe": 54.743833017077804,
    "eps_ttm": 10.54,
    "recent_change": null,
    "changes": [
@@ -4743,8 +4743,8 @@
      "new": 620.08
     }
    ],
-   "close": 525.0,
-   "close_date": "2026-12-28"
+   "close": 577.0,
+   "close_date": "2026-12-29"
   },
   "8086": {
    "target": 120.7,
@@ -4753,8 +4753,8 @@
    "num_est": 6,
    "rate_date": "2026-12-25",
    "target_stale": false,
-   "upside": 49.38118811881189,
-   "pe": 15.449330783938812,
+   "upside": 42.84023668639054,
+   "pe": 16.15678776290631,
    "eps_ttm": 5.23,
    "recent_change": {
     "dir": "down",
@@ -4783,8 +4783,8 @@
      "new": 133.8
     }
    ],
-   "close": 80.8,
-   "close_date": "2026-12-28"
+   "close": 84.5,
+   "close_date": "2026-12-29"
   },
   "2481": {
    "target": 159.0,
@@ -4793,8 +4793,8 @@
    "num_est": 2,
    "rate_date": "2026-12-04",
    "target_stale": false,
-   "upside": 88.61209964412812,
-   "pe": 18.051391862955033,
+   "upside": 79.25591882750844,
+   "pe": 18.99357601713062,
    "eps_ttm": 4.67,
    "recent_change": null,
    "changes": [
@@ -4820,8 +4820,8 @@
      "new": 179.33
     }
    ],
-   "close": 84.3,
-   "close_date": "2026-12-28"
+   "close": 88.7,
+   "close_date": "2026-12-29"
   },
   "3675": {
    "target": 296.39,
@@ -4830,8 +4830,8 @@
    "num_est": 1,
    "rate_date": "2023-12-18",
    "target_stale": true,
-   "upside": 55.994736842105254,
-   "pe": 26.95035460992908,
+   "upside": 50.45177664974618,
+   "pe": 27.94326241134752,
    "eps_ttm": 7.05,
    "recent_change": null,
    "changes": [
@@ -4843,8 +4843,8 @@
      "new": 296.39
     }
    ],
-   "close": 190.0,
-   "close_date": "2026-12-28"
+   "close": 197.0,
+   "close_date": "2026-12-29"
   },
   "5425": {
    "target": 130.0,
@@ -4853,8 +4853,8 @@
    "num_est": 1,
    "rate_date": "2026-12-05",
    "target_stale": false,
-   "upside": 94.02985074626866,
-   "pe": 19.36416184971098,
+   "upside": 87.86127167630057,
+   "pe": 20.0,
    "eps_ttm": 3.46,
    "recent_change": null,
    "changes": [
@@ -4880,8 +4880,8 @@
      "new": 110.0
     }
    ],
-   "close": 67.0,
-   "close_date": "2026-12-28"
+   "close": 69.2,
+   "close_date": "2026-12-29"
   },
   "3016": {
    "target": 170.0,
@@ -4890,8 +4890,8 @@
    "num_est": 2,
    "rate_date": "2026-12-07",
    "target_stale": false,
-   "upside": 138.42917251051892,
-   "pe": 36.192893401015226,
+   "upside": 116.83673469387755,
+   "pe": 39.796954314720814,
    "eps_ttm": 1.97,
    "recent_change": null,
    "changes": [
@@ -4910,8 +4910,8 @@
      "new": 129.81
     }
    ],
-   "close": 71.3,
-   "close_date": "2026-12-28"
+   "close": 78.4,
+   "close_date": "2026-12-29"
   },
   "8261": {
    "target": 110.0,
@@ -4920,8 +4920,8 @@
    "num_est": 1,
    "rate_date": "2025-07-29",
    "target_stale": true,
-   "upside": 15.546218487394947,
-   "pe": 15.207667731629394,
+   "upside": 10.663983903420515,
+   "pe": 15.87859424920128,
    "eps_ttm": 6.26,
    "recent_change": null,
    "changes": [
@@ -4933,8 +4933,8 @@
      "new": 110.0
     }
    ],
-   "close": 95.2,
-   "close_date": "2026-12-28"
+   "close": 99.4,
+   "close_date": "2026-12-29"
   },
   "6488": {
    "target": 1026.38,
@@ -4943,8 +4943,8 @@
    "num_est": 13,
    "rate_date": "2026-12-15",
    "target_stale": false,
-   "upside": 92.92857142857144,
-   "pe": 27.12901580826109,
+   "upside": 77.57439446366783,
+   "pe": 29.47475777664457,
    "eps_ttm": 19.61,
    "recent_change": null,
    "changes": [
@@ -4970,8 +4970,8 @@
      "new": 1068.08
     }
    ],
-   "close": 532.0,
-   "close_date": "2026-12-28"
+   "close": 578.0,
+   "close_date": "2026-12-29"
   },
   "3532": {
    "target": 489.0,
@@ -4980,8 +4980,8 @@
    "num_est": 1,
    "rate_date": "2026-09-23",
    "target_stale": false,
-   "upside": 165.76086956521738,
-   "pe": 165.76576576576576,
+   "upside": 142.07920792079207,
+   "pe": 181.98198198198196,
    "eps_ttm": 1.11,
    "recent_change": null,
    "changes": [
@@ -5000,8 +5000,8 @@
      "new": 106.8
     }
    ],
-   "close": 184.0,
-   "close_date": "2026-12-28"
+   "close": 202.0,
+   "close_date": "2026-12-29"
   },
   "6182": {
    "target": 92.0,
@@ -5010,8 +5010,8 @@
    "num_est": 1,
    "rate_date": "2026-12-10",
    "target_stale": false,
-   "upside": 66.36528028933093,
-   "pe": 178.38709677419354,
+   "upside": 51.31578947368423,
+   "pe": 196.1290322580645,
    "eps_ttm": 0.31,
    "recent_change": null,
    "changes": [
@@ -5030,8 +5030,8 @@
      "new": 31.79
     }
    ],
-   "close": 55.3,
-   "close_date": "2026-12-28"
+   "close": 60.8,
+   "close_date": "2026-12-29"
   },
   "5483": {
    "target": 225.0,
@@ -5040,8 +5040,8 @@
    "num_est": 1,
    "rate_date": "2026-08-11",
    "target_stale": false,
-   "upside": 51.515151515151516,
-   "pe": 16.07142857142857,
+   "upside": 38.036809815950924,
+   "pe": 17.64069264069264,
    "eps_ttm": 9.24,
    "recent_change": null,
    "changes": [
@@ -5053,8 +5053,8 @@
      "new": 225.0
     }
    ],
-   "close": 148.5,
-   "close_date": "2026-12-28"
+   "close": 163.0,
+   "close_date": "2026-12-29"
   },
   "2395": {
    "target": 768.0,
@@ -5063,8 +5063,8 @@
    "num_est": 12,
    "rate_date": "2026-12-18",
    "target_stale": false,
-   "upside": -4.714640198511166,
-   "pe": 40.74823053589484,
+   "upside": -8.353221957040569,
+   "pe": 42.36602628918099,
    "eps_ttm": 19.78,
    "recent_change": null,
    "changes": [
@@ -5090,8 +5090,8 @@
      "new": 761.87
     }
    ],
-   "close": 806.0,
-   "close_date": "2026-12-28"
+   "close": 838.0,
+   "close_date": "2026-12-29"
   },
   "3022": {
    "target": 87.0,
@@ -5100,8 +5100,8 @@
    "num_est": 2,
    "rate_date": "2026-12-03",
    "target_stale": false,
-   "upside": -7.74125132555673,
-   "pe": 12.028061224489797,
+   "upside": -15.121951219512198,
+   "pe": 13.073979591836736,
    "eps_ttm": 7.84,
    "recent_change": null,
    "changes": [
@@ -5127,8 +5127,8 @@
      "new": 92.0
     }
    ],
-   "close": 94.3,
-   "close_date": "2026-12-28"
+   "close": 102.5,
+   "close_date": "2026-12-29"
   },
   "6166": {
    "target": 108.0,
@@ -5137,8 +5137,8 @@
    "num_est": 1,
    "rate_date": "2026-12-07",
    "target_stale": false,
-   "upside": -15.625,
-   "pe": 22.614840989399294,
+   "upside": -23.13167259786477,
+   "pe": 24.823321554770317,
    "eps_ttm": 5.66,
    "recent_change": null,
    "changes": [
@@ -5164,8 +5164,8 @@
      "new": 138.0
     }
    ],
-   "close": 128.0,
-   "close_date": "2026-12-28"
+   "close": 140.5,
+   "close_date": "2026-12-29"
   },
   "6414": {
    "target": 517.4,
@@ -5174,8 +5174,8 @@
    "num_est": 5,
    "rate_date": "2026-11-26",
    "target_stale": false,
-   "upside": 42.73103448275861,
-   "pe": 13.767565514622104,
+   "upside": 37.789613848202386,
+   "pe": 14.26129889859476,
    "eps_ttm": 26.33,
    "recent_change": null,
    "changes": [
@@ -5201,8 +5201,8 @@
      "new": 508.43
     }
    ],
-   "close": 362.5,
-   "close_date": "2026-12-28"
+   "close": 375.5,
+   "close_date": "2026-12-29"
   },
   "6579": {
    "target": 158.13,
@@ -5211,8 +5211,8 @@
    "num_est": 1,
    "rate_date": "2023-08-15",
    "target_stale": true,
-   "upside": -3.5792682926829245,
-   "pe": 14.348206474190727,
+   "upside": -5.875000000000008,
+   "pe": 14.698162729658794,
    "eps_ttm": 11.43,
    "recent_change": null,
    "changes": [
@@ -5224,8 +5224,8 @@
      "new": 158.13
     }
    ],
-   "close": 164.0,
-   "close_date": "2026-12-28"
+   "close": 168.0,
+   "close_date": "2026-12-29"
   }
  }
 }

@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29 20:03",
+  "generated": "2026-12-29 21:13",
   "analysis": [
-    "data/analysis_data_20261221.csv",
     "data/analysis_data_20261222.csv",
     "data/analysis_data_20261223.csv",
     "data/analysis_data_20261224.csv",
-    "data/analysis_data_20261228.csv"
+    "data/analysis_data_20261228.csv",
+    "data/analysis_data_20261229.csv"
   ],
   "fundamental": "data/fundamental_202611.csv",
   "targets": "target_prices.json"
