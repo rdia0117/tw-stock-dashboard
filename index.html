@@ -198,15 +198,15 @@ main{max-width:1480px;margin:0 auto;padding:28px 30px 60px}
   <div class="upload-status" id="message" role="status"></div>
   <section class="metrics">
     <div class="metric"><div class="metric-label">檢視股票數</div><div class="metric-value" id="totalStocks">—</div><div class="metric-hint">本次選擇的資料日期</div></div>
-    <div class="metric"><div class="metric-label">核心完整達標</div><div class="metric-value" id="coreReady">—</div><div class="metric-hint">8 項全數達標且無必要條件阻擋</div></div>
+    <div class="metric"><div class="metric-label">核心完整達標</div><div class="metric-value" id="coreReady">—</div><div class="metric-hint">全數達標且無必要條件阻擋</div></div>
     <div class="metric"><div class="metric-label">必要條件待確認</div><div class="metric-value" id="pendingMust">—</div><div class="metric-hint">核心前三項有缺漏或不符合</div></div>
-    <div class="metric"><div class="metric-label">平均資料完整度</div><div class="metric-value" id="avgCompleteness">—</div><div class="metric-hint">技術籌碼欄位 ＋ 基本面五項的覆蓋率</div></div>
+    <div class="metric"><div class="metric-label">平均資料完整度</div><div class="metric-value" id="avgCompleteness">—</div><div class="metric-hint">技術籌碼欄位 ＋ 基本面各項的覆蓋率</div></div>
   </section>
   <section class="section-card">
     <div class="toolbar">
       <label class="field search"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜尋股票名稱或代號" aria-label="搜尋股票名稱或代號"></label>
       <label class="field select"><select id="major" aria-label="篩選主要族群"><option value="">所有主要族群</option></select></label>
-      <label class="field select"><select id="status" aria-label="篩選狀態"><option value="all">所有條件狀態</option><option value="ready">核心 8 項全達標</option><option value="near">核心只差 1～2 項</option><option value="block">必要條件不符合</option><option value="missing">資料完整度不足 80%</option></select></label>
+      <label class="field select"><select id="status" aria-label="篩選狀態"><option value="all">所有條件狀態</option><option value="ready">核心全部達標</option><option value="near">核心只差 1～2 項</option><option value="block">必要條件不符合</option><option value="missing">資料完整度不足 80%</option></select></label>
       <span class="toolbar-spacer"></span>
       <label class="field select date"><select id="date" aria-label="檢視資料日期"><option value="">尚無資料日期</option></select></label>
     </div>
@@ -214,7 +214,7 @@ main{max-width:1480px;margin:0 auto;padding:28px 30px 60px}
     <div class="table-scroll"><table class="table" aria-label="股票觀察總覽"><thead><tr><th>股票</th><th class="col-group">主要族群</th><th class="sortable col-num" data-sort="upside" tabindex="0" role="button">目標價差<span class="sort-arrow">↕</span></th><th class="col-num">目標價</th><th class="sortable col-num" data-sort="pe" tabindex="0" role="button">本益比<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="core" tabindex="0" role="button">核心<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="basic" tabindex="0" role="button">基本面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="tech" tabindex="0" role="button">技術面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="chip" tabindex="0" role="button">籌碼面<span class="sort-arrow">↕</span></th><th>資料完整度</th><th>觀察狀態</th></tr></thead><tbody id="rows"></tbody></table></div>
     <div class="empty-area" id="empty"><div class="empty-icon">▤</div><h3>尚未載入每日分析資料</h3><p>匯入一份或多份 <code>analysis_data_YYYYMMDD.csv</code>，<br>以及 <code>fundamental_YYYYMM.csv</code>（可選）即可開始檢視。</p></div>
   </section>
-  <div class="footer"><span>規則 v1.1 · 核心 8／基本面 5／技術 7／籌碼 4</span><span>本機離線計算，不會自動上傳或連線 GitHub。分數不代表未來報酬機率。</span></div>
+  <div class="footer"><span>規則 v1.2 · 核心 6／基本面 2／技術 2／籌碼 3</span><span>本機離線計算，不會自動上傳或連線 GitHub。分數不代表未來報酬機率。</span></div>
 </main>
 <div class="pop" id="pop" role="dialog" aria-label="未達標項目"></div>
 <div class="overlay" id="overlay"></div>
@@ -224,30 +224,22 @@ main{max-width:1480px;margin:0 auto;padding:28px 30px 60px}
 </aside>
 <script>
 'use strict';
-// v1.1：基本面 B1–B5 改讀 fundamental_YYYYMM.csv 的真實欄名。
+// v1.2（2026-12-31）：依回測結果精簡為 13 項，C4 門檻改 2%、T3 改看月線斜率本身。
+// 規則代號沿用 v1.1，不重新編號，才能跟舊紀錄對照。移除清單見 dashboard/README.md。
+//
+// v1.1：基本面改讀 fundamental_YYYYMM.csv 的真實欄名。
 // 原規格假設的「公告日期 / 最新月營收年增率 / 本季EPS / 去年同季EPS …」在實際檔案裡不存在。
 const RULES = [
 {"group":"core","id":"C1","label":"中期均線趨勢","criteria":"20 日均線 > 60 日均線，且 20 日均線近 10 日斜率 > 0","fields":["indicator__MA20","indicator__MA60","indicator__ma20_slope_10d"],"why":"長短期趨勢必須同向","must":true},
 {"group":"core","id":"C2","label":"股價站穩月線","criteria":"收盤價 ≥ 20 日均線","fields":["indicator__close","indicator__MA20"],"why":"股價需維持在月線之上","must":true},
 {"group":"core","id":"C3","label":"低點結構健康","criteria":"近期低點為「墊高」或「守住」，且未跌破重要低點","fields":["feature__higher_low_label","feature__not_breach_20d_low"],"why":"低點結構若下移則列為必要條件阻擋","must":true},
-{"group":"core","id":"C4","label":"法人資金進場","criteria":"外資或投信最近 5 日買超占成交量比率 > 0","fields":["feature__foreign_ratio_5d","feature__trust_ratio_5d"],"why":"至少一方出現淨買盤","must":false},
+{"group":"core","id":"C4","label":"法人資金進場","criteria":"外資或投信最近 5 日買超占成交量比率 > 2%","fields":["feature__foreign_ratio_5d","feature__trust_ratio_5d"],"why":"至少一方買超超過成交量的 2%；0～2% 的零星買超不算","must":false},
 {"group":"core","id":"C5","label":"大戶持股增加","criteria":"400 張以上大戶近 2 週持股比例變化 > 0 百分點","fields":["feature__holder_over_400_lots_pct_change_2w_pp"],"why":"大戶週資料；不是每天重新發布","must":false},
-{"group":"core","id":"C6","label":"回檔量縮","criteria":"下跌日平均量 ÷ 上漲日平均量 < 1","fields":["feature__retrace_volume_ratio"],"why":"若沒有下跌日，此欄空白不可視為達標","must":false},
 {"group":"core","id":"C7","label":"強於大盤","criteria":"近 20 日個股報酬 − 大盤同期報酬 > 0","fields":["indicator__excess20"],"why":"相對強勢，並非保證後續續漲","must":false},
-{"group":"core","id":"C8","label":"未出現高檔滯漲","criteria":"放量滯漲旗標 = False","fields":["feature__stagnation_flag"],"why":"單一旗標不是出貨證據","must":false},
 {"group":"basic","id":"B1","label":"最新月營收年增","criteria":"最新月營收 YoY > 0","fields":["rev__yoy_pct"],"why":"月營收滯後約 10 天，是最即時的基本面訊號","must":false},
 {"group":"basic","id":"B2","label":"近三個月營收連續成長","criteria":"最近三個月 YoY 皆 > 0","fields":["rev__yoy_m0","rev__yoy_m1","rev__yoy_m2"],"why":"檔案裡沒有「三月合計 YoY」，改以三個單月 YoY 同時為正判定；平均 YoY 不等於合計 YoY，不採用","must":false},
-{"group":"basic","id":"B3","label":"單季 EPS 成長","criteria":"單季 EPS > 0，且較去年同季成長（含虧轉盈）","fields":["fin__eps_q","fin__eps_q_prev_year","fin__eps_q_yoy_pct"],"why":"直接比兩期單季 EPS 的絕對值，不靠年增率——去年同季 ≤ 0 時年增率是空的，但虧轉盈本來就該算改善","must":false},
-{"group":"basic","id":"B4","label":"單季營業利益成長","criteria":"單季營業利益 > 去年同季單季營業利益","fields":["fin__op_income_q","fin__op_income_q_prev_year","fin__op_income_q_yoy_pct"],"why":"同 B3；虧損縮小也算改善","must":false},
-{"group":"basic","id":"B5","label":"毛利率持平或改善","criteria":"毛利率較去年同季變化 ≥ 0 百分點","fields":["fin__gross_margin_delta_pp"],"why":"單位是百分點，不是比率","must":false},
-{"group":"tech","id":"T1","label":"短期均線偏多","criteria":"5 日均線 > 10 日均線","fields":["indicator__MA5","indicator__MA10"],"why":"","must":false},
 {"group":"tech","id":"T2","label":"季線持續上升","criteria":"60 日均線近 20 日斜率 > 0","fields":["indicator__ma60_slope_20d"],"why":"","must":false},
-{"group":"tech","id":"T3","label":"月線動能改善","criteria":"20 日均線近 5 日斜率 > 前 5 日斜率","fields":["indicator__ma20_slope_recent_5d","indicator__ma20_slope_prev_5d"],"why":"","must":false},
-{"group":"tech","id":"T4","label":"RSI 動能回升","criteria":"14 日 RSI 相對 5 日前變化 > 0","fields":["indicator__RSI14_5D_Delta"],"why":"","must":false},
-{"group":"tech","id":"T5","label":"KD 多頭狀態","criteria":"K 值 > D 值","fields":["indicator__K9","indicator__D9"],"why":"不是當日「黃金交叉事件」","must":false},
-{"group":"tech","id":"T6","label":"MACD 動能改善","criteria":"MACD 柱狀體近 3 日斜率 > 0","fields":["indicator__MACD_HIST_3D_SLOPE"],"why":"","must":false},
-{"group":"tech","id":"T7","label":"未明顯噴出過熱","criteria":"噴出條件符合數 ≤ 1（範圍 0–3）","fields":["feature__blowoff_conditions_met"],"why":"不是賣出訊號；門檻可再回測","must":false},
-{"group":"chip","id":"P1","label":"外資中期買盤","criteria":"外資最近 10 日淨買超比率 > 0","fields":["feature__foreign_ratio_10d"],"why":"","must":false},
+{"group":"tech","id":"T3","label":"月線動能改善","criteria":"20 日均線近 5 日斜率 > 0","fields":["indicator__ma20_slope_recent_5d"],"why":"月線正在上升；跌勢趨緩不算","must":false},
 {"group":"chip","id":"P2","label":"投信中期買盤","criteria":"投信最近 10 日淨買超比率 > 0","fields":["feature__trust_ratio_10d"],"why":"","must":false},
 {"group":"chip","id":"P3","label":"400 張大戶持續增加","criteria":"400 張以上大戶近 4 週持股比例變化 > 0 百分點","fields":["feature__holder_over_400_lots_pct_change_4w_pp"],"why":"必須至少 5 週有效歷史","must":false},
 {"group":"chip","id":"P4","label":"1000 張大戶增加","criteria":"1000 張以上大戶近 2 週持股比例變化 > 0 百分點","fields":["feature__holder_over_1000_lots_pct_change_2w_pp"],"why":"與 400 張級距有包含關係","must":false}];
@@ -258,7 +250,9 @@ const dataMap = new Map();        // 分析日 -> Map(股票代號 -> 原始列)
 const fundamentalMap = new Map(); // 股票代號 -> 依可取得日排序的基本面快照
 let isDemo = false, openedSymbol = null;
 const $ = id => document.getElementById(id);
-const GROUPS = [{k:'core',title:'核心',n:8,color:'#5b91f0'},{k:'basic',title:'基本面',n:5,color:'#a98fd4'},{k:'tech',title:'技術面',n:7,color:'#2fc0ab'},{k:'chip',title:'籌碼面',n:4,color:'#e0a94a'}];
+const GROUPS = [{k:'core',title:'核心',color:'#5b91f0'},{k:'basic',title:'基本面',color:'#a98fd4'},{k:'tech',title:'技術面',color:'#2fc0ab'},{k:'chip',title:'籌碼面',color:'#e0a94a'}]
+  .map(g=>({...g,n:RULES.filter(r=>r.group===g.k).length}));   // 項數從 RULES 算，不寫死
+const GROUP_N = Object.fromEntries(GROUPS.map(g=>[g.k,g.n]));
 const RAW_FIELDS = [...new Set(RULES.filter(r=>r.group!=='basic').flatMap(r=>r.fields))];
 const esc = v => String(v??'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n = v => {if(v===null||v===undefined||String(v).trim()==='')return null;const num=Number(String(v).replace(/,/g,'').trim());return Number.isFinite(num)?num:null};
@@ -325,11 +319,11 @@ function lastFund(symbol,date){const arr=fundamentalMap.get(symbol)||[];return [
 // 逐欄位的有效性檢查。週資料的基準日本來就會跟分析日不同，不能當成失效。
 function usable(row,key,date){
   if(!row)return false;const val=row[key];if(val===null||val===undefined||String(val).trim()==='')return false;
-  if(key.startsWith('indicator__')||key.startsWith('price__')||key.startsWith('feature__higher_')||key==='feature__not_breach_20d_low'||key==='feature__retrace_volume_ratio'||key==='feature__stagnation_flag'||key==='feature__blowoff_conditions_met'){
+  if(key.startsWith('indicator__')||key.startsWith('price__')||key.startsWith('feature__higher_')||key==='feature__not_breach_20d_low'){
     if(b(row['has_price'])===false||b(row['price__is_valid_ohlc'])===false)return false;
     const priceDate=normDate(row['price__date']);if(priceDate&&priceDate!==date)return false;
   }
-  const longFields=['indicator__MA60','indicator__ma60_slope_20d','feature__blowoff_conditions_met'];
+  const longFields=['indicator__MA60','indicator__ma60_slope_20d'];
   if(longFields.includes(key)){const days=n(row['valid_price_days']);if(days!==null&&days<60)return false;}
   if(/^(feature__foreign_ratio_|feature__trust_ratio_)/.test(key)&&b(row['has_institution'])===false)return false;
   if(key.startsWith('feature__holder_over_')&&b(row['has_holders'])===false)return false;
@@ -338,6 +332,7 @@ function usable(row,key,date){
 }
 function metric(row,key,date){return usable(row,key,date)?n(row[key]):null;}
 function boolMetric(row,key,date){return usable(row,key,date)?b(row[key]):null;}
+const INST_MIN = 0.02;   // C4：5 日買超占成交量的門檻（小數比率，0.02 = 2%）
 function evalRule(r,row,f,date){
   const [a,c,d]=r.fields;
   const get=key=>r.group==='basic'?n(f?.[key]):metric(row,key,date);
@@ -348,50 +343,30 @@ function evalRule(r,row,f,date){
     case 'C1':return [v,w,z].some(x=>x===null)?unknown:make(v>w&&z>0,`20 日均線 ${fmt(v)}；60 日均線 ${fmt(w)}；月線斜率 ${pct(z)}`);
     case 'C2':return [v,w].some(x=>x===null)?unknown:make(v>=w,`收盤 ${fmt(v)}；20 日均線 ${fmt(w)}`);
     case 'C3':{if(!usable(row,a,date)||!usable(row,c,date))return unknown;const label=row[a],okay=boolMetric(row,c,date);return okay===null?unknown:make(['墊高','守住'].includes(label)&&okay,`低點結構：${label}；未破重要低點：${boolText(okay)}`);}
-    case 'C4':{if(v!==null&&v>0||w!==null&&w>0)return make(true,`外資 ${pct(v)}；投信 ${pct(w)}`);if(v===null||w===null)return unknown;return make(false,`外資 ${pct(v)}；投信 ${pct(w)}`);}
+    case 'C4':{if(v!==null&&v>INST_MIN||w!==null&&w>INST_MIN)return make(true,`外資 ${pct(v)}；投信 ${pct(w)}`);if(v===null||w===null)return unknown;return make(false,`外資 ${pct(v)}；投信 ${pct(w)}`);}
     case 'C5':case 'P3':case 'P4':return v===null?unknown:make(v>0,`持股比例變化 ${pp(v)}`);
-    case 'C6':return v===null?unknown:make(v<1,`下跌日／上漲日平均量 = ${fmt(v)}`);
     case 'C7':return v===null?unknown:make(v>0,`相對大盤超額報酬 ${pct(v)}`);
-    case 'C8':{const vv=boolMetric(row,a,date);return vv===null?unknown:make(!vv,`高檔滯漲旗標：${boolText(vv)}`);}
     // ── 基本面：來源是 fundamental_YYYYMM.csv，百分比欄位已是百分比數值，不再乘 100 ──
     case 'B1':return v===null?unknown:make(v>0,`${esc(f?.['rev__month']||f?.['快照年月']||'')} 月營收 YoY ${pctRaw(v)}`);
     case 'B2':{const trend=f?.['rev__yoy_trend']||'';const shown=`近三月 YoY ${pctRaw(v)} / ${pctRaw(w)} / ${pctRaw(z)}${trend?`（${trend}）`:''}`;
       return [v,w,z].some(x=>x===null)?unknown:make(v>0&&w>0&&z>0,shown);}
-    // v/w = 本季與去年同季的單季絕對值，z = 年增率（基期 <= 0 時為空，只拿來顯示）
-    case 'B3':{const q=f?.['fin__quarter']||'';
-      if(v===null)return unknown;
-      if(v<=0)return make(false,`${q} 單季 EPS ${fmt(v)} 元；去年同季 ${w===null?'無資料':fmt(w)+' 元'}`);
-      if(w===null)return {status:'unknown',detail:`${q} 單季 EPS ${fmt(v)} 元；缺去年同季資料，無法比較`};
-      const turn3=w<=0?'（虧轉盈）':'';
-      return make(v>w,`${q} 單季 EPS ${fmt(v)} 元；去年同季 ${fmt(w)} 元${turn3}${z===null?'':`，年增 ${pctRaw(z)}`}`);}
-    case 'B4':{const q=f?.['fin__quarter']||'';
-      if(v===null||w===null)return {status:'unknown',detail:`${q} 缺本季或去年同季的單季營業利益，無法比較`};
-      const turn4=w<=0&&v>0?'（虧轉盈）':w<=0&&v>w?'（虧損縮小）':'';
-      return make(v>w,`${q} 單季營業利益 ${fmt(v,0)} 千元；去年同季 ${fmt(w,0)} 千元${turn4}${z===null?'':`，年增 ${pctRaw(z)}`}`);}
-    case 'B5':{const q=f?.['fin__quarter']||'';
-      return v===null?unknown:make(v>=0,`${q} 毛利率較去年同季 ${pp(v)}（本季毛利率 ${fmt(n(f?.['fin__gross_margin_pct']))}%）`);}
-    case 'T1':return [v,w].some(x=>x===null)?unknown:make(v>w,`5 日均線 ${fmt(v)}；10 日均線 ${fmt(w)}`);
     case 'T2':return v===null?unknown:make(v>0,`季線斜率 ${pct(v)}`);
-    case 'T3':return [v,w].some(x=>x===null)?unknown:make(v>w,`近 5 日 ${pct(v)}；前 5 日 ${pct(w)}`);
-    case 'T4':return v===null?unknown:make(v>0,`RSI 五日變化 ${v>0?'+':''}${fmt(v)}`);
-    case 'T5':return [v,w].some(x=>x===null)?unknown:make(v>w,`K 值 ${fmt(v)}；D 值 ${fmt(w)}`);
-    case 'T6':return v===null?unknown:make(v>0,`MACD 柱狀體斜率 ${fmt(v,4)}`);
-    case 'T7':return v===null?unknown:make(v<=1,`符合噴出條件 ${v}/3`);
-    case 'P1':case 'P2':return v===null?unknown:make(v>0,`最近 10 日買超比率 ${pct(v)}`);
+    case 'T3':return v===null?unknown:make(v>0,`月線近 5 日斜率 ${pct(v)}`);
+    case 'P2':return v===null?unknown:make(v>0,`最近 10 日買超比率 ${pct(v)}`);
   }
   return unknown;
 }
 function evaluate(row){
   const date=row['分析日期'],symbol=row['股票代號'],f=lastFund(symbol,date);
   const evaluations={};for(const group of GROUPS){const details=RULES.filter(r=>r.group===group.k).map(r=>({...r,...evalRule(r,row,f,date)}));const pass=details.filter(d=>d.status==='pass').length,unknown=details.filter(d=>d.status==='unknown').length;evaluations[group.k]={pass,unknown,n:group.n,details};}
-  // 完整度 = 不重複的技術籌碼原始欄位覆蓋率，加上五項基本面是否可判定。
+  // 完整度 = 不重複的技術籌碼原始欄位覆蓋率，加上各項基本面是否可判定。
   let ok=RAW_FIELDS.filter(field=>usable(row,field,date)).length;
   ok+=evaluations.basic.details.filter(x=>x.status!=='unknown').length;
-  const completeness=Math.round(100*ok/(RAW_FIELDS.length+5));
+  const completeness=Math.round(100*ok/(RAW_FIELDS.length+GROUP_N.basic));
   const blockers=evaluations.core.details.filter(x=>x.must&&x.status==='fail');
   const pendingMust=evaluations.core.details.filter(x=>x.must&&x.status==='unknown');
-  const ready=evaluations.core.pass===8&&blockers.length===0&&pendingMust.length===0;
-  const status=blockers.length?'必要條件不符':pendingMust.length?'必要條件待確認':ready?'核心全部達標':evaluations.core.pass>=6?'接近核心達標':'繼續觀察';
+  const ready=evaluations.core.pass===GROUP_N.core&&blockers.length===0&&pendingMust.length===0;
+  const status=blockers.length?'必要條件不符':pendingMust.length?'必要條件待確認':ready?'核心全部達標':evaluations.core.pass>=GROUP_N.core-2?'接近核心達標':'繼續觀察';
   return {...evaluations,completeness,blockers,pendingMust,ready,status,fund:f};
 }
 function majors(row){return String(row.major_group||'').split('|').map(s=>s.trim()).filter(Boolean);}
@@ -439,7 +414,7 @@ function displayed(){const q=$('search').value.trim().toLowerCase(),major=$('maj
     const row=x.row,e=x.ev;if(q&&!String(row['股票代號']||'').toLowerCase().includes(q)&&!String(row['股票名稱']||'').toLowerCase().includes(q))return false;
     if(major&&!majors(row).includes(major))return false;
     if(status==='ready'&&!e.ready)return false;
-    if(status==='near'&&!(e.core.pass>=6&&e.core.pass<8&&e.blockers.length===0))return false;
+    if(status==='near'&&!(e.core.pass>=GROUP_N.core-2&&e.core.pass<GROUP_N.core&&e.blockers.length===0))return false;
     if(status==='block'&&!e.blockers.length)return false;
     if(status==='missing'&&e.completeness>=80)return false;return true;
   }).sort((a,b)=>{
@@ -452,29 +427,26 @@ function displayed(){const q=$('search').value.trim().toLowerCase(),major=$('maj
     }
     return sign*(rate(b)-rate(a))
     // 同分時「未確認少的」優先，而且不跟著升降序翻轉：那比的是確定程度，不是好壞。
-    // 1/8 全部判得出來，跟 1/8 有五項還不知道，是兩種不同的 1/8。
+    // 1/6 全部判得出來，跟 1/6 有四項還不知道，是兩種不同的 1/6。
     ||a.ev[sortKey].unknown-b.ev[sortKey].unknown
     ||b.ev.completeness-a.ev.completeness
     ||String(a.row['股票代號']).localeCompare(String(b.row['股票代號']));
   });
 }
-// 四段熱度。四個模組的分母不同（8／5／7／4），所以用比例而不是絕對數量——
-// 「只有 2、3 個達標」在 /8 是偏低，在 /4 卻已經過半，同一句話換個分母就變調。
+// 四段熱度。各模組的分母不同（6／2／2／3），所以用比例而不是絕對數量：
+// 全部→綠、一半以上→黃、1/4 以上→橘、其餘→紅。
 //
-// 對照核心 /8：1→紅、2 和 3→橘、4（一半）→黃、8→綠，技術面 /7 也完全吻合。
-// /4 與 /5 的「2、3 個＝橘」和「一半＝黃」本身互相衝突（籌碼面 2/4 兩條都中），
-// 這裡讓「一半＝黃」勝出，因為只有它跨分母還成立。
-//
-// 另外釘住「只有 1 個達標」一定是紅：1/4 的比例是 25%，不特別處理會掉進橘色。
+// 另外釘住「只有 1 個達標」是紅（1/3 不特別處理會掉進橘色），但 1/2 例外：
+// 只有兩項的模組中一項就是過半，跟其他模組一樣算黃。
 const HALF = 0.5, LOW = 0.25;
 function scoreTone(group){
   // 有任何一項未確認就不上色。顏色是在替這組下結論，而「不知道」還沒到能下結論的
-  // 程度——7/8 帶 1 項未確認其實可能是 8/8，塗成黃色等於先判了它一次。
+  // 程度——5/6 帶 1 項未確認其實可能是 6/6，塗成黃色等於先判了它一次。
   // 分數旁邊的「待 N」才是這種情況該看的訊號。
   if(group.unknown)return '';
   if(group.pass===group.n)return 's-all';
   const r=group.pass/group.n;
-  if(group.pass<=1||r<LOW)return 's-min';
+  if(r<LOW||(group.pass<=1&&r<HALF))return 's-min';
   if(r<HALF)return 's-low';
   return 's-half';
 }
@@ -563,12 +535,11 @@ function renderDetails(symbol){const date=getSelectedDate(),row=dataMap.get(date
   const notices=[];
   if(ev.blockers.length)notices.push(`核心必要條件未達標：${ev.blockers.map(x=>x.label).join('、')}`);
   if(ev.pendingMust.length)notices.push(`核心必要條件資料不足：${ev.pendingMust.map(x=>x.label).join('、')}`);
-  if(!f)notices.push('尚未匯入可用於此交易日的 fundamental_YYYYMM.csv，基本面五項全部無法判定。');
-  else if(ev.basic.unknown)notices.push(`基本面有 ${ev.basic.unknown} 項資料不足（去年同季或本季根本沒抓到），不應當成未達標。`);
-  if(f)notices.push(`季報 ${f['fin__quarter']||'—'} 滯後約 3.5 個月，回答的是「有沒有基本面支撐」，不是「今天為什麼漲」；月營收滯後約 10 天，較即時。`);
+  if(!f)notices.push('尚未匯入可用於此交易日的 fundamental_YYYYMM.csv，基本面各項全部無法判定。');
+  else if(ev.basic.unknown)notices.push(`基本面有 ${ev.basic.unknown} 項資料不足，不應當成未達標。`);
   const rules=GROUPS.map(g=>{const e=ev[g.k];return `<details ${g.k==='core'?'open':''}><summary><span><strong>${g.title}檢查</strong><span class="hint" style="margin-left:9px">${e.pass}/${g.n} 達標 · ${e.unknown} 項待確認</span></span></summary><div>${e.details.map(displayRule).join('')}</div></details>`;}).join('');
-  const fundLine=f?`基本面快照：${esc(f['快照年月'])}（${esc(f['可取得日'])} 起可用）· 營收月份 ${esc(f['rev__month']||'—')} · 季報 ${esc(f['fin__quarter']||'—')}`:'基本面快照：未接入';
-  $('detailBody').innerHTML=`<div class="dmetrics">${metricHtml}</div>${notices.length?`<div class="notice">${notices.map(esc).join('<br>')}</div>`:''}<section class="section"><h3 class="section-title">最近一週｜核心、技術、籌碼的歷史分數</h3>${renderChart(hist)}</section><section class="section"><h3 class="section-title">分析師目標價</h3>${renderTarget(symbol)}</section><section class="section"><h3 class="section-title">全部評分條件與未達標項目</h3><div class="hint">以中文顯示門檻與實際數值。核心必要條件即使總分高仍會提示。</div>${rules}</section><section class="section"><h3 class="section-title">籌碼風險觀察（不計分）</h3><div class="risk-grid">${renderRisk(row)}</div><p class="hint">融資與借券餘額增減需搭配股價及市場結構，這裡不設未驗證的固定警戒值。</p></section><div class="hint" style="padding:12px 3px">資料日期：${esc(date)} · 集保基準日：${esc(row['holders__as_of_date']||'未提供')} · ${fundLine}。歷史得分以 v1.1 規則回算。</div>`;
+  const fundLine=f?`基本面快照：${esc(f['快照年月'])}（${esc(f['可取得日'])} 起可用）· 營收月份 ${esc(f['rev__month']||'—')}`:'基本面快照：未接入';
+  $('detailBody').innerHTML=`<div class="dmetrics">${metricHtml}</div>${notices.length?`<div class="notice">${notices.map(esc).join('<br>')}</div>`:''}<section class="section"><h3 class="section-title">最近一週｜核心、技術、籌碼的歷史分數</h3>${renderChart(hist)}</section><section class="section"><h3 class="section-title">分析師目標價</h3>${renderTarget(symbol)}</section><section class="section"><h3 class="section-title">全部評分條件與未達標項目</h3><div class="hint">以中文顯示門檻與實際數值。核心必要條件即使總分高仍會提示。</div>${rules}</section><section class="section"><h3 class="section-title">籌碼風險觀察（不計分）</h3><div class="risk-grid">${renderRisk(row)}</div><p class="hint">融資與借券餘額增減需搭配股價及市場結構，這裡不設未驗證的固定警戒值。</p></section><div class="hint" style="padding:12px 3px">資料日期：${esc(date)} · 集保基準日：${esc(row['holders__as_of_date']||'未提供')} · ${fundLine}。歷史得分以 v1.2 規則回算。</div>`;
 }
 function openDrawer(symbol){openedSymbol=symbol;renderDetails(symbol);$('overlay').classList.add('open');$('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('close').focus();}
 function closeDrawer(){openedSymbol=null;$('overlay').classList.remove('open');$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');document.body.style.overflow='';}
@@ -646,17 +617,15 @@ function demo(){clearData();isDemo=true;$('demoRibbon').classList.add('show');
     const ma20=105+si*20+di*1.2,ma60=102+si*20+di*.4;
     const row={'股票代號':symbol,'股票名稱':name,'市場':'TWSE','分析日期':date,'major_group':major,'has_price':'True','has_institution':'True','has_holders':'True','has_margin':'True','has_sbl':'True','valid_price_days':'220','price__date':date,'price__is_valid_ohlc':'True','holders__as_of_date':'2026-10-02','feature__holders_history_weeks_available':'9',
     'indicator__MA20':String(ma20),'indicator__MA60':String(ma60),'indicator__ma20_slope_10d':String(.008+di*.001),'indicator__close':String(ma20+2-si),'feature__higher_low_label':si===2&&di<2?'下移':'守住','feature__not_breach_20d_low':si===2&&di<2?'False':'True',
-    'feature__foreign_ratio_5d':String(-.01+.004*di-.0015*si),'feature__trust_ratio_5d':String(-.002+.0018*di),'feature__holder_over_400_lots_pct_change_2w_pp':String(-.2+di*.12-.03*si),'feature__retrace_volume_ratio':String(1.1-di*.08+si*.03),'indicator__excess20':String(-.04+.017*di-.009*si),'feature__stagnation_flag':di===0?'True':'False',
-    'indicator__MA5':String(ma20+2.2+di*.5),'indicator__MA10':String(ma20+1.4),'indicator__ma60_slope_20d':String(.001*di+.004),'indicator__ma20_slope_recent_5d':String(.008+di*.001),'indicator__ma20_slope_prev_5d':'.009','indicator__RSI14_5D_Delta':String(-1+di*.85-si*.4),'indicator__K9':String(42+di*5),'indicator__D9':String(46+di*2),'indicator__MACD_HIST_3D_SLOPE':String(-.02+.01*di-si*.002),'feature__blowoff_conditions_met':di>=4&&si===0?'2':'1',
-    'feature__foreign_ratio_10d':String(-.016+di*.006-si*.004),'feature__trust_ratio_10d':String(-.007+di*.003-si*.001),'feature__holder_over_400_lots_pct_change_4w_pp':String(-.1+di*.12-si*.04),'feature__holder_over_1000_lots_pct_change_2w_pp':String(-.04+di*.06-si*.06),
+    'feature__foreign_ratio_5d':String(-.01+.011*di-.0015*si),'feature__trust_ratio_5d':String(-.002+.0018*di),'feature__holder_over_400_lots_pct_change_2w_pp':String(-.2+di*.12-.03*si),'indicator__excess20':String(-.04+.017*di-.009*si),
+    'indicator__ma60_slope_20d':String(.001*di+.004),'indicator__ma20_slope_recent_5d':String(-.004+di*.003-si*.001),
+    'feature__trust_ratio_10d':String(-.007+di*.003-si*.001),'feature__holder_over_400_lots_pct_change_4w_pp':String(-.1+di*.12-si*.04),'feature__holder_over_1000_lots_pct_change_2w_pp':String(-.04+di*.06-si*.06),
     'feature__margin_change_5d':String(.02+di*.01),'feature__margin_pressure':String(3.2+si),'feature__margin_change_5d_flag':'NORMAL','feature__sbl_change_5d':String(.03-.007*di),'feature__sbl_pressure_5d':String(1.5+si*.3),'feature__sbl_change_5d_flag':'NORMAL'};
     addAnalysis([row],`analysis_data_${date.replace(/-/g,'')}.csv`);
   });});
   // 示範的基本面用 2026-08 的快照：可取得日 2026-09-11，對上面五個 10 月的交易日都成立。
   symbols.forEach(([symbol],i)=>addFundamental([{'股票代號':symbol,'快照年月':'2026-08','rev__month':'2026-08',
-    'rev__yoy_pct':String(15-i*12),'rev__yoy_m0':String(15-i*12),'rev__yoy_m1':String(12-i*9),'rev__yoy_m2':String(9-i*6),'rev__yoy_trend':i===0?'轉強':'持平',
-    'fin__quarter':'2026Q2','fin__eps_q':String(3.2-i*1.8),'fin__eps_q_yoy_pct':i===1?'':String(28-i*40),
-    'fin__op_income_q_yoy_pct':String(18-i*22),'fin__gross_margin_pct':String(32-i*3),'fin__gross_margin_delta_pp':String(1.8-i*2.1),'fin__quarters_available':'4'}],'fundamental_202608.csv'));
+    'rev__yoy_pct':String(15-i*12),'rev__yoy_m0':String(15-i*12),'rev__yoy_m1':String(12-i*9),'rev__yoy_m2':String(9-i*6),'rev__yoy_trend':i===0?'轉強':'持平'}],'fundamental_202608.csv'));
   refreshSelectors();notify('已載入 3 檔虛構股票 × 5 個交易日作為介面測試，所有名稱和數值均為示範資料。');
 }
 $('demoBtn').addEventListener('click',demo);
