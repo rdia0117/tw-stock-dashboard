@@ -68,22 +68,22 @@ main{max-width:1480px;margin:0 auto;padding:28px 30px 60px}
 .section-heading h2{font-size:16px;color:var(--head);margin:0}
 .hint{font-size:12px;color:var(--muted)}
 .table-scroll{overflow:auto}
-.table{width:100%;border-collapse:collapse;min-width:1020px}
-.table th{text-align:left;white-space:nowrap;background:var(--card2);color:var(--muted);font-size:11px;font-weight:700;padding:12px 13px;border-bottom:1px solid var(--line)}
+.table{width:100%;border-collapse:collapse;min-width:860px}
+.table th{text-align:left;white-space:nowrap;background:var(--card2);color:var(--muted);font-size:11px;font-weight:700;padding:12px 17px;border-bottom:1px solid var(--line)}
 .table th.sortable{cursor:pointer;user-select:none}
 .table th.sortable:hover{color:var(--ink)}
 .table th.sorted{color:var(--blue)}
 .sort-arrow{margin-left:5px;opacity:.3}
 .table th.sorted .sort-arrow{opacity:1}
-.table td{padding:15px 13px;border-bottom:1px solid var(--line-soft);vertical-align:middle}
+.table td{padding:15px 17px;border-bottom:1px solid var(--line-soft);vertical-align:middle}
 .table tbody tr{transition:background .15s}
-.stock-open{display:block;white-space:nowrap;background:none;border:0;padding:0;text-align:left;cursor:pointer;font-weight:800;color:var(--head);font-size:14px}
+.stock-open{display:block;background:none;border:0;padding:0;text-align:left;cursor:pointer;font-weight:800;color:var(--head);font-size:14px}
 .stock-open:hover{color:var(--blue);text-decoration:underline}
 .score-cell{cursor:pointer}
 .score-cell:hover{background:#1f2a3e}
 .table tbody tr:hover{background:#1d273a}
 .table tbody tr:last-child td{border-bottom:0}
-.stock-id{font-size:12px;color:var(--dim);margin-top:2px;white-space:nowrap}
+.stock-id{font-size:12px;color:var(--dim);margin-top:2px}
 .tags{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 /* 160px 剛好放得下最長的「化合物半導體元件／晶圓代工」（13 字 × 11px + 左右內距）。
    仍然允許換行，將來出現更長的名稱會折行而不是撐破欄位。
@@ -134,13 +134,6 @@ main{max-width:1480px;margin:0 auto;padding:28px 30px 60px}
 .pop-item .l{font-size:12px;font-weight:700;color:var(--ink)}
 .pop-item .d{font-size:11px;color:var(--muted);margin-top:2px}
 .pop-all{font-size:12px;color:var(--green);font-weight:700;padding:4px 0}
-/* 弱勢轉強。不用紅綠——那兩色在這頁已經代表漲跌與好壞。實心＝今日新增、外框＝持續中。 */
-.col-weak{min-width:150px}
-.wt{font-size:11px;border-radius:7px;padding:2px 7px;line-height:1.4;border:1px solid transparent;white-space:nowrap}
-.wt.main{background:var(--purple);color:#14101f;font-weight:800}
-.wt.signal{background:rgba(169,143,212,.2);color:#cdb9ee;font-weight:700}
-.wt.hold{border-color:#4a4468;color:#a99cc6}
-.wt.data{color:var(--dim);padding-left:0;white-space:normal}
 .empty-area{padding:64px 16px;text-align:center;color:var(--muted)}
 .empty-icon{font-size:34px;color:#44546f}
 .empty-area h3{color:var(--head);font-size:17px;margin:9px 0 4px}
@@ -214,12 +207,11 @@ main{max-width:1480px;margin:0 auto;padding:28px 30px 60px}
       <label class="field search"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜尋股票名稱或代號" aria-label="搜尋股票名稱或代號"></label>
       <label class="field select"><select id="major" aria-label="篩選主要族群"><option value="">所有主要族群</option></select></label>
       <label class="field select"><select id="status" aria-label="篩選狀態"><option value="all">所有條件狀態</option><option value="ready">核心全部達標</option><option value="near">核心只差 1～2 項</option><option value="block">必要條件不符合</option><option value="missing">資料完整度不足 80%</option></select></label>
-      <label class="field select"><select id="weak" aria-label="篩選弱勢轉強"><option value="">弱勢轉強：不篩選</option><option value="new">弱勢轉強：今日新增</option><option value="hold">弱勢轉強：持續中</option><option value="any">弱勢轉強：新增＋持續</option></select></label>
       <span class="toolbar-spacer"></span>
       <label class="field select date"><select id="date" aria-label="檢視資料日期"><option value="">尚無資料日期</option></select></label>
     </div>
     <div class="section-heading"><h2>個股快速總覽</h2><div class="hint" id="tableHint">匯入資料後可搜尋、篩選並點選股票。</div></div>
-    <div class="table-scroll"><table class="table" aria-label="股票觀察總覽"><thead><tr><th>股票</th><th class="col-group">主要族群</th><th class="col-weak">弱勢轉強</th><th class="sortable col-num" data-sort="upside" tabindex="0" role="button">目標價差<span class="sort-arrow">↕</span></th><th class="col-num">目標價</th><th class="sortable col-num" data-sort="pe" tabindex="0" role="button">本益比<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="core" tabindex="0" role="button">核心<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="basic" tabindex="0" role="button">基本面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="tech" tabindex="0" role="button">技術面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="chip" tabindex="0" role="button">籌碼面<span class="sort-arrow">↕</span></th><th>資料完整度</th><th>觀察狀態</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="table-scroll"><table class="table" aria-label="股票觀察總覽"><thead><tr><th>股票</th><th class="col-group">主要族群</th><th class="sortable col-num" data-sort="upside" tabindex="0" role="button">目標價差<span class="sort-arrow">↕</span></th><th class="col-num">目標價</th><th class="sortable col-num" data-sort="pe" tabindex="0" role="button">本益比<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="core" tabindex="0" role="button">核心<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="basic" tabindex="0" role="button">基本面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="tech" tabindex="0" role="button">技術面<span class="sort-arrow">↕</span></th><th class="sortable" data-sort="chip" tabindex="0" role="button">籌碼面<span class="sort-arrow">↕</span></th><th>資料完整度</th><th>觀察狀態</th></tr></thead><tbody id="rows"></tbody></table></div>
     <div class="empty-area" id="empty"><div class="empty-icon">▤</div><h3>尚未載入每日分析資料</h3><p>匯入一份或多份 <code>analysis_data_YYYYMMDD.csv</code>，<br>以及 <code>fundamental_YYYYMM.csv</code>（可選）即可開始檢視。</p></div>
   </section>
   <div class="footer"><span>規則 v1.2 · 核心 6／基本面 2／技術 2／籌碼 3</span><span>本機離線計算，不會自動上傳或連線 GitHub。分數不代表未來報酬機率。</span></div>
@@ -254,9 +246,6 @@ const RULES = [
 // 目標價：target_tracker 產出的 target_prices.json，以股票代號對應。
 // 它追蹤的股票比儀表板多，build_site.py 已經先砍成只剩這裡會出現的那些。
 let targets = null;          // target_prices.json 的 stocks（symbol → 目標價資料）
-// 弱勢轉強：build_site.py 用完整歷史算好的 weak_turn.json（日期 → 代號 → 標籤）。
-// 這裡只負責顯示，不重算——頁面上只有 5 個交易日，不夠判定。
-let weakTurn = null;
 const dataMap = new Map();        // 分析日 -> Map(股票代號 -> 原始列)
 const fundamentalMap = new Map(); // 股票代號 -> 依可取得日排序的基本面快照
 let isDemo = false, openedSymbol = null;
@@ -293,7 +282,7 @@ function csvParse(source){
 }
 const notify = (txt,warning=false) => {const el=$('message');el.textContent=txt;el.classList.add('visible');
   el.style.background=warning?'rgba(217,164,65,.09)':'#14243f';el.style.borderColor=warning?'rgba(217,164,65,.3)':'#27406b';el.style.color=warning?'#e0bd77':'#9fc0f0';};
-function clearData(){dataMap.clear();fundamentalMap.clear();targets=null;weakTurn=null;openedSymbol=null;closeDrawer();isDemo=false;$('demoRibbon').classList.remove('show');}
+function clearData(){dataMap.clear();fundamentalMap.clear();targets=null;openedSymbol=null;closeDrawer();isDemo=false;$('demoRibbon').classList.remove('show');}
 function addAnalysis(rows,file){
   if(!rows.length)return 0;
   if(!('股票代號' in rows[0])||!('股票名稱' in rows[0])||!('indicator__MA20' in rows[0]))throw new Error(`${file}：不是預期的 analysis_data 欄位格式`);
@@ -406,34 +395,6 @@ function tpCells(symbol){
     +`<div class="tp-sub">${esc(est)}${t.target_stale?'・資料較舊':''}</div></td>`
     +`<td class="col-num">${t.pe===null||t.pe===undefined?'<span class="tp-none">—</span>':fmt(t.pe,1)}</td>`;
 }
-// 弱勢轉強。沒有 weak_turn.json（手動匯入、示範模式）或那天沒算到時回傳 null，顯示「—」。
-function weakOf(symbol,date){return weakTurn?.[date]?.[symbol]||null;}
-function weakZone(w){return !w?'':w.signal.length?'new':w.hold.length?'hold':'';}   // 今日新增／持續中
-function weakTags(w){
-  const tag=(cls,t)=>`<span class="wt ${cls}">${esc(t)}</span>`;
-  return (w.signal.length?tag('main','弱勢轉強'):'')+w.signal.map(t=>tag('signal',t)).join('')
-    +w.hold.map(t=>tag('hold',t)).join('')+w.data.map(t=>tag('data',t)).join('');
-}
-function weakCell(symbol){
-  const w=weakOf(symbol,getSelectedDate()),html=w?weakTags(w):'';
-  return `<td class="col-weak">${html?`<div class="tags">${html}</div>`:'<span class="tp-none">—</span>'}</td>`;
-}
-function renderWeak(symbol,date){
-  const w=weakOf(symbol,date);
-  if(!w)return '<p class="hint">這一天沒有標籤資料。標籤在網站發佈時計算，手動匯入的 CSV 不會有。</p>';
-  const item=(title,lines)=>`<div class="risk-item"><div class="main">${title}</div>${lines.map(t=>`<div class="info">${esc(t)}</div>`).join('')}</div>`;
-  const off={none:'未觸發',pressed:'近期被壓，尚未站穩',no_data:'資料不足，無法判定',ex_right:'除權息待確認，暫不判定'};
-  const line=(x,name)=>item(name,off[x.state]?[off[x.state]]:[
-    `${x.state==='new'?'今日站上':`站上第 ${x.day} 天`} · ${name} ${fmt(x.value)}`,
-    `突破日 ${x.breakout} · 站穩確認日 ${x.confirmed}`,
-    `突破前 20 日有 ${x.below===null?'—':x.below} 天收在均線下`]);
-  const v=w.volume,r=w.run,lots=x=>fmt(x/1000,0)+' 張';
-  return `<div class="tags" style="flex-direction:row;flex-wrap:wrap;margin-top:12px">${weakTags(w)||'<span class="hint">這一天沒有標籤</span>'}</div>`
-    +`<div class="risk-grid">${line(w.ma20,'MA20')}${line(w.ma60,'MA60')}`
-    +item('爆量上漲',off[v.state]?[off[v.state]]:[`當日 ${pct(w.change??null)} · 前五日 ${pct(v.before)}`,`成交量 ${lots(v.volume)}，前 5 日最低 ${lots(v.low)} 的 ${fmt(v.times)} 倍`])
-    +item('連漲',off[r.state]?[off[r.state]]:[`連漲 ${r.day} 天 · 起漲前一天 ${r.base}`,`起漲前五日 ${pct(r.before)}`,`每日漲幅 ${r.gains.map(pct).join('、')}`])
-    +`</div><p class="hint">${w.close===undefined?'':`收盤價 ${fmt(w.close)}（${pct(w.change??null)}）。`}股價未還原除權息，單日 10% 以內的除權息無法辨識，可能影響判定。標籤不計分，不代表買賣建議。</p>`;
-}
 function getSelectedDate(){return $('date').value;}
 function currentSnapshots(){return Array.from(dataMap.get(getSelectedDate())?.values()||[]);}
 // 排序狀態。預設就是「核心達成率高的在上面」，跟點一下核心標題的結果一致——
@@ -443,7 +404,7 @@ function sortLabel(){
   const g=GROUPS.find(x=>x.k===sortKey);
   return g?g.title+'達成率':{upside:'目標價差',pe:'本益比'}[sortKey]||sortKey;
 }
-function displayed(){const q=$('search').value.trim().toLowerCase(),major=$('major').value,status=$('status').value,weak=$('weak').value;
+function displayed(){const q=$('search').value.trim().toLowerCase(),major=$('major').value,status=$('status').value;
   const g=GROUPS.find(x=>x.k===sortKey),sign=sortDir==='desc'?1:-1;
   // 目標價差／本益比沒有「達成率」，比的是數值本身；沒有資料的一律排最後，
   // 不管升冪降冪——空值不是「最小」，是「不知道」。
@@ -452,7 +413,6 @@ function displayed(){const q=$('search').value.trim().toLowerCase(),major=$('maj
   return currentSnapshots().map(row=>({row,ev:evaluate(row)})).filter(x=>{
     const row=x.row,e=x.ev;if(q&&!String(row['股票代號']||'').toLowerCase().includes(q)&&!String(row['股票名稱']||'').toLowerCase().includes(q))return false;
     if(major&&!majors(row).includes(major))return false;
-    if(weak){const z=weakZone(weakOf(row['股票代號'],getSelectedDate()));if(weak==='any'?!z:z!==weak)return false;}
     if(status==='ready'&&!e.ready)return false;
     if(status==='near'&&!(e.core.pass>=GROUP_N.core-2&&e.core.pass<GROUP_N.core&&e.blockers.length===0))return false;
     if(status==='block'&&!e.blockers.length)return false;
@@ -502,7 +462,7 @@ function refresh(){
   $('tableHint').textContent=all.length?`顯示 ${list.length} / ${all.length} 檔 · ${getSelectedDate()} · 依${esc(sortLabel())}${sortDir==='desc'?'由高到低':'由低到高'} · 點標題換排序、點分數看未達標、點名稱開詳情`:'匯入資料後可搜尋、篩選並點選股票。';
   // 股票名稱開詳情、四個分數格開小卡，所以兩者都是按鈕，整列不再可點。
   // 完整度的進度條刻意不用綠色——綠在這張表裡已經代表「達成很少」了。
-  $('rows').innerHTML=list.map(({row,ev})=>`<tr><td><button type="button" class="stock-open" data-symbol="${esc(row['股票代號'])}">${esc(row['股票名稱'])}</button>${tpMove(tgt(row['股票代號']))}<div class="stock-id">${esc(row['股票代號'])} · ${esc(row['市場']||'')}${row['交易狀態']?` · ${esc(row['交易狀態'])}`:''}</div></td><td class="col-group"><div class="tags">${(majors(row).length?majors(row):['未分類']).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></td>${weakCell(row['股票代號'])}${tpCells(row['股票代號'])}${GROUPS.map(g=>scoreCell(ev[g.k],row['股票代號'],g.k,g.title)).join('')}<td><div class="complete-value">${ev.completeness}%</div><div class="bar ${ev.completeness<75?'warning':''}"><span style="width:${ev.completeness}%"></span></div></td><td>${stateBadge(ev)}</td></tr>`).join('');
+  $('rows').innerHTML=list.map(({row,ev})=>`<tr><td><button type="button" class="stock-open" data-symbol="${esc(row['股票代號'])}">${esc(row['股票名稱'])}</button>${tpMove(tgt(row['股票代號']))}<div class="stock-id">${esc(row['股票代號'])} · ${esc(row['市場']||'')}${row['交易狀態']?` · ${esc(row['交易狀態'])}`:''}</div></td><td class="col-group"><div class="tags">${(majors(row).length?majors(row):['未分類']).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></td>${tpCells(row['股票代號'])}${GROUPS.map(g=>scoreCell(ev[g.k],row['股票代號'],g.k,g.title)).join('')}<td><div class="complete-value">${ev.completeness}%</div><div class="bar ${ev.completeness<75?'warning':''}"><span style="width:${ev.completeness}%"></span></div></td><td>${stateBadge(ev)}</td></tr>`).join('');
   document.querySelectorAll('.table th.sortable').forEach(th=>{
     const on=th.dataset.sort===sortKey;
     th.classList.toggle('sorted',on);
@@ -511,7 +471,7 @@ function refresh(){
   });
   hidePop();   // tbody 整個重建，原本的錨點已經不存在了
   $('empty').style.display=list.length?'none':'block';
-  $('empty').innerHTML=!all.length?'<div class="empty-icon">▤</div><h3>尚未載入每日分析資料</h3><p>匯入一份或多份 <code>analysis_data_YYYYMMDD.csv</code>，<br>以及 <code>fundamental_YYYYMM.csv</code>（可選）即可開始檢視。</p>':'<div class="empty-icon">⌕</div><h3>沒有符合條件的股票</h3><p>試著調整股票名稱、主要族群、核心狀態或弱勢轉強篩選。</p>';
+  $('empty').innerHTML=!all.length?'<div class="empty-icon">▤</div><h3>尚未載入每日分析資料</h3><p>匯入一份或多份 <code>analysis_data_YYYYMMDD.csv</code>，<br>以及 <code>fundamental_YYYYMM.csv</code>（可選）即可開始檢視。</p>':'<div class="empty-icon">⌕</div><h3>沒有符合條件的股票</h3><p>試著調整股票名稱、主要族群或核心狀態。</p>';
   if(openedSymbol)renderDetails(openedSymbol);
 }
 function refreshSelectors(keepDate){
@@ -579,7 +539,7 @@ function renderDetails(symbol){const date=getSelectedDate(),row=dataMap.get(date
   else if(ev.basic.unknown)notices.push(`基本面有 ${ev.basic.unknown} 項資料不足，不應當成未達標。`);
   const rules=GROUPS.map(g=>{const e=ev[g.k];return `<details ${g.k==='core'?'open':''}><summary><span><strong>${g.title}檢查</strong><span class="hint" style="margin-left:9px">${e.pass}/${g.n} 達標 · ${e.unknown} 項待確認</span></span></summary><div>${e.details.map(displayRule).join('')}</div></details>`;}).join('');
   const fundLine=f?`基本面快照：${esc(f['快照年月'])}（${esc(f['可取得日'])} 起可用）· 營收月份 ${esc(f['rev__month']||'—')}`:'基本面快照：未接入';
-  $('detailBody').innerHTML=`<div class="dmetrics">${metricHtml}</div>${notices.length?`<div class="notice">${notices.map(esc).join('<br>')}</div>`:''}<section class="section"><h3 class="section-title">最近一週｜核心、技術、籌碼的歷史分數</h3>${renderChart(hist)}</section><section class="section"><h3 class="section-title">弱勢轉強（不計分）</h3>${renderWeak(symbol,date)}</section><section class="section"><h3 class="section-title">分析師目標價</h3>${renderTarget(symbol)}</section><section class="section"><h3 class="section-title">全部評分條件與未達標項目</h3><div class="hint">以中文顯示門檻與實際數值。核心必要條件即使總分高仍會提示。</div>${rules}</section><section class="section"><h3 class="section-title">籌碼風險觀察（不計分）</h3><div class="risk-grid">${renderRisk(row)}</div><p class="hint">融資與借券餘額增減需搭配股價及市場結構，這裡不設未驗證的固定警戒值。</p></section><div class="hint" style="padding:12px 3px">資料日期：${esc(date)} · 集保基準日：${esc(row['holders__as_of_date']||'未提供')} · ${fundLine}。歷史得分以 v1.2 規則回算。</div>`;
+  $('detailBody').innerHTML=`<div class="dmetrics">${metricHtml}</div>${notices.length?`<div class="notice">${notices.map(esc).join('<br>')}</div>`:''}<section class="section"><h3 class="section-title">最近一週｜核心、技術、籌碼的歷史分數</h3>${renderChart(hist)}</section><section class="section"><h3 class="section-title">分析師目標價</h3>${renderTarget(symbol)}</section><section class="section"><h3 class="section-title">全部評分條件與未達標項目</h3><div class="hint">以中文顯示門檻與實際數值。核心必要條件即使總分高仍會提示。</div>${rules}</section><section class="section"><h3 class="section-title">籌碼風險觀察（不計分）</h3><div class="risk-grid">${renderRisk(row)}</div><p class="hint">融資與借券餘額增減需搭配股價及市場結構，這裡不設未驗證的固定警戒值。</p></section><div class="hint" style="padding:12px 3px">資料日期：${esc(date)} · 集保基準日：${esc(row['holders__as_of_date']||'未提供')} · ${fundLine}。歷史得分以 v1.2 規則回算。</div>`;
 }
 function openDrawer(symbol){openedSymbol=symbol;renderDetails(symbol);$('overlay').classList.add('open');$('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('close').focus();}
 function closeDrawer(){openedSymbol=null;$('overlay').classList.remove('open');$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');document.body.style.overflow='';}
@@ -626,7 +586,7 @@ document.addEventListener('click',e=>{if(!e.target.closest('.score-cell')&&!e.ta
 // 捲動或改變視窗大小時小卡會跟錨點脫節，直接收起來比重算位置簡單也不會閃
 window.addEventListener('scroll',hidePop,true);
 window.addEventListener('resize',hidePop);
-['search','major','status','weak','date'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',refresh));
+['search','major','status','date'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',refresh));
 // 點分數欄的標題排序：同一欄再點一次換升降序，換一欄就回到由高到低
 document.querySelectorAll('.table th.sortable').forEach(th=>{
   th.addEventListener('click',()=>{
@@ -686,12 +646,6 @@ async function autoload(){
       const res=await fetch(manifest.targets,{cache:'no-cache'});
       if(res.ok)targets=(await res.json()).stocks||null;
     }catch(err){}
-  }
-  if(manifest.weak_turn){
-    try{
-      const res=await fetch(manifest.weak_turn,{cache:'no-cache'});
-      if(res.ok)weakTurn=(await res.json()).days||null;
-    }catch(err){}   // 同上：抓不到只是標籤顯示「—」
   }
   const files=[...(manifest.analysis||[]),...(manifest.fundamental?[manifest.fundamental]:[])];
   if(!files.length)return;
