@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 17:28",
+  "generated": "2027-01-02 23:54",
   "analysis": [
     "data/analysis_data_20261224.csv",
     "data/analysis_data_20261228.csv",
@@ -8,5 +8,6 @@
     "data/analysis_data_20261231.csv"
   ],
   "fundamental": "data/fundamental_202611.csv",
-  "targets": "target_prices.json"
+  "targets": "target_prices.json",
+  "weak_turn": "weak_turn.json"
 }
