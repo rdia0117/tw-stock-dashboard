@@ -5296,6 +5296,36 @@
    ],
    "close": 172.5,
    "close_date": "2026-12-31"
+  },
+  "1503": {
+   "target": 277.0,
+   "target_high": 277.0,
+   "target_low": 277.0,
+   "num_est": 1,
+   "rate_date": "2026-10-21",
+   "target_stale": false,
+   "upside": 53.03867403314917,
+   "pe": 23.941798941798943,
+   "eps_ttm": 7.56,
+   "recent_change": null,
+   "changes": [
+    {
+     "kind": "change",
+     "rate_date": "2026-10-21",
+     "detected_on": "2026-10-22",
+     "old": 258.5,
+     "new": 277.0
+    },
+    {
+     "kind": "initial",
+     "rate_date": "2026-09-10",
+     "detected_on": "2026-09-21",
+     "old": null,
+     "new": 258.5
+    }
+   ],
+   "close": 181.0,
+   "close_date": "2026-12-31"
   }
  }
 }
