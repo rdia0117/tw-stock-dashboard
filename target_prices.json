@@ -598,29 +598,6 @@
    "close": 268.5,
    "close_date": "2026-12-31"
   },
-  "5439": {
-   "target": 370.0,
-   "target_high": 370.0,
-   "target_low": 370.0,
-   "num_est": 1,
-   "rate_date": "2026-05-24",
-   "target_stale": true,
-   "upside": 249.0566037735849,
-   "pe": 6.0710194730813285,
-   "eps_ttm": 17.46,
-   "recent_change": null,
-   "changes": [
-    {
-     "kind": "initial",
-     "rate_date": "2026-05-24",
-     "detected_on": "2026-09-21",
-     "old": null,
-     "new": 370.0
-    }
-   ],
-   "close": 106.0,
-   "close_date": "2026-12-31"
-  },
   "8155": {
    "target": 252.5,
    "target_high": 260.0,
@@ -1811,43 +1788,6 @@
    "close": 1115.0,
    "close_date": "2026-12-31"
   },
-  "3211": {
-   "target": 250.0,
-   "target_high": 250.0,
-   "target_low": 250.0,
-   "num_est": 1,
-   "rate_date": "2026-12-19",
-   "target_stale": false,
-   "upside": 55.27950310559007,
-   "pe": 19.515151515151516,
-   "eps_ttm": 8.25,
-   "recent_change": null,
-   "changes": [
-    {
-     "kind": "change",
-     "rate_date": "2026-12-19",
-     "detected_on": "2026-12-22",
-     "old": 360.0,
-     "new": 250.0
-    },
-    {
-     "kind": "change",
-     "rate_date": "2026-11-06",
-     "detected_on": "2026-11-07",
-     "old": 500.0,
-     "new": 360.0
-    },
-    {
-     "kind": "change",
-     "rate_date": "2026-10-21",
-     "detected_on": "2026-10-27",
-     "old": 508.0,
-     "new": 500.0
-    }
-   ],
-   "close": 161.0,
-   "close_date": "2026-12-31"
-  },
   "4931": {
    "target": null,
    "target_high": null,
@@ -2530,46 +2470,6 @@
     }
    ],
    "close": 438.5,
-   "close_date": "2026-12-31"
-  },
-  "3376": {
-   "target": 231.75,
-   "target_high": 300.0,
-   "target_low": 124.0,
-   "num_est": 4,
-   "rate_date": "2026-12-28",
-   "target_stale": false,
-   "upside": 190.77791718946048,
-   "pe": 100.88607594936708,
-   "eps_ttm": 0.79,
-   "recent_change": {
-    "dir": "up",
-    "days": 6
-   },
-   "changes": [
-    {
-     "kind": "change",
-     "rate_date": "2026-12-28",
-     "detected_on": "2026-12-30",
-     "old": 209.0,
-     "new": 231.75
-    },
-    {
-     "kind": "change",
-     "rate_date": "2026-12-16",
-     "detected_on": "2026-12-22",
-     "old": 231.75,
-     "new": 209.0
-    },
-    {
-     "kind": "change",
-     "rate_date": "2026-11-13",
-     "detected_on": "2026-11-17",
-     "old": 241.4,
-     "new": 231.75
-    }
-   ],
-   "close": 79.7,
    "close_date": "2026-12-31"
   },
   "2376": {
